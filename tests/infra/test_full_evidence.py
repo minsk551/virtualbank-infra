@@ -1,4 +1,5 @@
 import copy
+import hashlib
 import datetime as dt
 import importlib.util
 import json
@@ -24,6 +25,16 @@ def good():
             'server_address': '192.0.2.79'}
 
 class EvidenceTests(unittest.TestCase):
+    def test_packaged_standalone_fixture_hash_chain(self):
+        # Public fixtures are sanitized data, not fresh runtime evidence.
+        terraform = ROOT / 'terraform'
+        folder = terraform / 'tests/fixtures/full-evidence'
+        receipt = json.loads((folder / 'bootstrap-receipt.json').read_text('utf-8'))
+        evidence = receipt['pilot_runtime_evidence']
+        self.assertEqual(receipt['scope'], 'SYNTHETIC_OFFLINE_ONLY')
+        self.assertEqual(hashlib.sha256((terraform / evidence['evidence_file']).read_bytes()).hexdigest(), evidence['sha256'])
+        self.assertEqual(hashlib.sha256((folder / 'merged-userdata.txt').read_bytes()).hexdigest(), receipt['userdata_sha256'])
+
     def check(self, value, cidrs=None, now=None):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / 'report.json'
