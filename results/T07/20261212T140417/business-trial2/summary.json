@@ -1,0 +1,107 @@
+{
+  "run_id": "business-trial2",
+  "started_at_utc": "2026-12-12T14:05:16.691Z",
+  "finished_at_utc": "2026-12-12T14:06:14.982Z",
+  "engine": "node-https-open-arrival-v1",
+  "tls_ca_verified": true,
+  "mode": "business",
+  "rate": 20,
+  "warmup_s": 10,
+  "measurement_s": 40,
+  "scheduled": 800,
+  "dropped_iterations": 0,
+  "scheduler_late_drops": 0,
+  "aborted": false,
+  "attempted": 800,
+  "success": 800,
+  "success_ratio": 1,
+  "achieved_rps": 20,
+  "operations": {
+    "accounts": {
+      "attempted": 400,
+      "success": 400,
+      "p50_ms": 15.987699999997858,
+      "p95_ms": 20.56750000000102,
+      "p99_ms": 24.00460000000021
+    },
+    "history": {
+      "attempted": 240,
+      "success": 240,
+      "p50_ms": 19.481999999996333,
+      "p95_ms": 25.818099999996775,
+      "p99_ms": 31.56919999999809
+    },
+    "transfer": {
+      "attempted": 160,
+      "success": 160,
+      "p50_ms": 39.786800000001676,
+      "p95_ms": 46.83039999999892,
+      "p99_ms": 50.58510000000024
+    }
+  },
+  "transfer_tps": 4,
+  "cache_hit_ratio": null,
+  "cache_states": {
+    "HIT": 0,
+    "MISS": 0,
+    "BYPASS": 0,
+    "UNKNOWN": 0
+  },
+  "app_requests": {
+    "app1": 400,
+    "app2": 400,
+    "UNKNOWN": 0
+  },
+  "warmup": {
+    "attempted": 200,
+    "success": 200,
+    "success_ratio": 1,
+    "achieved_rps": 20,
+    "operations": {
+      "accounts": {
+        "attempted": 100,
+        "success": 100,
+        "p50_ms": 17.059699999999793,
+        "p95_ms": 32.32860000000073,
+        "p99_ms": 46.91069999999854
+      },
+      "history": {
+        "attempted": 60,
+        "success": 60,
+        "p50_ms": 20.858900000001086,
+        "p95_ms": 39.23149999999987,
+        "p99_ms": 70.83189999999922
+      },
+      "transfer": {
+        "attempted": 40,
+        "success": 40,
+        "p50_ms": 39.32860000000073,
+        "p95_ms": 54.767399999997,
+        "p99_ms": 63.08590000000186
+      }
+    },
+    "transfer_tps": 4,
+    "cache_hit_ratio": null,
+    "cache_states": {
+      "HIT": 0,
+      "MISS": 0,
+      "BYPASS": 0,
+      "UNKNOWN": 0
+    },
+    "app_requests": {
+      "app1": 100,
+      "app2": 100,
+      "UNKNOWN": 0
+    }
+  },
+  "load_delivery_ratio": 1,
+  "public_product_sha256": null,
+  "scheduler_lag_p95_ms": 14.5995000000039,
+  "generator_cpu_one_core_peak_pct": 7.482246275681993,
+  "target_met": true,
+  "slo": {
+    "success": true,
+    "latency": true,
+    "cache": true
+  }
+}

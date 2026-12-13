@@ -1,0 +1,25 @@
+
+       _               _
+   ___| |__   ___  ___| | _______   __
+  / __| '_ \ / _ \/ __| |/ / _ \ \ / /
+ | (__| | | |  __/ (__|   < (_) \ V /
+  \___|_| |_|\___|\___|_|\_\___/ \_/
+
+By Prisma Cloud | version: 3.4.14 
+
+terraform scan results:
+
+Passed checks: 2, Failed checks: 2, Skipped checks: 0
+
+Check: CKV_VB_2: "PostgreSQL ingress must use role security-group references"
+	PASSED for resource: cloudstack_security_group_rule.ssh_public_fixture
+	File: \main.tf:2-10
+Check: CKV_VB_1: "SSH ingress must use narrow explicit operator CIDRs"
+	PASSED for resource: cloudstack_security_group_rule.db_public_fixture
+	File: \main.tf:11-19
+Check: CKV_VB_1: "SSH ingress must use narrow explicit operator CIDRs"
+	FAILED for resource: cloudstack_security_group_rule.ssh_public_fixture
+	File: \main.tf:2-10
+Check: CKV_VB_2: "PostgreSQL ingress must use role security-group references"
+	FAILED for resource: cloudstack_security_group_rule.db_public_fixture
+	File: \main.tf:11-19

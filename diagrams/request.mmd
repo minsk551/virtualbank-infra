@@ -1,0 +1,20 @@
+sequenceDiagram
+    participant U as 브라우저
+    participant E as Edge
+    participant A as App
+    participant D as Primary
+    participant S as Standby
+    U->>E: 인증·CSRF·key·이체 요청
+    E->>A: 준비된 App으로 TLS 전달
+    A->>A: 인증·소유권 입력 검증
+    A->>D: BEGIN · key 선점 · 순서 잠금
+    alt 같은 key의 최종 결과 존재
+        D-->>A: hash 비교 · 기존 결과
+    else 신규 정상 이체
+        A->>D: 양쪽 잔액 · 원장2건 · 결과 기록
+        D->>S: WAL commit 기록
+        S-->>D: durable 확인
+        D-->>A: COMMIT 성공
+    end
+    A-->>U: 최초201 / 재요청200
+    Note over U,A: 응답 유실 시 같은 key로 결과 확인

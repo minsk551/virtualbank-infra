@@ -1,0 +1,65 @@
+{
+  "tested_at": "2026-12-11T13:15:12.790Z",
+  "scope": "local Compose only",
+  "status": "PASS",
+  "checks": [
+    "app0_live",
+    "app0_ready",
+    "app1_live",
+    "app1_ready",
+    "cross_app_public_cache",
+    "public_cache_bypass",
+    "login",
+    "private_accounts",
+    "cross_app_same_key_one_transfer",
+    "by_key",
+    "history",
+    "protected_metrics",
+    "logout",
+    "real_browser",
+    "database_invariants"
+  ],
+  "browser": {
+    "status": "PASS",
+    "browser": "Google Chrome via Playwright",
+    "browser_version": "158.0.8127.108",
+    "tls": "ephemeral self-signed; ignore_https_errors in fresh test context only; Node HTTPS tests verify CA",
+    "checks": [
+      "login_accounts",
+      "secure_httponly_strict_cookie",
+      "password_input_cleared",
+      "transfer_history_refresh",
+      "committed_response_loss_pending",
+      "pending_key_survives_reload",
+      "by_key_resolves_without_new_transfer",
+      "unknown_by_key_preserves_key",
+      "manual_same_key_retry",
+      "logout_cookie_removed",
+      "mobile_no_horizontal_overflow",
+      "public_products",
+      "no_browser_js_errors"
+    ],
+    "count": 13
+  },
+  "invariants": {
+    "status": "PASS",
+    "violations": {
+      "i01": "0",
+      "i02": "0",
+      "i03": "0",
+      "i04": "0",
+      "i05": "0",
+      "i06": "0",
+      "i07": "0",
+      "i08": "0"
+    },
+    "acknowledged_count": 0,
+    "counts": {
+      "users": "20",
+      "accounts": "40",
+      "transfers": "208",
+      "ledger_entries": "416",
+      "total_balance": "40000000000"
+    }
+  }
+}

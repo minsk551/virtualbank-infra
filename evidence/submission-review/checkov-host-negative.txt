@@ -1,0 +1,19 @@
+
+       _               _
+   ___| |__   ___  ___| | _______   __
+  / __| '_ \ / _ \/ __| |/ / _ \ \ / /
+ | (__| | | |  __/ (__|   < (_) \ V /
+  \___|_| |_|\___|\___|_|\_\___/ \_/
+
+By Prisma Cloud | version: 3.4.14 
+
+terraform scan results:
+
+Passed checks: 0, Failed checks: 2, Skipped checks: 0
+
+Check: CKV_VB_3: "DKU instances use preserved host-firewall bootstrap, not unsupported SG/keypair"
+	FAILED for resource: cloudstack_instance.bad
+	File: \main.tf:1-3
+Check: CKV_VB_4: "Host firewall contract defaults to deny and never opens database at bootstrap"
+	FAILED for resource: terraform_data.security_contract
+	File: \main.tf:4-10

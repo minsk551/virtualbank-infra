@@ -1,0 +1,113 @@
+{
+  "condition": "dual",
+  "recovery": {
+    "first_success_seconds": 0.22730803489685059,
+    "ten_consecutive_complete_seconds": 9.293308019638062
+  },
+  "windows": {
+    "before": {
+      "seconds": 60.20869207382202,
+      "attempted": 1201,
+      "success": 1201,
+      "failures": 0,
+      "success_rps": 19.947285991986856,
+      "transfer_tps": 3.9861354188816365,
+      "operations": {
+        "accounts": {
+          "attempted": 605,
+          "success": 605,
+          "all_p95_ms": 21.28020000000106,
+          "success_p95_ms": 21.28020000000106
+        },
+        "history": {
+          "attempted": 356,
+          "success": 356,
+          "all_p95_ms": 32.30279999999766,
+          "success_p95_ms": 32.30279999999766
+        },
+        "transfer": {
+          "attempted": 240,
+          "success": 240,
+          "all_p95_ms": 44.93000000000029,
+          "success_p95_ms": 44.93000000000029
+        }
+      }
+    },
+    "fault": {
+      "seconds": 120.01422095298767,
+      "attempted": 2363,
+      "success": 2352,
+      "failures": 11,
+      "success_rps": 19.597677519577722,
+      "transfer_tps": 3.9995260244036164,
+      "operations": {
+        "accounts": {
+          "attempted": 1163,
+          "success": 1152,
+          "all_p95_ms": 19.301600000006147,
+          "success_p95_ms": 18.818799999979092
+        },
+        "history": {
+          "attempted": 720,
+          "success": 720,
+          "all_p95_ms": 23.23619999999937,
+          "success_p95_ms": 23.23619999999937
+        },
+        "transfer": {
+          "attempted": 480,
+          "success": 480,
+          "all_p95_ms": 42.748099999997066,
+          "success_p95_ms": 42.748099999997066
+        }
+      }
+    },
+    "after": {
+      "seconds": 59.77708697319031,
+      "attempted": 1195,
+      "success": 1195,
+      "failures": 0,
+      "success_rps": 19.990937339184008,
+      "transfer_tps": 4.014916285693859,
+      "operations": {
+        "accounts": {
+          "attempted": 595,
+          "success": 595,
+          "all_p95_ms": 23.369800000014948,
+          "success_p95_ms": 23.369800000014948
+        },
+        "history": {
+          "attempted": 360,
+          "success": 360,
+          "all_p95_ms": 27.415500000002794,
+          "success_p95_ms": 27.415500000002794
+        },
+        "transfer": {
+          "attempted": 240,
+          "success": 240,
+          "all_p95_ms": 48.61599999997998,
+          "success_p95_ms": 48.61599999997998
+        }
+      }
+    }
+  },
+  "probe_count": 239,
+  "failed_probes": 0,
+  "manual_restore_recovery": {
+    "first_success_seconds": 0.028087139129638672,
+    "ten_consecutive_complete_seconds": 9.084087133407593
+  },
+  "fault_window_probe_failures": 0,
+  "post_fault_apps": [
+    "app2"
+  ],
+  "scheduled": 4800,
+  "dropped_iterations": 41,
+  "reconciliation": {
+    "uncertain": 0,
+    "recovered_success": 0,
+    "no_final_result_visible": 0,
+    "lookup_failed": 0,
+    "replay_checked": 1,
+    "replay_failed": 0
+  }
+}

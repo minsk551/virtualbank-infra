@@ -1,0 +1,138 @@
+{
+  "stage": "T06_DIAGNOSIS",
+  "read_only": true,
+  "guest_changes": false,
+  "secret_values_included": false,
+  "state.json": {
+    "at_utc": "2026-12-12T13:08:10.205772+00:00",
+    "apps": {
+      "app1": {
+        "ready": false,
+        "metrics_ok": false,
+        "error_class": "HTTPError"
+      },
+      "app2": {
+        "ready": false,
+        "metrics_ok": false,
+        "error_class": "HTTPError"
+      }
+    },
+    "database": {
+      "sync": true,
+      "lag_bytes": 0,
+      "connections": 12,
+      "database_bytes": 8828607,
+      "slot_retained_bytes": 0,
+      "slot_lost": false
+    },
+    "ops": {
+      "cpu_pct": 0.9918699186991842,
+      "cpu_ticks": [
+        8410,
+        344,
+        4666,
+        3950272,
+        8496,
+        0,
+        325,
+        111
+      ],
+      "memory_total_bytes": 4105183232,
+      "memory_available_bytes": 3453243392,
+      "memory_used_fraction": 0.15880895033335263,
+      "data_free_bytes": 20940525568,
+      "data_free_fraction": 0.9991926222363289
+    },
+    "backup_age_seconds": 529.364233,
+    "latest_backup": {
+      "status": "PASS",
+      "backup_id": "20261212T125916884290Z",
+      "filename": "vb-20261212T125916884290Z.vbk",
+      "snapshot": {
+        "snapshot": "00000025-00000002-1",
+        "snapshot_at_utc": "2026-12-12T12:59:21.394632+00:00",
+        "users": 20,
+        "accounts": 40,
+        "transfers": 204,
+        "ledger_entries": 408,
+        "total_balance": "40000000000",
+        "total_opening": "40000000000"
+      },
+      "completed_at_utc": "2026-12-12T12:59:22.262210+00:00",
+      "encrypted_on": "ops1; outside primary VM",
+      "encryption": "RSA-OAEP-SHA256/AES-256-GCM",
+      "private_key_on_ops": false,
+      "plaintext_sha256": "89ad796139dd33b71c7a9900ce190273ba137438c526be7b8b544063ba654937",
+      "plaintext_bytes": 66400,
+      "encrypted_sha256": "8e8c9a19ba3f4792c8ae046a09e2d1aba055f00e0300cec8f33688492c398804",
+      "encrypted_bytes": 67270
+    },
+    "alerts": [
+      "APP_UNHEALTHY_app1",
+      "APP_UNHEALTHY_app2"
+    ]
+  },
+  "latest-backup.json": {
+    "status": "PASS",
+    "backup_id": "20261212T125916884290Z",
+    "filename": "vb-20261212T125916884290Z.vbk",
+    "snapshot": {
+      "snapshot": "00000025-00000002-1",
+      "snapshot_at_utc": "2026-12-12T12:59:21.394632+00:00",
+      "users": 20,
+      "accounts": 40,
+      "transfers": 204,
+      "ledger_entries": 408,
+      "total_balance": "40000000000",
+      "total_opening": "40000000000"
+    },
+    "completed_at_utc": "2026-12-12T12:59:22.262210+00:00",
+    "encrypted_on": "ops1; outside primary VM",
+    "encryption": "RSA-OAEP-SHA256/AES-256-GCM",
+    "private_key_on_ops": false,
+    "plaintext_sha256": "89ad796139dd33b71c7a9900ce190273ba137438c526be7b8b544063ba654937",
+    "plaintext_bytes": 66400,
+    "encrypted_sha256": "8e8c9a19ba3f4792c8ae046a09e2d1aba055f00e0300cec8f33688492c398804",
+    "encrypted_bytes": 67270
+  },
+  "monitor_sql": {
+    "exit_code": 0,
+    "sqlstate": [],
+    "result": {
+      "sync": true,
+      "lag_bytes": 0,
+      "slot_lost": false
+    },
+    "classes": []
+  },
+  "services": {
+    "backup.service": {
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ActiveState": "inactive",
+      "SubState": "dead"
+    },
+    "collect.service": {
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ActiveState": "inactive",
+      "SubState": "dead"
+    },
+    "backup.timer": {
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "collect.timer": {
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "dashboard.service": {
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    }
+  }
+}

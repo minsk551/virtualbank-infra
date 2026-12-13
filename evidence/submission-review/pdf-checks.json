@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "pages": 19,
+  "body_pages": 14,
+  "appendix_pages": 5,
+  "pdf_md_paragraph_and_table_match": true,
+  "missing": [],
+  "tables": 25,
+  "figures": 10,
+  "pdf_sha256": "6e52092245c37debab1f0d1e54809ec4679d8675632e7fd9b80d8c02fb3b287b",
+  "md_sha256": "6a9d829a4d946b7dfedb5cb995ef0adddc4ad0f2135a88edae6a41ed2a0134ae",
+  "removed_evidence_paragraphs": 18,
+  "original_middle_dots": 235,
+  "remaining_middle_dots": 0,
+  "table_numerical_values_preserved": true,
+  "original_image_paths_preserved": true,
+  "pdf_extracted_middle_dots": 0,
+  "pdf_evidence_labels": 0,
+  "scope": "Report prose, tables and captions edited; original screenshot/image bytes and raw execution evidence retained"
+}

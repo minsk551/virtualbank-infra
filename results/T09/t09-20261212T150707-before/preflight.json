@@ -1,0 +1,245 @@
+[
+  {
+    "node": "db1",
+    "at_utc": "2026-12-12T15:07:08.629552+00:00",
+    "identity_verified": true,
+    "config_sha256": {
+      "compose.yaml": "d6d9028f10cf58274e81970f1fbf3e33241e5c4ce5c4cdb9ea69788a11372098"
+    },
+    "cpu_pct": 0.0,
+    "memory_total_bytes": 4105183232,
+    "memory_used_bytes": 611770368,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.19166330927107333,
+        "free_bytes": 15910133760
+      },
+      "/srv/virtualbank/data": {
+        "used_fraction": 0.00413109266296674,
+        "free_bytes": 20870868992
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "database": {
+      "version": "180007",
+      "synchronous_commit": "on",
+      "max_connections": 100,
+      "database_bytes": 11613887,
+      "connections": 3,
+      "waiting_locks": 0,
+      "wait_events": {
+        "CPU_or_running": 1,
+        "Client": 2
+      },
+      "xact_commit": 54139,
+      "blks_read": 654,
+      "blks_hit": 928251,
+      "wal_bytes": "22313721",
+      "sync": true,
+      "lag_bytes": "0"
+    },
+    "invariants": {
+      "users": 20,
+      "accounts": 40,
+      "transfers": 2245,
+      "ledger_entries": 4490,
+      "total_balance": "40000000000",
+      "total_opening": "40000000000",
+      "negative_accounts": 0,
+      "unbalanced_transfers": 0,
+      "bad_ledger_direction": 0,
+      "balance_mismatch": 0,
+      "missing_request": 0,
+      "bad_request": 0
+    },
+    "acknowledged_count": 0,
+    "missing_acknowledged": 0,
+    "status": "PASS"
+  },
+  {
+    "node": "db2",
+    "at_utc": "2026-12-12T15:07:08.678530+00:00",
+    "identity_verified": true,
+    "config_sha256": {},
+    "cpu_pct": 2.4390243902439046,
+    "memory_total_bytes": 4105183232,
+    "memory_used_bytes": 574013440,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.166491374545503,
+        "free_bytes": 16405581824
+      },
+      "/srv/virtualbank/data": {
+        "used_fraction": 0.004124056691170108,
+        "free_bytes": 20871016448
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "node": "app1",
+    "at_utc": "2026-12-12T15:07:08.617754+00:00",
+    "identity_verified": true,
+    "config_sha256": {
+      "compose.yaml": "04dddcd3e1a780562dfa23fbc37a66eeb026680269bc39b5358135a9fc497b50",
+      "config/app.json": "3dfccd256264891ffbc603ea60c26fcc43bcc2b495bf10d42e9450a05eed8adf"
+    },
+    "cpu_pct": 0.0,
+    "memory_total_bytes": 4105191424,
+    "memory_used_bytes": 568406016,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.15491938920927506,
+        "free_bytes": 16633348096
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "node": "app2",
+    "at_utc": "2026-12-12T15:07:08.601667+00:00",
+    "identity_verified": true,
+    "config_sha256": {
+      "compose.yaml": "5537cec690872f323718052e428efc2c5e013e567781a55f980be5d63d06fa3a",
+      "config/app.json": "3dfccd256264891ffbc603ea60c26fcc43bcc2b495bf10d42e9450a05eed8adf"
+    },
+    "cpu_pct": 0.0,
+    "memory_total_bytes": 4105183232,
+    "memory_used_bytes": 692195328,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.15465530646085002,
+        "free_bytes": 16638545920
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "node": "ops1",
+    "at_utc": "2026-12-12T15:07:08.581550+00:00",
+    "identity_verified": true,
+    "config_sha256": {},
+    "cpu_pct": 2.500000000000002,
+    "memory_total_bytes": 4105183232,
+    "memory_used_bytes": 662851584,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.20251380139312491,
+        "free_bytes": 15696568320
+      },
+      "/srv/virtualbank/data": {
+        "used_fraction": 0.0033123791669565916,
+        "free_bytes": 20888027136
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+        "running": true,
+        "oom_killed": false
+      },
+      {
+        "image_id": "sha256:fa79c25e9b860d2be66790bb7278b2dbde23edba65d944b38b99ca907b86e734",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "backup": {
+      "status": "PASS",
+      "completed_at_utc": "2026-12-12T15:01:43.745367+00:00",
+      "encrypted_bytes": 377175,
+      "file_hash_verified": true
+    },
+    "monitoring": {
+      "at_utc": "2026-12-12T15:06:51.201836+00:00",
+      "database": {
+        "sync": true,
+        "lag_bytes": 0,
+        "connections": 12,
+        "database_bytes": 11613887,
+        "slot_retained_bytes": 0,
+        "slot_lost": false
+      },
+      "ops": {
+        "cpu_pct": 0.9245742092457432,
+        "cpu_ticks": [
+          21755,
+          344,
+          12654,
+          5339271,
+          14917,
+          0,
+          599,
+          155
+        ],
+        "memory_total_bytes": 4105183232,
+        "memory_available_bytes": 3461382144,
+        "memory_used_fraction": 0.15682639522191244,
+        "data_free_bytes": 20888031232,
+        "data_free_fraction": 0.9966878162767044
+      },
+      "backup_age_seconds": 308.87474,
+      "alerts": []
+    },
+    "status": "PASS"
+  },
+  {
+    "node": "edge1",
+    "at_utc": "2026-12-12T15:07:08.676732+00:00",
+    "identity_verified": true,
+    "config_sha256": {
+      "compose.yaml": "c5352fdcdc7ac740b1f3d1adefadc7664b8e64f6b89e50470df67cfa0ea07a73",
+      "config/haproxy.cfg": "8eb9375ed3437e998bf5c75af245c8cfa5a4fa77d8684ef8d384902688d33786"
+    },
+    "cpu_pct": 0.0,
+    "memory_total_bytes": 2062663680,
+    "memory_used_bytes": 421113856,
+    "vcpus": 1,
+    "disks": {
+      "/": {
+        "used_fraction": 0.13609771852483254,
+        "free_bytes": 17003806720
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "status": "PASS"
+  }
+]

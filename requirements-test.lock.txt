@@ -1,0 +1,10 @@
+# Certificate/browser tests and optional native seed acceleration; API runtime has no Python dependency.
+cryptography==46.0.3
+cffi==2.0.0
+pycparser==2.23
+argon2-cffi==25.1.0
+argon2-cffi-bindings==25.1.0
+playwright==1.60.0
+pyee==13.0.1
+greenlet==3.5.1
+typing_extensions==4.15.0

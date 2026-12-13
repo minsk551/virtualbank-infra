@@ -1,0 +1,12 @@
+{"at_utc": "2026-12-12T15:07:09.706089+00:00", "event": "RUN_START", "run_id": "baseline20", "rate": 20, "measurement_s": 60}
+{"at_utc": "2026-12-12T15:08:28.759362+00:00", "event": "RUN_VERIFIED", "run_id": "baseline20", "started_rps": 20, "success_rps": 20, "transfer_tps": 4, "dropped": 0, "success_ratio": 1, "invariants": "PASS", "db_transfers": 2525}
+{"at_utc": "2026-12-12T15:08:28.775395+00:00", "event": "RUN_START", "run_id": "ramp40", "rate": 40, "measurement_s": 30}
+{"at_utc": "2026-12-12T15:09:17.625978+00:00", "event": "RUN_VERIFIED", "run_id": "ramp40", "started_rps": 39.9, "success_rps": 39.9, "transfer_tps": 8, "dropped": 3, "success_ratio": 1, "invariants": "PASS", "db_transfers": 2845}
+{"at_utc": "2026-12-12T15:09:17.640083+00:00", "event": "RUN_START", "run_id": "ramp100", "rate": 100, "measurement_s": 30}
+{"at_utc": "2026-12-12T15:10:06.796420+00:00", "event": "RUN_VERIFIED", "run_id": "ramp100", "started_rps": 99.96666666666667, "success_rps": 99.96666666666667, "transfer_tps": 19.966666666666665, "dropped": 0, "success_ratio": 1, "invariants": "PASS", "db_transfers": 3644}
+{"at_utc": "2026-12-12T15:10:06.808821+00:00", "event": "RUN_START", "run_id": "peak200-trial1", "rate": 200, "measurement_s": 300}
+{"at_utc": "2026-12-12T15:15:26.579047+00:00", "event": "RUN_VERIFIED", "run_id": "peak200-trial1", "started_rps": 200, "success_rps": 199.98666666666668, "transfer_tps": 39.986666666666665, "dropped": 0, "success_ratio": 0.9999333333333333, "invariants": "PASS", "db_transfers": 16040}
+{"at_utc": "2026-12-12T15:15:26.582037+00:00", "event": "RUN_START", "run_id": "peak200-trial2", "rate": 200, "measurement_s": 300}
+{"at_utc": "2026-12-12T15:20:46.173621+00:00", "event": "RUN_VERIFIED", "run_id": "peak200-trial2", "started_rps": 200, "success_rps": 199.99666666666667, "transfer_tps": 40, "dropped": 0, "success_ratio": 0.9999833333333333, "invariants": "PASS", "db_transfers": 28440}
+{"at_utc": "2026-12-12T15:20:46.175915+00:00", "event": "RUN_START", "run_id": "peak200-trial3", "rate": 200, "measurement_s": 300}
+{"at_utc": "2026-12-12T15:26:05.985298+00:00", "event": "RUN_VERIFIED", "run_id": "peak200-trial3", "started_rps": 200, "success_rps": 200, "transfer_tps": 40, "dropped": 0, "success_ratio": 1, "invariants": "PASS", "db_transfers": 40840}

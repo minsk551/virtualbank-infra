@@ -1,0 +1,359 @@
+{
+  "scope": "offline recomputation of historical source JSONL, no new load or service verification",
+  "s2_peak_totals": {
+    "steady": 180000,
+    "success": 179995,
+    "failed": 5,
+    "successful_transfers": 35996
+  },
+  "runs": {
+    "T07/business-trial1": {
+      "rows": 1000,
+      "steady": 800,
+      "success": 800,
+      "failed": 0,
+      "successful_transfers": 160,
+      "operations": {
+        "accounts": {
+          "requests": 400,
+          "p95_ms": 21.48199999999997,
+          "p99_ms": 29.55290000000241
+        },
+        "history": {
+          "requests": 240,
+          "p95_ms": 23.044499999996333,
+          "p99_ms": 33.12170000000333
+        },
+        "transfer": {
+          "requests": 160,
+          "p95_ms": 46.843800000002375,
+          "p99_ms": 70.17770000000019
+        }
+      }
+    },
+    "T07/business-trial2": {
+      "rows": 1000,
+      "steady": 800,
+      "success": 800,
+      "failed": 0,
+      "successful_transfers": 160,
+      "operations": {
+        "accounts": {
+          "requests": 400,
+          "p95_ms": 20.56750000000102,
+          "p99_ms": 24.00460000000021
+        },
+        "history": {
+          "requests": 240,
+          "p95_ms": 25.818099999996775,
+          "p99_ms": 31.56919999999809
+        },
+        "transfer": {
+          "requests": 160,
+          "p95_ms": 46.83039999999892,
+          "p99_ms": 50.58510000000024
+        }
+      }
+    },
+    "T07/business-trial3": {
+      "rows": 1000,
+      "steady": 800,
+      "success": 800,
+      "failed": 0,
+      "successful_transfers": 160,
+      "operations": {
+        "accounts": {
+          "requests": 400,
+          "p95_ms": 21.82300000000032,
+          "p99_ms": 49.48349999999846
+        },
+        "history": {
+          "requests": 240,
+          "p95_ms": 23.48139999999694,
+          "p99_ms": 183.00330000000395
+        },
+        "transfer": {
+          "requests": 160,
+          "p95_ms": 47.83420000000115,
+          "p99_ms": 54.05069999999978
+        }
+      }
+    },
+    "T07/cache-off-trial1": {
+      "rows": 800,
+      "steady": 600,
+      "success": 600,
+      "failed": 0,
+      "successful_transfers": 0,
+      "operations": {
+        "products": {
+          "requests": 600,
+          "p95_ms": 18.556700000001,
+          "p99_ms": 54.78650000000198
+        }
+      }
+    },
+    "T07/cache-off-trial2": {
+      "rows": 800,
+      "steady": 600,
+      "success": 600,
+      "failed": 0,
+      "successful_transfers": 0,
+      "operations": {
+        "products": {
+          "requests": 600,
+          "p95_ms": 21.06640000000334,
+          "p99_ms": 41.51270000000113
+        }
+      }
+    },
+    "T07/cache-off-trial3": {
+      "rows": 800,
+      "steady": 600,
+      "success": 600,
+      "failed": 0,
+      "successful_transfers": 0,
+      "operations": {
+        "products": {
+          "requests": 600,
+          "p95_ms": 17.411299999999756,
+          "p99_ms": 25.83009999999922
+        }
+      }
+    },
+    "T07/cache-on-trial1": {
+      "rows": 800,
+      "steady": 600,
+      "success": 600,
+      "failed": 0,
+      "successful_transfers": 0,
+      "operations": {
+        "products": {
+          "requests": 600,
+          "p95_ms": 18.543799999999464,
+          "p99_ms": 20.907200000001467
+        }
+      }
+    },
+    "T07/cache-on-trial2": {
+      "rows": 800,
+      "steady": 600,
+      "success": 600,
+      "failed": 0,
+      "successful_transfers": 0,
+      "operations": {
+        "products": {
+          "requests": 600,
+          "p95_ms": 23.998799999997573,
+          "p99_ms": 101.16229999999632
+        }
+      }
+    },
+    "T07/cache-on-trial3": {
+      "rows": 800,
+      "steady": 600,
+      "success": 600,
+      "failed": 0,
+      "successful_transfers": 0,
+      "operations": {
+        "products": {
+          "requests": 600,
+          "p95_ms": 18.224499999998443,
+          "p99_ms": 22.21310000000085
+        }
+      }
+    },
+    "T08/dual": {
+      "rows": 4759,
+      "steady": 4759,
+      "success": 4748,
+      "failed": 11,
+      "successful_transfers": 960,
+      "operations": {
+        "accounts": {
+          "requests": 2363,
+          "p95_ms": 21.389900000001944,
+          "p99_ms": 129.11529999999766
+        },
+        "history": {
+          "requests": 1436,
+          "p95_ms": 26.55349999999453,
+          "p99_ms": 215.85629999999946
+        },
+        "transfer": {
+          "requests": 960,
+          "p95_ms": 44.266700000007404,
+          "p99_ms": 51.32890000000043
+        }
+      }
+    },
+    "T08/single": {
+      "rows": 4740,
+      "steady": 4740,
+      "success": 2343,
+      "failed": 2397,
+      "successful_transfers": 480,
+      "operations": {
+        "accounts": {
+          "requests": 2340,
+          "p95_ms": 19.27180000000226,
+          "p99_ms": 273.1948000000266
+        },
+        "history": {
+          "requests": 1440,
+          "p95_ms": 24.56079999999929,
+          "p99_ms": 188.25560000000405
+        },
+        "transfer": {
+          "requests": 960,
+          "p95_ms": 43.26950000002398,
+          "p99_ms": 54.50380000000041
+        }
+      }
+    },
+    "T09/baseline20": {
+      "rows": 1400,
+      "steady": 1200,
+      "success": 1200,
+      "failed": 0,
+      "successful_transfers": 240,
+      "operations": {
+        "accounts": {
+          "requests": 600,
+          "p95_ms": 19.95130000000063,
+          "p99_ms": 117.78740000000107
+        },
+        "history": {
+          "requests": 360,
+          "p95_ms": 23.537100000001374,
+          "p99_ms": 32.19759999999951
+        },
+        "transfer": {
+          "requests": 240,
+          "p95_ms": 43.11119999999937,
+          "p99_ms": 47.812999999994645
+        }
+      }
+    },
+    "T09/peak200-trial1": {
+      "rows": 62000,
+      "steady": 60000,
+      "success": 59996,
+      "failed": 4,
+      "successful_transfers": 11996,
+      "operations": {
+        "accounts": {
+          "requests": 30000,
+          "p95_ms": 19.36019999999553,
+          "p99_ms": 41.46410000001197
+        },
+        "history": {
+          "requests": 18000,
+          "p95_ms": 22.62589999998454,
+          "p99_ms": 39.27849999995669
+        },
+        "transfer": {
+          "requests": 12000,
+          "p95_ms": 42.13900000002468,
+          "p99_ms": 119.71510000000126
+        }
+      }
+    },
+    "T09/peak200-trial2": {
+      "rows": 62000,
+      "steady": 60000,
+      "success": 59999,
+      "failed": 1,
+      "successful_transfers": 12000,
+      "operations": {
+        "accounts": {
+          "requests": 30000,
+          "p95_ms": 21.408499999990454,
+          "p99_ms": 58.79240000000573
+        },
+        "history": {
+          "requests": 18000,
+          "p95_ms": 25.43829999997979,
+          "p99_ms": 49.35670000000391
+        },
+        "transfer": {
+          "requests": 12000,
+          "p95_ms": 46.413699999997334,
+          "p99_ms": 325.46489999999176
+        }
+      }
+    },
+    "T09/peak200-trial3": {
+      "rows": 62000,
+      "steady": 60000,
+      "success": 60000,
+      "failed": 0,
+      "successful_transfers": 12000,
+      "operations": {
+        "accounts": {
+          "requests": 30000,
+          "p95_ms": 19.75649999998859,
+          "p99_ms": 64.92200000000594
+        },
+        "history": {
+          "requests": 18000,
+          "p95_ms": 28.421999999991385,
+          "p99_ms": 72.9030999999959
+        },
+        "transfer": {
+          "requests": 12000,
+          "p95_ms": 42.916499999992084,
+          "p99_ms": 146.0601999999999
+        }
+      }
+    },
+    "T09/ramp100": {
+      "rows": 3999,
+      "steady": 2999,
+      "success": 2999,
+      "failed": 0,
+      "successful_transfers": 599,
+      "operations": {
+        "accounts": {
+          "requests": 1500,
+          "p95_ms": 19.464700000000448,
+          "p99_ms": 90.693299999999
+        },
+        "history": {
+          "requests": 900,
+          "p95_ms": 23.979299999999057,
+          "p99_ms": 33.78799999999683
+        },
+        "transfer": {
+          "requests": 599,
+          "p95_ms": 41.0650999999998,
+          "p99_ms": 45.82839999999851
+        }
+      }
+    },
+    "T09/ramp40": {
+      "rows": 1597,
+      "steady": 1197,
+      "success": 1197,
+      "failed": 0,
+      "successful_transfers": 240,
+      "operations": {
+        "accounts": {
+          "requests": 597,
+          "p95_ms": 27.841099999997823,
+          "p99_ms": 268.56700000000274
+        },
+        "history": {
+          "requests": 360,
+          "p95_ms": 27.938799999996263,
+          "p99_ms": 32.77710000000661
+        },
+        "transfer": {
+          "requests": 240,
+          "p95_ms": 45.15639999999985,
+          "p99_ms": 348.96290000000226
+        }
+      }
+    }
+  }
+}

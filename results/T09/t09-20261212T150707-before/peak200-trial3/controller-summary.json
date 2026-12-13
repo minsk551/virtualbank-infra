@@ -1,0 +1,283 @@
+{
+  "run_id": "peak200-trial3",
+  "started_at_utc": "2026-12-12T15:20:46.242Z",
+  "finished_at_utc": "2026-12-12T15:26:04.090Z",
+  "concurrency": 200,
+  "max_sockets": 200,
+  "unique_customers": 20,
+  "engine": "node-https-open-arrival-s2-v2",
+  "tls_ca_verified": true,
+  "mode": "business",
+  "rate": 200,
+  "warmup_s": 10,
+  "measurement_s": 300,
+  "scheduled": 60000,
+  "dropped_iterations": 0,
+  "scheduler_late_drops": 0,
+  "aborted": false,
+  "attempted": 60000,
+  "success": 60000,
+  "success_ratio": 1,
+  "achieved_rps": 200,
+  "operations": {
+    "accounts": {
+      "attempted": 30000,
+      "success": 30000,
+      "p50_ms": 13.45120000001043,
+      "p95_ms": 19.75649999998859,
+      "p99_ms": 64.92200000000594
+    },
+    "history": {
+      "attempted": 18000,
+      "success": 18000,
+      "p50_ms": 18.549300000013318,
+      "p95_ms": 28.421999999991385,
+      "p99_ms": 72.9030999999959
+    },
+    "transfer": {
+      "attempted": 12000,
+      "success": 12000,
+      "p50_ms": 31.07280000000901,
+      "p95_ms": 42.916499999992084,
+      "p99_ms": 146.0601999999999
+    }
+  },
+  "transfer_tps": 40,
+  "cache_hit_ratio": null,
+  "cache_states": {
+    "HIT": 0,
+    "MISS": 0,
+    "BYPASS": 0,
+    "UNKNOWN": 0
+  },
+  "app_requests": {
+    "app1": 30014,
+    "app2": 29986,
+    "UNKNOWN": 0
+  },
+  "warmup": {
+    "attempted": 2000,
+    "success": 2000,
+    "success_ratio": 1,
+    "achieved_rps": 200,
+    "operations": {
+      "accounts": {
+        "attempted": 1000,
+        "success": 1000,
+        "p50_ms": 12.940999999998894,
+        "p95_ms": 18.601199999999153,
+        "p99_ms": 29.745300000000498
+      },
+      "history": {
+        "attempted": 600,
+        "success": 600,
+        "p50_ms": 17.848500000000058,
+        "p95_ms": 23.058600000000297,
+        "p99_ms": 29.097600000000966
+      },
+      "transfer": {
+        "attempted": 400,
+        "success": 400,
+        "p50_ms": 30.76429999999891,
+        "p95_ms": 60.42139999999927,
+        "p99_ms": 103.14730000000054
+      }
+    },
+    "transfer_tps": 40,
+    "cache_hit_ratio": null,
+    "cache_states": {
+      "HIT": 0,
+      "MISS": 0,
+      "BYPASS": 0,
+      "UNKNOWN": 0
+    },
+    "app_requests": {
+      "app1": 1002,
+      "app2": 998,
+      "UNKNOWN": 0
+    }
+  },
+  "started_rps": 200,
+  "success_over_planned": 1,
+  "actual_mix": {
+    "accounts": 0.5,
+    "history": 0.3,
+    "transfer": 0.2
+  },
+  "load_delivery_ratio": 1,
+  "public_product_sha256": null,
+  "scheduler_lag_p95_ms": 10.497000000003027,
+  "generator_cpu_one_core_peak_pct": 38.372440713431196,
+  "target_met": true,
+  "slo": {
+    "success": true,
+    "latency": true,
+    "cache": true
+  },
+  "resource_summary_by_node": {
+    "db1": {
+      "samples": 28,
+      "sampled_cpu_peak_pct": 50.0,
+      "sampled_cpu_mean_pct": 23.69084119622814,
+      "memory_peak_bytes": 731439104
+    },
+    "db2": {
+      "samples": 28,
+      "sampled_cpu_peak_pct": 5.000000000000004,
+      "sampled_cpu_mean_pct": 0.8863240418118474,
+      "memory_peak_bytes": 627671040
+    },
+    "app1": {
+      "samples": 28,
+      "sampled_cpu_peak_pct": 34.210526315789465,
+      "sampled_cpu_mean_pct": 14.594446323655015,
+      "memory_peak_bytes": 639881216
+    },
+    "app2": {
+      "samples": 28,
+      "sampled_cpu_peak_pct": 37.5,
+      "sampled_cpu_mean_pct": 14.952253818588863,
+      "memory_peak_bytes": 741679104
+    },
+    "ops1": {
+      "samples": 28,
+      "sampled_cpu_peak_pct": 5.000000000000004,
+      "sampled_cpu_mean_pct": 0.4442508710801398,
+      "memory_peak_bytes": 681689088
+    },
+    "edge1": {
+      "samples": 28,
+      "sampled_cpu_peak_pct": 25.0,
+      "sampled_cpu_mean_pct": 11.657675031735183,
+      "memory_peak_bytes": 428486656
+    }
+  },
+  "database_summary": {
+    "samples": 28,
+    "connections_peak": 21,
+    "waiting_locks_peak": 0,
+    "lag_peak_bytes": 54824,
+    "sync_all_samples": true,
+    "wait_event_samples": [
+      {
+        "CPU_or_running": 1,
+        "Client": 9
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 16
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 10
+      },
+      {
+        "CPU_or_running": 2,
+        "Client": 8
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 8
+      },
+      {
+        "CPU_or_running": 4,
+        "Client": 17
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 6,
+        "IPC": 2,
+        "LWLock": 1
+      },
+      {
+        "CPU_or_running": 2,
+        "Client": 8
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 16
+      },
+      {
+        "CPU_or_running": 3,
+        "Client": 7
+      },
+      {
+        "CPU_or_running": 3,
+        "Client": 18
+      },
+      {
+        "CPU_or_running": 2,
+        "Client": 7
+      },
+      {
+        "CPU_or_running": 2,
+        "Client": 5,
+        "IO": 1,
+        "IPC": 2,
+        "LWLock": 1
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 10
+      },
+      {
+        "CPU_or_running": 3,
+        "Client": 10
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 13
+      },
+      {
+        "CPU_or_running": 2,
+        "Client": 19
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 20
+      },
+      {
+        "CPU_or_running": 3,
+        "Client": 8
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 9
+      },
+      {
+        "CPU_or_running": 2,
+        "Client": 8
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 11
+      },
+      {
+        "CPU_or_running": 2,
+        "Client": 16
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 8
+      },
+      {
+        "CPU_or_running": 2,
+        "Client": 8,
+        "IO": 1
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 8
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 20
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 11
+      }
+    ]
+  },
+  "resource_scope": "Includes authentication/warmup/drain samples, not steady-state-only."
+}

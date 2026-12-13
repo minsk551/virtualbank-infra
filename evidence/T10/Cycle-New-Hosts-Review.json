@@ -1,0 +1,49 @@
+{
+  "status": "NEW_IDS_IPS_KEYS_READY_FOR_REVIEW",
+  "run": "C:\\workspace\\virtualbank-stage13-20261213\\local-private\\cycle-20261212T165243479344Z",
+  "approval_hash": "953feeb5fc312affc72060174d130ddd19be119f408fa647e8eba2f6642fa9a3",
+  "hosts": {
+    "app1": {
+      "ip": "192.0.2.6",
+      "vm_id": "149ed513-3bf1-4c06-bdb2-2c60339aa90f",
+      "fingerprint": "256 SHA256:sUKkfY0VoaedxOXISELj6dQcNyI6jXP7tIS+0v6951M 192.0.2.6 (ED25519)"
+    },
+    "app2": {
+      "ip": "192.0.2.15",
+      "vm_id": "804cf0ce-031f-48d9-9550-ec6bd7488c9b",
+      "fingerprint": "256 SHA256:o0oVOSX/U9CzSAALsY3veB9KqI5TqisP9L7AyAxcj5E 192.0.2.15 (ED25519)"
+    },
+    "db1": {
+      "ip": "192.0.2.5",
+      "vm_id": "2ded85dc-ce9f-4e4c-91e2-b02ba0e8fb62",
+      "fingerprint": "256 SHA256:DmLQQw5OghE5cUyy5jn+lArPkWH9ZgOQFEYFt1qFXjI 192.0.2.5 (ED25519)"
+    },
+    "db2": {
+      "ip": "192.0.2.9",
+      "vm_id": "9d303ebd-1380-4c0e-94aa-8aae461979d0",
+      "fingerprint": "256 SHA256:sz7MJg+mOfCwNyO3B8oph6lmfqSX+bNFUEw4tL2WaWw 192.0.2.9 (ED25519)"
+    },
+    "edge1": {
+      "ip": "192.0.2.8",
+      "vm_id": "79566c1b-385b-49ce-a6fb-d2c83a1e10d1",
+      "fingerprint": "256 SHA256:ukCSLEk1VmYwPFcat4yZgAf+Tb/9pDOa7pU+NftymmU 192.0.2.8 (ED25519)"
+    },
+    "ops1": {
+      "ip": "192.0.2.7",
+      "vm_id": "b3dc9b07-51e1-4e4f-80a4-47e3b1761e89",
+      "fingerprint": "256 SHA256:3OPBipgTka1jm3DCf7rqHSFiOj9vMHPM8BZJnCduZ7c 192.0.2.7 (ED25519)"
+    }
+  },
+  "new_data_volume_ids": {
+    "db1": "f6ab8e8c-f1be-4055-a286-0cd635a516ec",
+    "db2": "c8a91193-e597-467c-a7dc-27a0b2a76ae3",
+    "ops1": "62a05b49-2a6f-43de-bdae-0447bc06c62e"
+  },
+  "old_known_hosts_modified": false,
+  "trust_applied": false,
+  "note": "Fingerprints were scanned at API-identified new IPs. Verify against each VM console or another trusted channel before approving. Scan alone is not authenticated proof.",
+  "key_capture_method": "Native Windows ssh.exe; curve25519-sha256; ssh-ed25519; authentication disabled; temporary untrusted candidate file only",
+  "trusted_channel_fingerprint_verification_required": true,
+  "global_ssh_configuration_modified": false,
+  "frozen_cycle_source_modified": false
+}

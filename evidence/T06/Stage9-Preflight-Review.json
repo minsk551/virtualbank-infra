@@ -1,0 +1,583 @@
+{
+  "stage": "T06",
+  "status": "INSPECTION_COMPLETE",
+  "read_only": true,
+  "cloud_changes": false,
+  "guest_changes": false,
+  "secret_values_included": false,
+  "checked_at_utc": "2026-12-12T12:15:07.926351+00:00",
+  "nodes": [
+    {
+      "node": "db1",
+      "identity_verified": true,
+      "root_free_bytes": 15911182336,
+      "disks": [
+        {
+          "size_bytes": 1073741312,
+          "type": "rom",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "305b6743b49cfcde501d90ee302ada58a5272b5f62d4a0b05e03049144f9f4d3",
+          "children": []
+        },
+        {
+          "size_bytes": 21474836480,
+          "type": "disk",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "0096163990d04c346c0ce5a9def022bc9071c4aa42bab70e2fa7a5d656d41dd5",
+          "children": []
+        },
+        {
+          "size_bytes": 20400029184,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 4194304,
+          "type": "part",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 111149056,
+          "type": "part",
+          "fstype": "vfat",
+          "mountpoints": [
+            "/boot/efi"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 21474836480,
+          "type": "disk",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/srv/virtualbank/data"
+          ],
+          "serial_sha256": "bfc1d39e35304cf63b298ae01ea984e0242e35ad91f404eeca058cbab1320140",
+          "children": []
+        },
+        {
+          "size_bytes": 957350400,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/boot"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        }
+      ],
+      "data_mounted": true,
+      "data_path_exists": true,
+      "docker_installed": true,
+      "python3": true,
+      "openssl_installed": true,
+      "data_directory_empty": false,
+      "data_free_bytes": 20873752576,
+      "firewall_active": true,
+      "running_container_count": 1,
+      "containers": [
+        {
+          "image_id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+          "running": true
+        }
+      ],
+      "primary": {
+        "version_num": 180007,
+        "standby": false,
+        "synchronous_commit": "on",
+        "synchronous_standby_names": "",
+        "wal_level": "replica",
+        "fsync": "on",
+        "full_page_writes": "on",
+        "database_bytes": 8804031,
+        "replication_peers": [],
+        "users": 20,
+        "accounts": 40,
+        "transfers": 204,
+        "ledger_entries": 408,
+        "negative_accounts": 0,
+        "total_equals_opening": true
+      },
+      "db_config_files_present": true,
+      "status": "PASS",
+      "disk_observation": "MANUAL_REVIEW_DISK_COUNT"
+    },
+    {
+      "node": "db2",
+      "identity_verified": true,
+      "root_free_bytes": 17651695616,
+      "disks": [
+        {
+          "size_bytes": 1073741312,
+          "type": "rom",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "305b6743b49cfcde501d90ee302ada58a5272b5f62d4a0b05e03049144f9f4d3",
+          "children": []
+        },
+        {
+          "size_bytes": 21474836480,
+          "type": "disk",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "38347c9193ca788f25bb210afe8f3ece2baa45e92083b877f0e56ecb2f948828",
+          "children": []
+        },
+        {
+          "size_bytes": 20400029184,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 4194304,
+          "type": "part",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 111149056,
+          "type": "part",
+          "fstype": "vfat",
+          "mountpoints": [
+            "/boot/efi"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 21474836480,
+          "type": "disk",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "49790a14f7041a94c2fa70dedefc3ebf0e4fb494dfff90cc6e6cdfb22f4795e8",
+          "children": []
+        },
+        {
+          "size_bytes": 957350400,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/boot"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        }
+      ],
+      "data_mounted": false,
+      "data_path_exists": false,
+      "docker_installed": false,
+      "python3": true,
+      "openssl_installed": true,
+      "firewall_active": true,
+      "status": "PASS",
+      "disk_observation": "MANUAL_REVIEW_DISK_COUNT"
+    },
+    {
+      "node": "ops1",
+      "identity_verified": true,
+      "root_free_bytes": 16511909888,
+      "disks": [
+        {
+          "size_bytes": 1073741312,
+          "type": "rom",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "305b6743b49cfcde501d90ee302ada58a5272b5f62d4a0b05e03049144f9f4d3",
+          "children": []
+        },
+        {
+          "size_bytes": 21474836480,
+          "type": "disk",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "bf04a82599c4cd714b70fb68c27d335bff73f1d925c537822d44a3b3e7a75bd9",
+          "children": []
+        },
+        {
+          "size_bytes": 20400029184,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 4194304,
+          "type": "part",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 111149056,
+          "type": "part",
+          "fstype": "vfat",
+          "mountpoints": [
+            "/boot/efi"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 21474836480,
+          "type": "disk",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "35717aea06f51b65e62c9245ea2794f4ef56a8e72c9af22f963deb3daf8342e8",
+          "children": []
+        },
+        {
+          "size_bytes": 957350400,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/boot"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        }
+      ],
+      "data_mounted": false,
+      "data_path_exists": false,
+      "docker_installed": true,
+      "python3": true,
+      "openssl_installed": true,
+      "firewall_active": true,
+      "running_container_count": 2,
+      "containers": [
+        {
+          "image_id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+          "running": true
+        },
+        {
+          "image_id": "sha256:fa79c25e9b860d2be66790bb7278b2dbde23edba65d944b38b99ca907b86e734",
+          "running": true
+        }
+      ],
+      "status": "PASS",
+      "disk_observation": "MANUAL_REVIEW_DISK_COUNT"
+    },
+    {
+      "node": "app1",
+      "identity_verified": true,
+      "root_free_bytes": 16717651968,
+      "disks": [
+        {
+          "size_bytes": 1073741312,
+          "type": "rom",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "305b6743b49cfcde501d90ee302ada58a5272b5f62d4a0b05e03049144f9f4d3",
+          "children": []
+        },
+        {
+          "size_bytes": 21474836480,
+          "type": "disk",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "f19acb38ce86d568c286808dcc6528fe3d434e5a4a1d4567ae08d29881ff8cea",
+          "children": []
+        },
+        {
+          "size_bytes": 20400029184,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 4194304,
+          "type": "part",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 111149056,
+          "type": "part",
+          "fstype": "vfat",
+          "mountpoints": [
+            "/boot/efi"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 957350400,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/boot"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        }
+      ],
+      "data_mounted": false,
+      "data_path_exists": false,
+      "docker_installed": true,
+      "python3": true,
+      "openssl_installed": true,
+      "firewall_active": true,
+      "running_container_count": 1,
+      "containers": [
+        {
+          "image_id": "sha256:fa79c25e9b860d2be66790bb7278b2dbde23edba65d944b38b99ca907b86e734",
+          "running": true
+        }
+      ],
+      "status": "PASS",
+      "disk_observation": "BLANK_APPEARANCE_REQUIRES_VOLUME_UUID_AND_SIGNATURE_CHECK"
+    },
+    {
+      "node": "app2",
+      "identity_verified": true,
+      "root_free_bytes": 16722755584,
+      "disks": [
+        {
+          "size_bytes": 1073741312,
+          "type": "rom",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "305b6743b49cfcde501d90ee302ada58a5272b5f62d4a0b05e03049144f9f4d3",
+          "children": []
+        },
+        {
+          "size_bytes": 21474836480,
+          "type": "disk",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "8b83cb624b3cec05fb2a4e3aa5e8127fb485728717e0fff73c4a1c4844de4766",
+          "children": []
+        },
+        {
+          "size_bytes": 20400029184,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 4194304,
+          "type": "part",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 111149056,
+          "type": "part",
+          "fstype": "vfat",
+          "mountpoints": [
+            "/boot/efi"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 957350400,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/boot"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        }
+      ],
+      "data_mounted": false,
+      "data_path_exists": false,
+      "docker_installed": true,
+      "python3": true,
+      "openssl_installed": true,
+      "firewall_active": true,
+      "running_container_count": 1,
+      "containers": [
+        {
+          "image_id": "sha256:fa79c25e9b860d2be66790bb7278b2dbde23edba65d944b38b99ca907b86e734",
+          "running": true
+        }
+      ],
+      "status": "PASS",
+      "disk_observation": "BLANK_APPEARANCE_REQUIRES_VOLUME_UUID_AND_SIGNATURE_CHECK"
+    },
+    {
+      "node": "edge1",
+      "identity_verified": true,
+      "root_free_bytes": 17007050752,
+      "disks": [
+        {
+          "size_bytes": 1073741312,
+          "type": "rom",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "305b6743b49cfcde501d90ee302ada58a5272b5f62d4a0b05e03049144f9f4d3",
+          "children": []
+        },
+        {
+          "size_bytes": 21474836480,
+          "type": "disk",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "feefb2ea3697f0738d89d8ee9b413f887f4528018e44c545d6e798a2575fa250",
+          "children": []
+        },
+        {
+          "size_bytes": 20400029184,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 4194304,
+          "type": "part",
+          "fstype": null,
+          "mountpoints": [
+            null
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 111149056,
+          "type": "part",
+          "fstype": "vfat",
+          "mountpoints": [
+            "/boot/efi"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        },
+        {
+          "size_bytes": 957350400,
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/boot"
+          ],
+          "serial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "children": []
+        }
+      ],
+      "data_mounted": false,
+      "data_path_exists": false,
+      "docker_installed": true,
+      "python3": true,
+      "openssl_installed": true,
+      "firewall_active": true,
+      "running_container_count": 1,
+      "containers": [
+        {
+          "image_id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+          "running": true
+        }
+      ],
+      "status": "PASS",
+      "disk_observation": "BLANK_APPEARANCE_REQUIRES_VOLUME_UUID_AND_SIGNATURE_CHECK"
+    }
+  ],
+  "quota": {
+    "status": "PASS",
+    "metrics": {
+      "vm": {
+        "limit": 16,
+        "total": 8,
+        "available": 8
+      },
+      "vcpu": {
+        "limit": 16,
+        "total": 15,
+        "available": 1
+      },
+      "ram_mib": {
+        "limit": 32768,
+        "total": 30720,
+        "available": 2048
+      },
+      "volumes": {
+        "limit": 16,
+        "total": 11,
+        "available": 5
+      },
+      "primary_gib": {
+        "limit": 240,
+        "total": 220,
+        "available": 20
+      }
+    },
+    "source": "own listAccounts at inspection time"
+  },
+  "ready_for_changes": false,
+  "next_gate": "Review exact volume ownership/signatures, backup capacity, rollback and configuration diff before any mutation."
+}

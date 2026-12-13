@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-11T08:05:20.882483+00:00",
+  "status": "PASS",
+  "checks": [
+    "typecheck",
+    "build",
+    "compose_config",
+    "python_syntax",
+    "javascript_syntax",
+    "powershell_merge_syntax"
+  ],
+  "dependency_installation": "not performed; unchanged lockfile and retained node_modules",
+  "docker_build_up": "NOT_RUN",
+  "postgres17": "NOT_VERIFIED"
+}

@@ -1,0 +1,12 @@
+{
+    "cloud_init_checks":  6,
+    "exit_code":  0,
+    "image_id":  "sha256:a2e676ec79802748550c5087e33198d9825bd4b4f2b54059cbbcecdce9b93ce1",
+    "shell_checks":  4,
+    "scope":  "STATIC_SYNTHETIC_FIXTURES_ONLY",
+    "nft_checks":  6,
+    "checked_at":  "2026-12-11T14:39:08.8986207Z",
+    "status":  "PASS",
+    "log":  "evidence/T04/linux-validation.txt",
+    "haproxy_checks":  2
+}

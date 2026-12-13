@@ -1,0 +1,42 @@
+{
+  "stage": "T11",
+  "status": "STAGE14_REPORT_AND_SUBMISSION_PACKAGE_COMPLETE_WITH_LIMITATIONS",
+  "student_id": "32220623",
+  "student_name": "김민수",
+  "report_pages": 20,
+  "body_pages": 18,
+  "appendix_pages": 2,
+  "report_md_pdf_text_match": true,
+  "terraform_fmt_validate": "PASS_CURRENT_SUBMISSION",
+  "infra_unit_tests": 48,
+  "checkov_passed": 4,
+  "checkov_negative": "2 legacy + 2 host violations rejected",
+  "known_private_values_checked": 118,
+  "npm_license_packages": 49,
+  "actual_private_ips": "REPLACED_WITH_DOCUMENTATION_ADDRESSES",
+  "terraform_six_measured_sources_unchanged": true,
+  "actual_capacity": {
+    "vms": 6,
+    "vcpu": 11,
+    "ram_gib": 22,
+    "storage_gib": 180,
+    "data_disks": 3
+  },
+  "base_month_cost_partial_hypothetical_krw": 130420,
+  "actual_billing": null,
+  "new_cloud_actions": false,
+  "D_source_or_state_changes": false,
+  "git_upload": false,
+  "lms_submitted": false,
+  "resource_cleanup": false,
+  "limits": [
+    "normal 30min SLO not measured",
+    "S2 no server intervention or post-improvement retest",
+    "Edge SPOF; independent failure domains and auto DB failover unverified",
+    "continuous-write RPO and auto-DR RTO not measured; planned maintenance 1825.891347s exceeds 30min proxy target",
+    "actual billing unknown; hypothetical partial cost model",
+    "gitleaks/history/CVE/complete OS notices audit not run",
+    "original UI/console screenshots unavailable; clearly labelled renders of actual records supplied",
+    "LMS submission/resource cleanup/public Git upload not performed"
+  ]
+}

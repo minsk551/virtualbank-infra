@@ -1,0 +1,46 @@
+{
+  "terraform-fmt": {
+    "exit_code": 0,
+    "expected_exit": 0,
+    "pass": true,
+    "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+  },
+  "terraform-validate": {
+    "exit_code": 0,
+    "expected_exit": 0,
+    "pass": true,
+    "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+  },
+  "infra-tests": {
+    "exit_code": 0,
+    "expected_exit": 0,
+    "pass": true,
+    "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+  },
+  "checkov-current": {
+    "exit_code": 0,
+    "expected_exit": 0,
+    "pass": true,
+    "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+  },
+  "checkov-negative": {
+    "exit_code": 1,
+    "expected_exit": 1,
+    "pass": true,
+    "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+  },
+  "checkov-host-negative": {
+    "exit_code": 1,
+    "expected_exit": 1,
+    "pass": true,
+    "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+  },
+  "terraform_sources": {
+    "main.tf": "891877ba873afa702c73dc7bbf0487b3d80b3164f57240febdbc73e01d9e5864",
+    "outputs.tf": "c49a0cbb6fdb0031b9995db719d7f5f79c3fb542d6c288636eee30287dac39fe",
+    "providers.tf": "57903724acb9ff8491e0509dd514f2a3bfeff03b5b9d29818ddd7b4220b535f6",
+    "security.tf": "b53d117ca9f22219b58098c7882a0969e9e3d5976e0528df153377b8a152d658",
+    "variables.tf": "5727b53b90dfde8b5e249d1567c97dff730873f4012c6591d506659e665e8ce5",
+    "versions.tf": "e618477eebe080a86209b270b47c2c7f4967805bcffc0598a8ebc7b261134668"
+  }
+}

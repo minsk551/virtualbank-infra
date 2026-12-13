@@ -1,0 +1,6 @@
+erDiagram
+    USERS ||--o{ ACCOUNTS : owns
+    USERS ||--o{ TRANSFER_REQUESTS : submits
+    TRANSFERS ||--o| TRANSFER_REQUESTS : identifies
+    ACCOUNTS ||--o{ LEDGER_ENTRIES : records
+    TRANSFERS ||--|{ LEDGER_ENTRIES : balances

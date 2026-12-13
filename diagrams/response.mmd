@@ -1,0 +1,12 @@
+flowchart TD
+    Detect["독립 probe · 지표 · 실패 감지"] --> Classify{"증상/범위 확인"}
+    Classify -->|"App 한 대 장애"| App["불량 backend 제외 · 나머지 App 요청"]
+    Classify -->|"요청 10배 증가"| Load["도구/CPU/DB/지연 병목 확인"]
+    Classify -->|"DB 역할 이상"| Fence["쓰기 차단 · fencing 확인"]
+    Load --> Change["단일 개선안 · TF diff · plan 검토"]
+    Change --> Retest["동일 200 요청/s 재측정"]
+    Fence --> DB["검증된 수동 전환/복구 절차"]
+    App --> Verify["probe 연속 성공 · 거래 불변식"]
+    Retest --> Verify
+    DB --> Verify
+    Verify --> Post["실제 타임라인 · 전후 비교 · 포스트모템"]

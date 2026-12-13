@@ -1,0 +1,123 @@
+{
+  "stage": "T08",
+  "status": "PASS",
+  "audit_type": "offline recomputation of user-executed measurements",
+  "run_id": "t08-20261212T143712",
+  "elapsed_seconds": 573.5285811424255,
+  "runs": [
+    {
+      "condition": "single",
+      "raw_rows": 4740,
+      "probe_rows": 238,
+      "http_status_counts": {
+        "200": 1863,
+        "201": 480,
+        "503": 2397
+      },
+      "scheduled": 4800,
+      "dropped": 60,
+      "success": 2343,
+      "summary_percentiles_windows_recovery_recomputed": "PASS",
+      "resources": {
+        "samples": 22,
+        "db_connections_peak": 7,
+        "db_waiting_locks_peak": 0,
+        "db_replication_lag_peak_bytes": 0,
+        "db_sync_all_samples": true,
+        "nodes": {
+          "app1": {
+            "cpu_peak_pct": 10.256410256410254,
+            "memory_peak_mib": 618.51171875
+          },
+          "app2": {
+            "cpu_peak_pct": 2.4390243902439046,
+            "memory_peak_mib": 508.03125
+          },
+          "db1": {
+            "cpu_peak_pct": 7.499999999999996,
+            "memory_peak_mib": 592.21875
+          },
+          "db2": {
+            "cpu_peak_pct": 2.500000000000002,
+            "memory_peak_mib": 549.33984375
+          },
+          "edge1": {
+            "cpu_peak_pct": 14.28571428571429,
+            "memory_peak_mib": 398.015625
+          },
+          "ops1": {
+            "cpu_peak_pct": 4.878048780487809,
+            "memory_peak_mib": 655.546875
+          }
+        }
+      }
+    },
+    {
+      "condition": "dual",
+      "raw_rows": 4759,
+      "probe_rows": 239,
+      "http_status_counts": {
+        "200": 3788,
+        "201": 960,
+        "503": 11
+      },
+      "scheduled": 4800,
+      "dropped": 41,
+      "success": 4748,
+      "summary_percentiles_windows_recovery_recomputed": "PASS",
+      "resources": {
+        "samples": 21,
+        "db_connections_peak": 6,
+        "db_waiting_locks_peak": 0,
+        "db_replication_lag_peak_bytes": 0,
+        "db_sync_all_samples": true,
+        "nodes": {
+          "app1": {
+            "cpu_peak_pct": 32.49999999999999,
+            "memory_peak_mib": 597.0078125
+          },
+          "app2": {
+            "cpu_peak_pct": 35.0,
+            "memory_peak_mib": 640.23828125
+          },
+          "db1": {
+            "cpu_peak_pct": 7.692307692307687,
+            "memory_peak_mib": 594.04296875
+          },
+          "db2": {
+            "cpu_peak_pct": 4.761904761904767,
+            "memory_peak_mib": 544.73046875
+          },
+          "edge1": {
+            "cpu_peak_pct": 9.523809523809524,
+            "memory_peak_mib": 398.2734375
+          },
+          "ops1": {
+            "cpu_peak_pct": 12.82051282051282,
+            "memory_peak_mib": 650.51171875
+          }
+        }
+      }
+    }
+  ],
+  "runtime_source_hash_match": true,
+  "configuration_hash_unchanged": true,
+  "acknowledged_transfers": 1440,
+  "missing_acknowledged_transfers": 0,
+  "final_invariants": {
+    "users": 20,
+    "accounts": 40,
+    "transfers": 2245,
+    "ledger_entries": 4490,
+    "total_balance": "40000000000",
+    "total_opening": "40000000000",
+    "negative_accounts": 0,
+    "unbalanced_transfers": 0,
+    "bad_ledger_direction": 0,
+    "balance_mismatch": 0,
+    "missing_request": 0,
+    "bad_request": 0
+  },
+  "new_cloud_changes_this_audit": false,
+  "new_load_sent_this_audit": false
+}

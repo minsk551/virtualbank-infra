@@ -1,0 +1,370 @@
+{
+  "reviewed_at": "2026-12-11T15:45:51.906397+09:00",
+  "scope": "T02_DOCUMENTS_AND_CAPACITY_ONLY",
+  "result": "PASS",
+  "checks": [
+    {
+      "name": "document_exists:README_STAGE3.md",
+      "passed": true,
+      "detail": "README_STAGE3.md"
+    },
+    {
+      "name": "document_exists:docs/requirements.md",
+      "passed": true,
+      "detail": "docs/requirements.md"
+    },
+    {
+      "name": "document_exists:docs/api.md",
+      "passed": true,
+      "detail": "docs/api.md"
+    },
+    {
+      "name": "document_exists:docs/database.md",
+      "passed": true,
+      "detail": "docs/database.md"
+    },
+    {
+      "name": "document_exists:docs/architecture.md",
+      "passed": true,
+      "detail": "docs/architecture.md"
+    },
+    {
+      "name": "document_exists:docs/network.md",
+      "passed": true,
+      "detail": "docs/network.md"
+    },
+    {
+      "name": "document_exists:docs/workflows.md",
+      "passed": true,
+      "detail": "docs/workflows.md"
+    },
+    {
+      "name": "document_exists:docs/experiment-plan.md",
+      "passed": true,
+      "detail": "docs/experiment-plan.md"
+    },
+    {
+      "name": "document_exists:docs/cost-model.md",
+      "passed": true,
+      "detail": "docs/cost-model.md"
+    },
+    {
+      "name": "document_exists:docs/stage3-inputs.md",
+      "passed": true,
+      "detail": "docs/stage3-inputs.md"
+    },
+    {
+      "name": "document_exists:docs/stage3-sources.md",
+      "passed": true,
+      "detail": "docs/stage3-sources.md"
+    },
+    {
+      "name": "document_exists:docs/traceability.md",
+      "passed": true,
+      "detail": "docs/traceability.md"
+    },
+    {
+      "name": "document_exists:docs/stage3-handoff.md",
+      "passed": true,
+      "detail": "docs/stage3-handoff.md"
+    },
+    {
+      "name": "document_exists:docs/decisions/ADR-002.md",
+      "passed": true,
+      "detail": "docs/decisions/ADR-002.md"
+    },
+    {
+      "name": "document_exists:docs/environment.md",
+      "passed": true,
+      "detail": "docs/environment.md"
+    },
+    {
+      "name": "document_exists:docs/task-status.md",
+      "passed": true,
+      "detail": "docs/task-status.md"
+    },
+    {
+      "name": "document_exists:ai-log.md",
+      "passed": true,
+      "detail": "ai-log.md"
+    },
+    {
+      "name": "relative_document_links",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "capacity:edge1_base",
+      "passed": true,
+      "detail": {
+        "vm": 6,
+        "vcpu": 11,
+        "ram_gib": 22,
+        "primary_gib": 240,
+        "volumes": 9
+      }
+    },
+    {
+      "name": "quota_arithmetic_only:edge1_base",
+      "passed": true,
+      "detail": {
+        "reserve_gib": 120,
+        "actual_availability_verified": false
+      }
+    },
+    {
+      "name": "capacity:edge1_s2",
+      "passed": true,
+      "detail": {
+        "vm": 7,
+        "vcpu": 13,
+        "ram_gib": 26,
+        "primary_gib": 260,
+        "volumes": 10
+      }
+    },
+    {
+      "name": "quota_arithmetic_only:edge1_s2",
+      "passed": true,
+      "detail": {
+        "reserve_gib": 100,
+        "actual_availability_verified": false
+      }
+    },
+    {
+      "name": "capacity:edge2_base_conditional",
+      "passed": true,
+      "detail": {
+        "vm": 7,
+        "vcpu": 12,
+        "ram_gib": 24,
+        "primary_gib": 260,
+        "volumes": 10
+      }
+    },
+    {
+      "name": "quota_arithmetic_only:edge2_base_conditional",
+      "passed": true,
+      "detail": {
+        "reserve_gib": 100,
+        "actual_availability_verified": false
+      }
+    },
+    {
+      "name": "capacity:edge2_s2_conditional",
+      "passed": true,
+      "detail": {
+        "vm": 8,
+        "vcpu": 14,
+        "ram_gib": 28,
+        "primary_gib": 280,
+        "volumes": 11
+      }
+    },
+    {
+      "name": "quota_arithmetic_only:edge2_s2_conditional",
+      "passed": true,
+      "detail": {
+        "reserve_gib": 80,
+        "actual_availability_verified": false
+      }
+    },
+    {
+      "name": "capacity:edge1_restore",
+      "passed": true,
+      "detail": {
+        "vm": 7,
+        "vcpu": 13,
+        "ram_gib": 26,
+        "primary_gib": 300,
+        "volumes": 11
+      }
+    },
+    {
+      "name": "quota_arithmetic_only:edge1_restore",
+      "passed": true,
+      "detail": {
+        "reserve_gib": 60,
+        "actual_availability_verified": false
+      }
+    },
+    {
+      "name": "capacity:edge2_restore_conditional",
+      "passed": true,
+      "detail": {
+        "vm": 8,
+        "vcpu": 14,
+        "ram_gib": 28,
+        "primary_gib": 320,
+        "volumes": 12
+      }
+    },
+    {
+      "name": "quota_arithmetic_only:edge2_restore_conditional",
+      "passed": true,
+      "detail": {
+        "reserve_gib": 40,
+        "actual_availability_verified": false
+      }
+    },
+    {
+      "name": "diagram_count:docs/architecture.md",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "diagram_source:architecture.mmd",
+      "passed": true,
+      "detail": "source equality only; no renderer executed"
+    },
+    {
+      "name": "diagram_count:docs/database.md",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "diagram_source:database.mmd",
+      "passed": true,
+      "detail": "source equality only; no renderer executed"
+    },
+    {
+      "name": "diagram_count:docs/workflows.md",
+      "passed": true,
+      "detail": 3
+    },
+    {
+      "name": "diagram_source:request.mmd",
+      "passed": true,
+      "detail": "source equality only; no renderer executed"
+    },
+    {
+      "name": "diagram_source:deployment.mmd",
+      "passed": true,
+      "detail": "source equality only; no renderer executed"
+    },
+    {
+      "name": "diagram_source:response.mmd",
+      "passed": true,
+      "detail": "source equality only; no renderer executed"
+    },
+    {
+      "name": "mermaid_fences_balanced",
+      "passed": true,
+      "detail": "All code fences paired"
+    },
+    {
+      "name": "three_workflows",
+      "passed": true,
+      "detail": "request/deployment/response"
+    },
+    {
+      "name": "feature_trace:F01",
+      "passed": true,
+      "detail": "design trace present; no functional test"
+    },
+    {
+      "name": "feature_trace:F02",
+      "passed": true,
+      "detail": "design trace present; no functional test"
+    },
+    {
+      "name": "feature_trace:F03",
+      "passed": true,
+      "detail": "design trace present; no functional test"
+    },
+    {
+      "name": "feature_trace:F04",
+      "passed": true,
+      "detail": "design trace present; no functional test"
+    },
+    {
+      "name": "feature_trace:F05",
+      "passed": true,
+      "detail": "design trace present; no functional test"
+    },
+    {
+      "name": "feature_trace:F06",
+      "passed": true,
+      "detail": "design trace present; no functional test"
+    },
+    {
+      "name": "t00_t01_status",
+      "passed": true,
+      "detail": "user report basis"
+    },
+    {
+      "name": "t02_scope",
+      "passed": true,
+      "detail": "design completion only"
+    },
+    {
+      "name": "unmeasured_capacity",
+      "passed": true,
+      "detail": "no invented usage"
+    }
+  ],
+  "planned_capacity": [
+    {
+      "profile": "edge1_base",
+      "vm": 6,
+      "vcpu": 11,
+      "ram_gib": 22,
+      "primary_gib": 240,
+      "volumes": 9,
+      "reserve_gib": 120
+    },
+    {
+      "profile": "edge1_s2",
+      "vm": 7,
+      "vcpu": 13,
+      "ram_gib": 26,
+      "primary_gib": 260,
+      "volumes": 10,
+      "reserve_gib": 100
+    },
+    {
+      "profile": "edge2_base_conditional",
+      "vm": 7,
+      "vcpu": 12,
+      "ram_gib": 24,
+      "primary_gib": 260,
+      "volumes": 10,
+      "reserve_gib": 100
+    },
+    {
+      "profile": "edge2_s2_conditional",
+      "vm": 8,
+      "vcpu": 14,
+      "ram_gib": 28,
+      "primary_gib": 280,
+      "volumes": 11,
+      "reserve_gib": 80
+    },
+    {
+      "profile": "edge1_restore",
+      "vm": 7,
+      "vcpu": 13,
+      "ram_gib": 26,
+      "primary_gib": 300,
+      "volumes": 11,
+      "reserve_gib": 60
+    },
+    {
+      "profile": "edge2_restore_conditional",
+      "vm": 8,
+      "vcpu": 14,
+      "ram_gib": 28,
+      "primary_gib": 320,
+      "volumes": 12,
+      "reserve_gib": 40
+    }
+  ],
+  "diagram_count": 5,
+  "service_tests_run": false,
+  "cloud_calls_run": false,
+  "mermaid_rendered": false,
+  "limitations": [
+    "Current quota usage, offerings, network controls, entry path and HA are not verified",
+    "Diagram source equality and fence checks do not establish rendering or service correctness"
+  ]
+}

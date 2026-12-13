@@ -1,0 +1,10 @@
+{
+  "helper_owner": "vb_owner",
+  "helper_definer": true,
+  "fixed_search_path": true,
+  "public_execute": false,
+  "runtime_execute": true,
+  "runtime_superuser": false,
+  "runtime_bypassrls": false,
+  "runtime_broad_stats": false
+}

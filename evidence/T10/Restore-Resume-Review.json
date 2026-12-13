@@ -1,0 +1,8 @@
+{
+  "status": "RESTORE_RESUME_COMPLETE_FINAL_AUDIT_PENDING",
+  "frozen_cycle_modified": false,
+  "prior_failure": "NameError before remote.prepare argument evaluation",
+  "resumed": true,
+  "run": "C:\\workspace\\virtualbank-stage13-20261213\\local-private\\cycle-20261212T165243479344Z",
+  "patch_sha256": "a5498c1f349c5ab4c38d7d72f3cd8f7cb68715ef655aee9faea4a844b3cd7659"
+}

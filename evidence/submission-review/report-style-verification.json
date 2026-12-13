@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "pages": 19,
+  "body_pages": 14,
+  "appendix_pages": 5,
+  "pdf_md_paragraph_and_table_match": true,
+  "missing": [],
+  "tables": 25,
+  "figures": 10,
+  "pdf_sha256": "4bb80c7d98943113491edb58a547260b081bb3d1b497977a5a972fceed91fed5",
+  "md_sha256": "8b7dcd1830ce419d1969a13393bfd2b476acf893246e33dafd1e04c4dc084b7b",
+  "original_table_lines_identical": true,
+  "original_image_bytes_identical": true,
+  "original_numeric_values_retained": true,
+  "source_images": [
+    {
+      "path": "diagrams/final-architecture.png",
+      "sha256": "789b8cb4343395e3055ca90eeff8c216f02309b10b3e60c0b70cb1462d232d12"
+    },
+    {
+      "path": "diagrams/final-request.png",
+      "sha256": "a1c409f852eec533fdbdd08c59ad0b464df1fb25275f4102776f907ef761e43f"
+    },
+    {
+      "path": "diagrams/final-deploy.png",
+      "sha256": "eea0b62ccf1a7463e4b4696c67f5e90392e6c4423828210797c90dde243148f8"
+    },
+    {
+      "path": "diagrams/final-response.png",
+      "sha256": "30df257debb77606d5c3e2a38ebc6acc6de3d806c0579505bde094cfeccb9465"
+    },
+    {
+      "path": "evidence/T11/captures/s1-record.png",
+      "sha256": "0a186fccdd403057437477e76f78759ee875dbc571ef6cde51bfd4747a558a3a"
+    },
+    {
+      "path": "evidence/T11/captures/s2-record.png",
+      "sha256": "5f92574e62c3c71769788392b990082ff53fc6b467dc300f56b2a87202a7bd73"
+    },
+    {
+      "path": "evidence/final-review/captures/static-analysis.png",
+      "sha256": "badcbe454f21b3e8cff41d3a45030d7513d0b0eb45c6c605afeb3624691d4dfa"
+    },
+    {
+      "path": "evidence/final-review/captures/static-analysis-negative.png",
+      "sha256": "8ab3a153606aaa9c9f5f5d14a7c21f9917acb44c51179d7954fea9cb33b46846"
+    },
+    {
+      "path": "evidence/final-review/captures/s1-source-view.png",
+      "sha256": "d3e84846df729415615825bde34e88c0f35f1d319d32c8fda1e2dd4136b8d657"
+    },
+    {
+      "path": "evidence/final-review/captures/s2-source-view.png",
+      "sha256": "14e7995f388ab3e12045f3b37276b8d0fb85c19fb3324ab50eb2df1af72ccf8e"
+    }
+  ],
+  "visual_review": "All PDF pages rendered; inspected page contact sheets and selected full-size pages; final version reviewed after layout adjustment",
+  "technical_scope": "No code, setting, measurement, log, screenshot or architecture changes; page references adjusted to section references where needed"
+}

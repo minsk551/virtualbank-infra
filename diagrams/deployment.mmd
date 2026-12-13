@@ -1,0 +1,15 @@
+flowchart TD
+    Spec["설계·버전·대상 확인"] --> Static["fmt · validate · Checkov · 비밀 검사"]
+    Static --> Pass{"검사 통과·예외 근거?"}
+    Pass -->|"아니오"| Fix["수정·재검사"]
+    Fix --> Static
+    Pass -->|"예"| Plan["VPN PC plan · 변경/비용/백업 확인"]
+    Plan --> Review{"사람의 plan 검토"}
+    Review -->|"수정"| Spec
+    Review -->|"적용 결정"| Apply["사용자 apply · bootstrap"]
+    Apply --> Config["보호 파일 주입 · DB 설정 · 단일 migration"]
+    Config --> Apps["App 한 대씩 배포 · readiness · TLS"]
+    Apps --> Test["기능·정합성·접근 smoke · 증거"]
+    Test --> Accepted{"수용 기준 통과?"}
+    Accepted -->|"아니오"| Rollback["이전 digest/설정 복구 · 원인 기록"]
+    Accepted -->|"예"| Record["manifest · 상태 · 관측 기록"]

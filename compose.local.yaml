@@ -1,0 +1,83 @@
+name: virtualbank-stage5
+services:
+  db:
+    image: postgres:18.6-bookworm
+    environment:
+      POSTGRES_USER: vb_owner
+      POSTGRES_DB: virtualbank_local
+      PGDATA: /var/lib/postgresql/18/docker
+      POSTGRES_PASSWORD_FILE: /run/vb/owner-password
+      POSTGRES_INITDB_ARGS: --auth=scram-sha-256 --encoding=UTF8 --no-locale
+    volumes:
+      - vb-stage5-db:/var/lib/postgresql
+      - ./local-private/compose:/run/vb:ro
+    networks: [backend]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U vb_owner -d virtualbank_local]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    logging: &logs
+      driver: json-file
+      options: {max-size: 10m, max-file: '3'}
+  cache:
+    build: .
+    image: virtualbank-stage5:local
+    command: [node, dist/app/src/cache-server.js]
+    environment: {VB_CACHE_HOST: 0.0.0.0, VB_CACHE_PORT: '8081'}
+    networks: [backend]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://127.0.0.1:8081/health/live').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 2s
+      retries: 5
+    logging: *logs
+  init:
+    build: .
+    image: virtualbank-stage5:local
+    command: [node, dist/app/scripts/compose-init.js]
+    volumes:
+      - ./local-private/compose:/run/vb:ro
+      - ./local-private/compose-results:/workspace/local-private/compose-results
+    networks: [backend]
+    depends_on: {db: {condition: service_healthy}}
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging: *logs
+  app_a:
+    build: .
+    image: virtualbank-stage5:local
+    environment: {VB_CONFIG: /run/vb/app-a.json}
+    volumes: [./local-private/compose:/run/vb:ro]
+    ports: [127.0.0.1:8443:8443]
+    networks: [backend, frontend]
+    depends_on: {init: {condition: service_completed_successfully}, cache: {condition: service_started}}
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck: &health
+      test: [CMD, node, -e, "require('https').get('https://127.0.0.1:8443/health/ready',{ca:require('fs').readFileSync('/run/vb/tls.crt')},r=>{r.resume();process.exit(r.statusCode===200?0:1)}).on('error',()=>process.exit(1))"]
+      interval: 5s
+      timeout: 2s
+      retries: 5
+    logging: *logs
+  app_b:
+    image: virtualbank-stage5:local
+    environment: {VB_CONFIG: /run/vb/app-b.json}
+    volumes: [./local-private/compose:/run/vb:ro]
+    ports: [127.0.0.1:8444:8443]
+    networks: [backend, frontend]
+    depends_on: {init: {condition: service_completed_successfully}, cache: {condition: service_started}}
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck: *health
+    logging: *logs
+networks:
+  backend: {internal: true}
+  frontend: {}
+volumes:
+  vb-stage5-db:

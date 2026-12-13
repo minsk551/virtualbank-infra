@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "T03 front, local PG18; not final LMS package",
+  "secret_check": {
+    "method": "allowlist + limited secret patterns + every generated private test password/URL/key",
+    "status": "PASS",
+    "known_values_checked": 86,
+    "gitleaks": "NOT_RUN; not a claim of full secret-scanner coverage"
+  },
+  "links_checked": 15,
+  "zip_crc": "PASS",
+  "extracted_sha256": "PASS",
+  "merge_preview_and_apply_fixture": "PASS",
+  "merge_target_change_rejection": "PASS",
+  "d_apply_executed": false,
+  "runtime_secrets_included": false,
+  "git_or_cloud_mutation": false
+}

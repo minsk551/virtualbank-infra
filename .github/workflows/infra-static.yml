@@ -1,0 +1,69 @@
+name: infra-static
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: infra-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      CHECKOV_SKIP_DOWNLOAD: 'true'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Prepare Python
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements-infra.txt
+      - name: Prepare deterministic offline bootstrap fixtures
+        run: .venv/bin/python scripts/Prepare-PilotFixtures.py
+      - name: Install pinned Terraform
+        run: |
+          curl --fail --silent --show-error -O https://releases.hashicorp.com/terraform/1.16.2/terraform_1.16.2_linux_amd64.zip
+          curl --fail --silent --show-error -O https://releases.hashicorp.com/terraform/1.16.2/terraform_1.16.2_SHA256SUMS
+          grep ' terraform_1.16.2_linux_amd64.zip$' terraform_1.16.2_SHA256SUMS | sha256sum -c -
+          unzip terraform_1.16.2_linux_amd64.zip -d "$RUNNER_TEMP/tf"
+          echo "$RUNNER_TEMP/tf" >> "$GITHUB_PATH"
+          rm terraform_1.16.2_linux_amd64.zip terraform_1.16.2_SHA256SUMS
+      - name: Terraform static and mock plans (no Solid credentials)
+        run: |
+          terraform -chdir=terraform fmt -check -recursive
+          terraform -chdir=terraform init -backend=false -input=false
+          terraform -chdir=terraform validate
+          terraform -chdir=terraform test
+      - name: Checkov and custom policies
+        run: |
+          .venv/bin/checkov -d terraform --framework terraform --external-checks-dir security/checkov --var-file "$PWD/tests/infra/static-inputs.fixture.hcl" --skip-download --compact
+          .venv/bin/python -m unittest discover -s tests/infra -p 'test_*.py'
+      - name: Current-tree secret review
+        run: .venv/bin/python security/scan_secrets.py --root .
+      - name: Confirm both Checkov violations are rejected
+        run: |
+          set +e
+          .venv/bin/checkov -d tests/infra/checkov-negative --framework terraform --external-checks-dir security/checkov --skip-download -o json > "$RUNNER_TEMP/checkov-negative.json"
+          result=$?
+          set -e
+          test "$result" = 1
+          .venv/bin/python -c 'import json,os; r=json.load(open(os.environ["RUNNER_TEMP"]+"/checkov-negative.json")); assert {v["check_id"] for v in r["results"]["failed_checks"]}=={"CKV_VB_1","CKV_VB_2"}'
+      - name: Confirm host-firewall violations are rejected
+        run: |
+          set +e
+          .venv/bin/checkov -d tests/infra/checkov-host-negative --framework terraform --external-checks-dir security/checkov --skip-download -o json > "$RUNNER_TEMP/checkov-host-negative.json"
+          result=$?
+          set -e
+          test "$result" = 1
+          .venv/bin/python -c 'import json,os; r=json.load(open(os.environ["RUNNER_TEMP"]+"/checkov-host-negative.json")); assert {v["check_id"] for v in r["results"]["failed_checks"]}=={"CKV_VB_3","CKV_VB_4"}'
+      - name: Deployment shell syntax
+        run: for script in scripts/solid/*.sh; do bash -n "$script"; done
+      - name: Latest bootstrap and role Linux validators (synthetic only)
+        run: |
+          docker build -t virtualbank-static-validator:stage67 -f config/validation/Dockerfile config/validation
+          .venv/bin/python scripts/Validate-Linux-Stage67.py

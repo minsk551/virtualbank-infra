@@ -1,0 +1,224 @@
+[
+  {
+    "node": "db1",
+    "at_utc": "2026-12-12T14:37:13.971892+00:00",
+    "identity_verified": true,
+    "cpu_pct": 0.0,
+    "memory_total_bytes": 4105183232,
+    "memory_used_bytes": 599318528,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.19164478810116803,
+        "free_bytes": 15910498304
+      },
+      "/srv/virtualbank/data": {
+        "used_fraction": 0.004041384022558936,
+        "free_bytes": 20872749056
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "database": {
+      "version": "180007",
+      "synchronous_commit": "on",
+      "max_connections": 100,
+      "database_bytes": 9762495,
+      "connections": 3,
+      "waiting_locks": 0,
+      "xact_commit": 32586,
+      "blks_read": 653,
+      "blks_hit": 432027,
+      "wal_bytes": "16277519",
+      "sync": true,
+      "lag_bytes": "0"
+    },
+    "invariants": {
+      "users": 20,
+      "accounts": 40,
+      "transfers": 805,
+      "ledger_entries": 1610,
+      "total_balance": "40000000000",
+      "total_opening": "40000000000",
+      "negative_accounts": 0,
+      "unbalanced_transfers": 0,
+      "bad_ledger_direction": 0,
+      "balance_mismatch": 0,
+      "missing_request": 0,
+      "bad_request": 0
+    },
+    "acknowledged_count": 0,
+    "missing_acknowledged": 0,
+    "status": "PASS"
+  },
+  {
+    "node": "db2",
+    "at_utc": "2026-12-12T14:37:13.853121+00:00",
+    "identity_verified": true,
+    "cpu_pct": 0.0,
+    "memory_total_bytes": 4105183232,
+    "memory_used_bytes": 571944960,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.16647098044830388,
+        "free_bytes": 16405983232
+      },
+      "/srv/virtualbank/data": {
+        "used_fraction": 0.004033761719779094,
+        "free_bytes": 20872908800
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "node": "app1",
+    "at_utc": "2026-12-12T14:37:13.838025+00:00",
+    "identity_verified": true,
+    "cpu_pct": 2.500000000000002,
+    "memory_total_bytes": 4105191424,
+    "memory_used_bytes": 598863872,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.15483073731736874,
+        "free_bytes": 16635092992
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "node": "app2",
+    "at_utc": "2026-12-12T14:37:13.850961+00:00",
+    "identity_verified": true,
+    "cpu_pct": 2.4390243902439046,
+    "memory_total_bytes": 4105183232,
+    "memory_used_bytes": 641282048,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.15457164904172715,
+        "free_bytes": 16640192512
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "node": "ops1",
+    "at_utc": "2026-12-12T14:37:13.857411+00:00",
+    "identity_verified": true,
+    "cpu_pct": 0.0,
+    "memory_total_bytes": 4105183232,
+    "memory_used_bytes": 662339584,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.20246781062291064,
+        "free_bytes": 15697473536
+      },
+      "/srv/virtualbank/data": {
+        "used_fraction": 0.0032633228080407584,
+        "free_bytes": 20889055232
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+        "running": true,
+        "oom_killed": false
+      },
+      {
+        "image_id": "sha256:fa79c25e9b860d2be66790bb7278b2dbde23edba65d944b38b99ca907b86e734",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "backup": {
+      "status": "PASS",
+      "completed_at_utc": "2026-12-12T14:31:42.452965+00:00",
+      "encrypted_bytes": 161208,
+      "file_hash_verified": true
+    },
+    "monitoring": {
+      "at_utc": "2026-12-12T14:36:58.197952+00:00",
+      "database": {
+        "sync": true,
+        "lag_bytes": 0,
+        "connections": 12,
+        "database_bytes": 9762495,
+        "slot_retained_bytes": 0,
+        "slot_lost": false
+      },
+      "ops": {
+        "cpu_pct": 0.9568602011028271,
+        "cpu_ticks": [
+          17787,
+          344,
+          10116,
+          4990635,
+          13398,
+          0,
+          532,
+          143
+        ],
+        "memory_total_bytes": 4105183232,
+        "memory_available_bytes": 3453829120,
+        "memory_used_fraction": 0.15866627022216195,
+        "data_free_bytes": 20889059328,
+        "data_free_fraction": 0.9967368726356203
+      },
+      "backup_age_seconds": 317.151682,
+      "alerts": []
+    },
+    "status": "PASS"
+  },
+  {
+    "node": "edge1",
+    "at_utc": "2026-12-12T14:37:13.965954+00:00",
+    "identity_verified": true,
+    "cpu_pct": 0.0,
+    "memory_total_bytes": 2062663680,
+    "memory_used_bytes": 416325632,
+    "vcpus": 1,
+    "disks": {
+      "/": {
+        "used_fraction": 0.13600656939653455,
+        "free_bytes": 17005600768
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "run_id": "baseline20",
+  "started_at_utc": "2026-12-12T15:07:09.766Z",
+  "finished_at_utc": "2026-12-12T15:08:27.431Z",
+  "concurrency": 200,
+  "max_sockets": 200,
+  "unique_customers": 20,
+  "engine": "node-https-open-arrival-s2-v2",
+  "tls_ca_verified": true,
+  "mode": "business",
+  "rate": 20,
+  "warmup_s": 10,
+  "measurement_s": 60,
+  "scheduled": 1200,
+  "dropped_iterations": 0,
+  "scheduler_late_drops": 0,
+  "aborted": false,
+  "attempted": 1200,
+  "success": 1200,
+  "success_ratio": 1,
+  "achieved_rps": 20,
+  "operations": {
+    "accounts": {
+      "attempted": 600,
+      "success": 600,
+      "p50_ms": 15.712999999999738,
+      "p95_ms": 19.95130000000063,
+      "p99_ms": 117.78740000000107
+    },
+    "history": {
+      "attempted": 360,
+      "success": 360,
+      "p50_ms": 19.169699999998556,
+      "p95_ms": 23.537100000001374,
+      "p99_ms": 32.19759999999951
+    },
+    "transfer": {
+      "attempted": 240,
+      "success": 240,
+      "p50_ms": 37.87770000000455,
+      "p95_ms": 43.11119999999937,
+      "p99_ms": 47.812999999994645
+    }
+  },
+  "transfer_tps": 4,
+  "cache_hit_ratio": null,
+  "cache_states": {
+    "HIT": 0,
+    "MISS": 0,
+    "BYPASS": 0,
+    "UNKNOWN": 0
+  },
+  "app_requests": {
+    "app1": 602,
+    "app2": 598,
+    "UNKNOWN": 0
+  },
+  "warmup": {
+    "attempted": 200,
+    "success": 200,
+    "success_ratio": 1,
+    "achieved_rps": 20,
+    "operations": {
+      "accounts": {
+        "attempted": 100,
+        "success": 100,
+        "p50_ms": 17.85440000000017,
+        "p95_ms": 130.58770000000004,
+        "p99_ms": 297.2301000000007
+      },
+      "history": {
+        "attempted": 60,
+        "success": 60,
+        "p50_ms": 19.9354000000003,
+        "p95_ms": 23.95390000000043,
+        "p99_ms": 32.09339999999975
+      },
+      "transfer": {
+        "attempted": 40,
+        "success": 40,
+        "p50_ms": 39.91949999999997,
+        "p95_ms": 49.78180000000066,
+        "p99_ms": 60.35080000000016
+      }
+    },
+    "transfer_tps": 4,
+    "cache_hit_ratio": null,
+    "cache_states": {
+      "HIT": 0,
+      "MISS": 0,
+      "BYPASS": 0,
+      "UNKNOWN": 0
+    },
+    "app_requests": {
+      "app1": 100,
+      "app2": 100,
+      "UNKNOWN": 0
+    }
+  },
+  "started_rps": 20,
+  "success_over_planned": 1,
+  "actual_mix": {
+    "accounts": 0.5,
+    "history": 0.3,
+    "transfer": 0.2
+  },
+  "load_delivery_ratio": 1,
+  "public_product_sha256": null,
+  "scheduler_lag_p95_ms": 14.65520000000106,
+  "generator_cpu_one_core_peak_pct": 7.817803197301554,
+  "target_met": true,
+  "slo": {
+    "success": true,
+    "latency": true,
+    "cache": true
+  },
+  "resource_summary_by_node": {
+    "db1": {
+      "samples": 7,
+      "sampled_cpu_peak_pct": 7.499999999999996,
+      "sampled_cpu_mean_pct": 2.4825783972125444,
+      "memory_peak_bytes": 624271360
+    },
+    "db2": {
+      "samples": 7,
+      "sampled_cpu_peak_pct": 2.500000000000002,
+      "sampled_cpu_mean_pct": 0.7055749128919866,
+      "memory_peak_bytes": 581398528
+    },
+    "app1": {
+      "samples": 7,
+      "sampled_cpu_peak_pct": 7.8947368421052655,
+      "sampled_cpu_mean_pct": 2.2267206477732806,
+      "memory_peak_bytes": 620347392
+    },
+    "app2": {
+      "samples": 7,
+      "sampled_cpu_peak_pct": 38.46153846153846,
+      "sampled_cpu_mean_pct": 6.914812829446977,
+      "memory_peak_bytes": 704233472
+    },
+    "ops1": {
+      "samples": 7,
+      "sampled_cpu_peak_pct": 15.789473684210531,
+      "sampled_cpu_mean_pct": 2.2556390977443614,
+      "memory_peak_bytes": 674361344
+    },
+    "edge1": {
+      "samples": 7,
+      "sampled_cpu_peak_pct": 5.000000000000004,
+      "sampled_cpu_mean_pct": 1.42857142857143,
+      "memory_peak_bytes": 425639936
+    }
+  },
+  "database_summary": {
+    "samples": 7,
+    "connections_peak": 7,
+    "waiting_locks_peak": 0,
+    "lag_peak_bytes": 0,
+    "sync_all_samples": true,
+    "wait_event_samples": [
+      {
+        "CPU_or_running": 1,
+        "Client": 2
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 3
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 3
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 6
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 3
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 3
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 4
+      }
+    ]
+  },
+  "resource_scope": "Includes authentication/warmup/drain samples, not steady-state-only."
+}

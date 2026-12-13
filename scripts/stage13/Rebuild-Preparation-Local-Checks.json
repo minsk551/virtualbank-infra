@@ -1,0 +1,18 @@
+{
+  "stage": "T10",
+  "status": "REBUILD_PREFLIGHT_READY_NOT_EXECUTED",
+  "restore": "VERIFIED_19.062_SECONDS",
+  "destroy_plan": "VERIFIED_FULL_SCOPE_NORMAL_DRIFT_ZERO",
+  "destroy_plan_sha256": "728a8c18222babca769147dba20711452a4b05665e7b9c9d817d4609052a0e8c",
+  "local_backup_authenticated": true,
+  "pki_credentials_fixture_present": true,
+  "pinned_image_archives_sha256": "PASS",
+  "unit_tests": 15,
+  "python_compile": "PASS",
+  "powershell_parse": "PASS",
+  "live_quota_read": "PENDING_USER_AUTHENTICATED_PC",
+  "empty_state_creation_rehearsal": "PENDING_USER_AUTHENTICATED_PC",
+  "cloud_resources_changed": false,
+  "destroy_apply_executed": false,
+  "stage13_complete": false
+}

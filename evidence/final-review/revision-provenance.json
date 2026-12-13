@@ -1,0 +1,48 @@
+{
+  "original_zip_sha256": "12adadd16a5ef6f918caa2749afeb68ee50b776e9ccc48143435e90b51e925c3",
+  "purpose": "Local evidence/documentation remediation; no new cloud measurements",
+  "modified_existing_files": [
+    {
+      "path": "README.md",
+      "original_sha256": "d5e7c532da64d8b67f36f1bc7c9702e570ec5a35858b623761633c72d3c18bac",
+      "revised_sha256": "bc99f50ce1a800565f0e5b2fb8e02af8e2ad2e881b7b8e0d527e383e78907705"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "original_sha256": "49e3d302e8b40c2afc7a45e2ad490d423d8e62c2e42a3b1c87c467e7117c7347",
+      "revised_sha256": "72b75cbb8141dc5840773e4d1ecb1b87b9eaccc0de57fb76df8dab02fbb7ac78"
+    },
+    {
+      "path": "ai-log.md",
+      "original_sha256": "4802a1e0486cee2852c7b99f94c09ddd44dbc7f3e6a8db57b27178fce53b5f98",
+      "revised_sha256": "30cb2266fdfc5e25746bf1bd4f643ddf0f0b2a29b8850002027160097d37e07e"
+    },
+    {
+      "path": "docs/REPORT.md",
+      "original_sha256": "23e3b1bc482b52f5a19f40a8fb3eec7795cfc87b4fb18dd07937ac618d9f5f6b",
+      "revised_sha256": "4c546d46cf7e234925873d263599857844fe9e6a63744bd3ecefdde3ace806b8"
+    },
+    {
+      "path": "docs/REPORT.pdf",
+      "original_sha256": "a3f9ef6b0c47cab8c5750aa8af9f528dc06a72aef695bd39cf6e947f99b5cdf5",
+      "revised_sha256": "e62d72e7666fd9f0c7b20e87b217b993096480f86cd1f884991e87cf32e337fe"
+    },
+    {
+      "path": "docs/cost-final.md",
+      "original_sha256": "9df07f52b539044c944a69032501de2a8611411aa9e23cbb40e07f07d5f34af6",
+      "revised_sha256": "7247a40bf8fb5f9ed3b64ee91b4d2cbc83c57ed238f2fdeeb9c7c131840bf901"
+    },
+    {
+      "path": "docs/task-status.md",
+      "original_sha256": "5d002ff7413029219f5a21bbdb5f8c021de67c2c8dcceef6b9791393560c0bb8",
+      "revised_sha256": "b532c35766f70972392ee0d1553b6349e3c70e58eefdbb11131476287b28c7be"
+    },
+    {
+      "path": "scripts/stage14/render-report.py",
+      "original_sha256": "cde36089d86e53bc9bf9a942e934c9bb489e260b2b38f0a7729497058d8f65c7",
+      "revised_sha256": "cc9969c0a600dffbe58093c4739df85528c7cc7e5ba0daecea05d31669641572"
+    }
+  ],
+  "historical_evidence": "T07/T08/T09/T10/T11 records remain historical; latest current report/generation proof is final-review",
+  "new_files_list": "See submission-manifest.json; original manifest is retained inside the backup ZIP"
+}

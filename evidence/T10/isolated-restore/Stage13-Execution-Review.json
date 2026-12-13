@@ -1,0 +1,86 @@
+{
+  "stage": "T10",
+  "status": "ISOLATED_RESTORE_COMPLETE_RECREATION_PENDING",
+  "started_at_utc": "2026-12-12T16:05:06.523574+00:00",
+  "token": "t10-20261212t160506522570z",
+  "production_overwritten": false,
+  "cloud_changes": false,
+  "destroy_apply": "NOT_EXECUTED",
+  "service_rto_seconds": null,
+  "prior_restore_diagnostic": {
+    "name": "vb-t10-20261212t155617688933z",
+    "running": false,
+    "exit_code": 0,
+    "oom_killed": false,
+    "network": "none",
+    "published_ports": false,
+    "lifecycle_events": [
+      {
+        "event": "ready",
+        "at_utc": "2026-12-12T15:56:29.373019748Z"
+      },
+      {
+        "event": "shutdown",
+        "at_utc": "2026-12-12T15:56:30.126380184Z"
+      },
+      {
+        "event": "init_complete",
+        "at_utc": "2026-12-12T15:56:30.185196135Z"
+      },
+      {
+        "event": "ready",
+        "at_utc": "2026-12-12T15:56:30.269360578Z"
+      },
+      {
+        "event": "shutdown",
+        "at_utc": "2026-12-12T15:56:30.567687021Z"
+      }
+    ],
+    "raw_logs_returned": false,
+    "controller_ready_at_utc": "2026-12-12T15:56:29.475646+00:00",
+    "init_completed_after_controller_ready": true,
+    "original_pg_restore_stderr": "NOT_RETAINED_CAUSE_NOT_CONFIRMED"
+  },
+  "restore_elapsed_seconds": 19.062000000005355,
+  "restore_rto_scope": "Backup selection/download/authentication/container initialization/pg_restore/invariant validation; excludes production service failover.",
+  "rpo_observation": {
+    "backup_snapshot_age_at_cutoff_seconds": 204.918437,
+    "reference_transfer_count": 40840,
+    "restored_transfer_count": 40840,
+    "missing_reference_transfers": 0,
+    "unexpected_restored_transfers": 0,
+    "table_fingerprints_equal": true,
+    "service_rto_seconds": null,
+    "rpo_time_of_missing_commits_seconds": null,
+    "rpo_limit": "Snapshot freshness is not commit loss duration. No production disaster or service recovery injected."
+  },
+  "reference_stable_during_restore": true,
+  "restored_invariants": {
+    "users": 20,
+    "accounts": 40,
+    "transfers": 40840,
+    "ledger_entries": 81680,
+    "total_balance": "40000000000",
+    "total_opening": "40000000000",
+    "negative_accounts": 0,
+    "unbalanced_transfers": 0,
+    "bad_ledger_direction": 0,
+    "balance_mismatch": 0,
+    "missing_request": 0,
+    "bad_request": 0
+  },
+  "backup_id": "20261212T160146218856Z",
+  "encrypted_backup_sha256": "b194935661cfbd6ba5a8342d49deab8795f0790ec2061f8587ec3be4be3e2555",
+  "backup_pc_preserved": true,
+  "state_pc_preserved": true,
+  "private_key_uploaded": false,
+  "plaintext_file_created": false,
+  "restored_snapshot_match": true,
+  "isolated_container": {
+    "stopped": true,
+    "data_preserved": true
+  },
+  "production_https": "PASS",
+  "finished_at_utc": "2026-12-12T16:05:49.318864+00:00",
+  "stage13_complete": false
+}

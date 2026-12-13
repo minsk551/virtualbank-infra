@@ -1,0 +1,33 @@
+{
+  "stage": "T10",
+  "status": "USER_RECLAMATION_CAPABILITY_TRUE_REBUILD_KIT_STILL_PENDING",
+  "cloud_changes": false,
+  "guest_changes": false,
+  "destroy_apply_executed": false,
+  "full_recreation_complete": false,
+  "current_app_recovery_artifact": {
+    "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+    "archive_sha256": "1cd7fa3505d29b4c7bb58b7c7cdface6da9394e8ed84168599471303d8de52b2",
+    "bytes": 80233969,
+    "sync_helper_sql_sha256": "2d9eb9f3775f4252265a806d55a5c8458f5d6b155befc3604adea50297f6a710",
+    "base_stage8_image_alone_is_insufficient": true,
+    "source": "Preserved T06 repair manifest + patched archive + helper SQL"
+  },
+  "capabilities": {
+    "user_expunge_recover_allowed": true,
+    "destroyed_vm_visible_to_user": true,
+    "cloudstack_version": "4.19.2.0",
+    "permission_is_execution_test": false
+  },
+  "observed_running_images": {
+    "app1": [
+      "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5"
+    ],
+    "app2": [
+      "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5"
+    ]
+  },
+  "patched_archive_matches_both_live_apps": true,
+  "next": "Prepare a concrete same-code destroy/recreate strategy. Current expunge=false code does not request immediate reclamation. Any expunge=true change or separate expunge action needs an explicit reviewed scope and authorization; capability is not an execution guarantee.",
+  "checked_at_utc": "2026-12-12T16:27:42.974249+00:00"
+}

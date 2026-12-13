@@ -1,0 +1,13 @@
+{
+  "standby": false,
+  "synchronous_commit": "on",
+  "partners": "FIRST 1 (db2)",
+  "peers": [
+    {
+      "application_name": "db2",
+      "state": "streaming",
+      "sync_state": "sync",
+      "lag_bytes": 0
+    }
+  ]
+}

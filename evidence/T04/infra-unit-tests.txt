@@ -1,0 +1,37 @@
+test_normal_plan (test_infra.PolicyTests.test_normal_plan) ... ok
+test_public_db_rejected (test_infra.PolicyTests.test_public_db_rejected) ... ok
+test_public_ssh_rejected (test_infra.PolicyTests.test_public_ssh_rejected) ... ok
+test_replacement_visible (test_infra.PolicyTests.test_replacement_visible) ... ok
+test_unknown_or_empty_rejected (test_infra.PolicyTests.test_unknown_or_empty_rejected) ... ok
+test_unknown_source_rejected (test_infra.PolicyTests.test_unknown_source_rejected) ... ok
+test_cache_disabled (test_infra.RenderTests.test_cache_disabled) ... ok
+test_image_without_digest_rejected (test_infra.RenderTests.test_image_without_digest_rejected) ... ok
+test_insecure_db_rejected (test_infra.RenderTests.test_insecure_db_rejected) ... ok
+test_six_roles_and_tls (test_infra.RenderTests.test_six_roles_and_tls) ... ok
+test_sync_disabled_rejected (test_infra.RenderTests.test_sync_disabled_rejected) ... ok
+test_wide_ssh_rejected (test_infra.RenderTests.test_wide_ssh_rejected) ... ok
+test_documentation_placeholder (test_infra.ScannerTests.test_documentation_placeholder) ... ok
+test_planted_token_and_key_detected_without_echo (test_infra.ScannerTests.test_planted_token_and_key_detected_without_echo) ... ok
+test_allowlist_excludes_credentials_userdata_nics (test_inventory.InventoryTests.test_allowlist_excludes_credentials_userdata_nics) ... ok
+test_queries_only_allowlist_and_exports_no_key (test_inventory.InventoryTests.test_queries_only_allowlist_and_exports_no_key) ... ok
+test_preview_apply_repeat_backup_conflict (test_merge.MergeTests.test_preview_apply_repeat_backup_conflict) ... ok
+test_traversal_refused (test_merge.MergeTests.test_traversal_refused) ... ok
+test_conflicting_security_path_rejected (test_pilot.BootstrapTests.test_conflicting_security_path_rejected) ... ok
+test_known_user_conflict_rejected (test_pilot.BootstrapTests.test_known_user_conflict_rejected) ... ok
+test_original_apt_packages_and_commands_preserved (test_pilot.BootstrapTests.test_original_apt_packages_and_commands_preserved) ... ok
+test_original_tampering_rejected (test_pilot.BootstrapTests.test_original_tampering_rejected) ... ok
+test_shell_script_bytes_preserved_as_mime_part (test_pilot.BootstrapTests.test_shell_script_bytes_preserved_as_mime_part) ... ok
+test_SG_or_destruction_rejected (test_pilot.HostPlanTests.test_SG_or_destruction_rejected) ... ok
+test_db_client_source_rejected (test_pilot.HostPlanTests.test_db_client_source_rejected) ... ok
+test_missing_firewall_rejected (test_pilot.HostPlanTests.test_missing_firewall_rejected) ... ok
+test_normal_host_plan (test_pilot.HostPlanTests.test_normal_host_plan) ... ok
+test_unknown_bootstrap_rejected (test_pilot.HostPlanTests.test_unknown_bootstrap_rejected) ... ok
+test_wide_ssh_rejected (test_pilot.HostPlanTests.test_wide_ssh_rejected) ... ok
+test_no_original_file_needed_or_claimed (test_standalone.StandaloneTests.test_no_original_file_needed_or_claimed) ... ok
+test_provenance_and_security (test_standalone.StandaloneTests.test_provenance_and_security) ... ok
+test_windows_default_does_not_add_crlf_to_generated_scripts (test_validator_newlines.ValidatorNewlineTests.test_windows_default_does_not_add_crlf_to_generated_scripts) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.489s
+
+OK

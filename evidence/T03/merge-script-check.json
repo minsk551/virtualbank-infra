@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "preview_did_not_write": true,
+  "fixture_apply_hashes": "PASS",
+  "replay_preview": "PASS",
+  "target_change_rejected": true,
+  "backup_journal_present": true,
+  "d_apply_executed": false
+}

@@ -1,0 +1,102 @@
+{
+  "stage": "T09",
+  "token": "t09-20261212T150707-before",
+  "label": "before",
+  "concurrency": 200,
+  "max_sockets": 200,
+  "unique_customers": 20,
+  "warmup_s": 10,
+  "matrix": [
+    [
+      "baseline20",
+      20,
+      60
+    ],
+    [
+      "ramp40",
+      40,
+      30
+    ],
+    [
+      "ramp100",
+      100,
+      30
+    ],
+    [
+      "peak200-trial1",
+      200,
+      300
+    ],
+    [
+      "peak200-trial2",
+      200,
+      300
+    ],
+    [
+      "peak200-trial3",
+      200,
+      300
+    ]
+  ],
+  "change_note": "",
+  "base_database": {
+    "version": "180007",
+    "synchronous_commit": "on",
+    "max_connections": 100,
+    "database_bytes": 11613887,
+    "connections": 3,
+    "waiting_locks": 0,
+    "wait_events": {
+      "CPU_or_running": 1,
+      "Client": 2
+    },
+    "xact_commit": 54139,
+    "blks_read": 654,
+    "blks_hit": 928251,
+    "wal_bytes": "22313721",
+    "sync": true,
+    "lag_bytes": "0"
+  },
+  "base_invariants": {
+    "users": 20,
+    "accounts": 40,
+    "transfers": 2245,
+    "ledger_entries": 4490,
+    "total_balance": "40000000000",
+    "total_opening": "40000000000",
+    "negative_accounts": 0,
+    "unbalanced_transfers": 0,
+    "bad_ledger_direction": 0,
+    "balance_mismatch": 0,
+    "missing_request": 0,
+    "bad_request": 0
+  },
+  "node_version": "v22.21.0",
+  "source_sha256": {
+    "guest-read.py": "a5b029320312fb17955a64b29987cd94e09ec7026416ffa65c1d7d18ba11ddf7",
+    "invariants.sql": "08e604bffa0cdcf288fea8f9c2b93f4105ff6218232331bd273a6ea922fcb3cf",
+    "Run-Stage12.ps1": "54daa86a0247b8bf48328cadb19c010190e58b07e0c58f3cf491077c58be5acf",
+    "run-stage12.py": "d422f60ef6e35ffb9e3016083d30b461c56362b7f38fb232a9b133d829fcca3d",
+    "s2-load.mjs": "804edff2ede6dd1f9d0a84165e9c5cec1d0c74ce1c2d8689191c9fb18a099900",
+    "test_s2.mjs": "ded218b63b1b814c74696beb2350cc40afc13852cc2e82b72d87df8772444d2a",
+    "test_stage12.py": "4609448b7d8b42d2a8e2bd82e869a28f4f14d8614045a3663d9bd618a667f79c",
+    "verify-final.mjs": "11fe34308487ac887664f0b1093688a784ed059eae81a4809e7481f9c4cef323"
+  },
+  "terraform_source_sha256": {
+    "terraform/main.tf": "891877ba873afa702c73dc7bbf0487b3d80b3164f57240febdbc73e01d9e5864",
+    "terraform/outputs.tf": "c49a0cbb6fdb0031b9995db719d7f5f79c3fb542d6c288636eee30287dac39fe",
+    "terraform/providers.tf": "57903724acb9ff8491e0509dd514f2a3bfeff03b5b9d29818ddd7b4220b535f6",
+    "terraform/security.tf": "b53d117ca9f22219b58098c7882a0969e9e3d5976e0528df153377b8a152d658",
+    "terraform/variables.tf": "5727b53b90dfde8b5e249d1567c97dff730873f4012c6591d506659e665e8ce5",
+    "terraform/versions.tf": "e618477eebe080a86209b270b47c2c7f4967805bcffc0598a8ebc7b261134668"
+  },
+  "limitations": [
+    "20 unique customers/40 accounts, up to 200 concurrent requests; not 200 unique customers.",
+    "50/30/20 scheduled account/history/transfer mix; drops may alter actual mix.",
+    "Rolling database without reset; report changing history size and cache warmth.",
+    "CPU is a 200ms sample at about 10s intervals, not continuous saturation evidence.",
+    "Before and after server comparison remains pending until a measured intervention is reviewed and rerun.",
+    "Short tests do not prove the 30-minute SLO.",
+    "Solid price unknown: unchanged allocation has zero incremental allocated resources, not proven zero actual bill."
+  ]
+}

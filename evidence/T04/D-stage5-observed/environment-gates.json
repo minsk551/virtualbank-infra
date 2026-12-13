@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-11",
+  "postgres17_required_by_assignment": false,
+  "source": "기말과제_안내서_수강생용 (1)(1).pdf pp1-7 directly read",
+  "original17_requirement": "T02 selected design version; no mandatory assignment DB vendor/version",
+  "user_update": "PostgreSQL17 not installed; continue PostgreSQL18; no Docker permission change or installation",
+  "local_actual": "PostgreSQL18.6",
+  "postgres17_compatibility": "NOT_VERIFIED",
+  "docker_daemon": "ACCESS_DENIED_named_pipe_dockerDesktopLinuxEngine",
+  "compose_config": "PASS",
+  "compose_build_up": "NOT_RUN_BLOCKED",
+  "d_write": "NOT_PERMITTED_NOT_PERFORMED"
+}

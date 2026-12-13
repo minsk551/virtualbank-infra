@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-11T08:05:30.427028+00:00",
+  "status": "PASS",
+  "reviewed_source_files": 140,
+  "required_test_sources": "PASS",
+  "crc_and_extraction_hashes": "PASS",
+  "merge_fixture": {
+    "preview": "PASS",
+    "apply": "PASS",
+    "idempotent_reapply": "PASS",
+    "conflict_rejected": "PASS",
+    "backup_journal": "PASS",
+    "file_hashes": "PASS",
+    "D_actual_apply": false
+  },
+  "secret_review": {
+    "status": "PASS",
+    "generated_credential_values_checked": 20095,
+    "patterns": "private key PEM, AWS-like, GitHub-like, generated credentials and connection URLs",
+    "gitleaks": "NOT_RUN_NOT_INSTALLED",
+    "scope": "selected package files; no Git history scan or blanket secret-free guarantee"
+  },
+  "final_receipt": "delivery-manifest.json next to the ZIP records final ZIP bytes/hash and independent final extraction",
+  "not_claimed": [
+    "Docker runtime",
+    "cloud",
+    "PostgreSQL17",
+    "Git history secret scan"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "run_id": "stage5-1796975240268-5de97493",
+  "full_seed": "full-seed.json",
+  "credential_generation": "credential-generation.json",
+  "source_fixture": "excluded local-private of that isolated cluster",
+  "postgres17_verified": false
+}

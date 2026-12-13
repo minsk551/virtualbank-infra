@@ -1,0 +1,12 @@
+{
+  "profile": "local",
+  "origin": "https://localhost:8443",
+  "key_id": "local-v1",
+  "signing_key_file": "<ABSOLUTE_PATH_TO_local-private/signing-key>",
+  "database_url": "postgresql://vb_runtime:<GENERATED_LOCAL_PASSWORD>@127.0.0.1:55432/virtualbank",
+  "require_sync": false,
+  "port": 8443,
+  "cache_url": "http://localhost:8081",
+  "operations_token_file": "<ABSOLUTE_PATH_TO_local-private/ops-token>",
+  "tls": {"cert":"<ABSOLUTE_PATH_TO_CERTIFICATE>","key":"<ABSOLUTE_PATH_TO_PRIVATE_KEY>"}
+}

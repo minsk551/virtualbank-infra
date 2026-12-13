@@ -1,0 +1,115 @@
+{
+  "stage": "T06_REPLICATION",
+  "status": "REPLICATION_CONFIGURED_T06_REMAINS_IN_PROGRESS",
+  "approved_review_sha256": "8abebc868473e1985eea7bbdbda6721b3c62ed4b149c38c5fcfd860c501d2c59",
+  "started_at_utc": "2026-12-12T12:31:45.222712+00:00",
+  "events": [
+    {
+      "at_utc": "2026-12-12T12:32:02.648155+00:00",
+      "status": "PASS",
+      "node": "db2",
+      "phase": "disk-inspect",
+      "result": {
+        "volume_identity_match": true,
+        "root_excluded": true,
+        "size_bytes": 21474836480,
+        "existing_filesystem": null,
+        "signature_count": 0,
+        "expected_filesystem_match": false,
+        "verified_blank": true,
+        "format_performed": false
+      }
+    },
+    {
+      "at_utc": "2026-12-12T12:32:03.866089+00:00",
+      "status": "PASS",
+      "node": "db1",
+      "phase": "primary-prepare",
+      "result": {
+        "replication_role": true,
+        "hba_db2_only": true,
+        "synchronous_enabled": false
+      }
+    },
+    {
+      "at_utc": "2026-12-12T12:33:00.835820+00:00",
+      "status": "PASS",
+      "node": "db2",
+      "phase": "standby",
+      "result": {
+        "standby": true,
+        "receiver_streaming": true
+      }
+    },
+    {
+      "at_utc": "2026-12-12T12:33:02.371287+00:00",
+      "status": "PASS",
+      "node": "db1",
+      "phase": "enable-sync",
+      "result": {
+        "synchronous_standby_names": "FIRST 1 (db2)",
+        "streaming": true,
+        "sync_state": "sync"
+      }
+    },
+    {
+      "at_utc": "2026-12-12T12:33:06.155068+00:00",
+      "status": "PASS",
+      "node": "app1",
+      "phase": "app-sync",
+      "result": {
+        "require_sync": true,
+        "deployment_phase": "T06",
+        "readiness": true
+      }
+    },
+    {
+      "at_utc": "2026-12-12T12:33:10.042750+00:00",
+      "status": "PASS",
+      "node": "app2",
+      "phase": "app-sync",
+      "result": {
+        "require_sync": true,
+        "deployment_phase": "T06",
+        "readiness": true
+      }
+    },
+    {
+      "at_utc": "2026-12-12T12:33:10.645314+00:00",
+      "status": "PASS",
+      "node": "db1",
+      "phase": "verify",
+      "result": {
+        "standby": false,
+        "synchronous_commit": "on",
+        "partners": "FIRST 1 (db2)",
+        "peers": [
+          {
+            "application_name": "db2",
+            "state": "streaming",
+            "sync_state": "sync",
+            "lag_bytes": 0
+          }
+        ]
+      }
+    }
+  ],
+  "new_cloud_resources": 0,
+  "backup_monitoring_restore": "T06_PENDING_NEXT_SUBSTEP",
+  "safety_backup": {
+    "status": "PASS",
+    "filename": "before-replication.pgdump.aesgcm",
+    "started_at_utc": "2026-12-12T12:31:46.268102+00:00",
+    "completed_at_utc": "2026-12-12T12:31:46.808313+00:00",
+    "plaintext_sha256": "ae50f1fb0142c269738bff98bf3f8d25cfce4ff67d21597395b1d55a1527556b",
+    "encrypted_sha256": "c1a4f064422d1c8b5c5d31906348adfc9f70a09ead527c9d4289dd9df9755110",
+    "encrypted_bytes": 66428,
+    "encryption": "AES-256-GCM",
+    "transport": "SSH strict host verification",
+    "key_location": "separate private keys directory; never exported",
+    "decrypted_hash_verified": true,
+    "database_restore_test": "NOT_YET_RUN",
+    "scope": "Initial PC safety copy; scheduled off-host backup is a later T06 substep"
+  },
+  "completed_at_utc": "2026-12-12T12:33:10.646819+00:00"
+}

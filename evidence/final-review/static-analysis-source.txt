@@ -1,0 +1,25 @@
+
+       _               _
+   ___| |__   ___  ___| | _______   __
+  / __| '_ \ / _ \/ __| |/ / _ \ \ / /
+ | (__| | | |  __/ (__|   < (_) \ V /
+  \___|_| |_|\___|\___|_|\_\___/ \_/
+
+By Prisma Cloud | version: 3.4.14 
+
+terraform scan results:
+
+Passed checks: 4, Failed checks: 0, Skipped checks: 0
+
+Check: CKV_VB_4: "Host firewall contract defaults to deny and never opens database at bootstrap"
+	PASSED for resource: terraform_data.capacity_gate
+	File: \main.tf:33-48
+Check: CKV_VB_4: "Host firewall contract defaults to deny and never opens database at bootstrap"
+	PASSED for resource: terraform_data.bootstrap_gate
+	File: \main.tf:49-92
+Check: CKV_VB_4: "Host firewall contract defaults to deny and never opens database at bootstrap"
+	PASSED for resource: terraform_data.security_contract
+	File: \main.tf:93-105
+Check: CKV_VB_3: "DKU instances use preserved host-firewall bootstrap, not unsupported SG/keypair"
+	PASSED for resource: cloudstack_instance.node
+	File: \main.tf:107-125

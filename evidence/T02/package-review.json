@@ -1,0 +1,43 @@
+{
+  "reviewed_at": "2026-12-11T15:46:51.215313+09:00",
+  "scope": "EXPLICIT_T02_ALLOWLIST_ONLY",
+  "result": "PASS",
+  "pre_review_file_count": 25,
+  "secret_pattern_rules": [
+    "private_key_block",
+    "aws_access_key",
+    "github_token",
+    "openai_key",
+    "credentialed_url"
+  ],
+  "secret_pattern_hits": [],
+  "private_sources_read": false,
+  "cloud_calls_run": false,
+  "app_or_terraform_implementation_included": false,
+  "excluded": [
+    "local-private",
+    ".git",
+    ".terraform",
+    ".venv",
+    "node_modules",
+    "*.tfstate*",
+    "*.tfplan",
+    "actual *.tfvars",
+    ".env",
+    "keys",
+    "raw logs",
+    "backup dumps",
+    "deferred-implementation"
+  ],
+  "limitations": [
+    "Pattern scan is limited to authored delivery files and does not replace final submission/history secret scanning",
+    "No Mermaid renderer, service, load, failover, restore or cloud tests were run"
+  ],
+  "archive_checks": [
+    "explicit allowlist membership",
+    "safe relative member names",
+    "CRC test",
+    "fresh extraction and byte-for-byte comparison",
+    "manifest SHA256 comparison"
+  ]
+}

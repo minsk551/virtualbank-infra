@@ -1,0 +1,23 @@
+{
+  "stage": "T10",
+  "status": "RECREATION_CAPACITY_CONSTRAINT_IDENTIFIED",
+  "restore_complete": true,
+  "creation_rehearsal_complete": true,
+  "actual_current_available": {
+    "vm": 8,
+    "vcpu": 1,
+    "ram_mib": 2048,
+    "volumes": 5,
+    "primary_gib": 20
+  },
+  "parallel_full_stack_fits": false,
+  "patched_app_archive_sha256": "PASS",
+  "sync_helper_source_hash": "PASS",
+  "runtime_patched_app_identity": "PENDING_USER_PC_QUERY",
+  "user_expunge_capability": "PENDING_USER_PC_QUERY",
+  "unit_tests": 17,
+  "python_compile": "PASS",
+  "powershell_parse": "PASS",
+  "no_cloud_or_guest_mutation": true,
+  "stage13_complete": false
+}

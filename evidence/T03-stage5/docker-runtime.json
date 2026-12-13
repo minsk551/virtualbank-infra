@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "local Compose only",
+  "evidence": "compose-runtime.json",
+  "execution": "user general PowerShell; verified by chat output and D: result file",
+  "tested_at": "2026-12-11T13:15:12.790Z",
+  "checks": 15,
+  "browser_checks": 13,
+  "exit_code_from_chat": 0,
+  "previous_sandbox_pipe_failure": "historical, superseded for local runtime by user execution",
+  "raw_build_up_ps_logs": "NOT_COLLECTED",
+  "image_digest": "NOT_COLLECTED",
+  "current_revision_docker_commands_run": false,
+  "cloud_runtime": "NOT_RUN"
+}

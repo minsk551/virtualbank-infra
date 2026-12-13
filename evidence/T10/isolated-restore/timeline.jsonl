@@ -1,0 +1,8 @@
+{"at_utc": "2026-12-12T16:05:09.766654+00:00", "event": "PREFLIGHT_PASS"}
+{"at_utc": "2026-12-12T16:05:10.422342+00:00", "event": "PRIOR_STOPPED_TARGET_DIAGNOSED"}
+{"at_utc": "2026-12-12T16:05:10.423006+00:00", "event": "RESTORE_MEASUREMENT_START"}
+{"at_utc": "2026-12-12T16:05:14.681475+00:00", "event": "PC_ENCRYPTED_BACKUP_AUTHENTICATED", "encrypted_bytes": 6402262}
+{"at_utc": "2026-12-12T16:05:19.996407+00:00", "event": "ISOLATED_DATABASE_READY", "final_postgres_pid1": true, "sql_readiness": true}
+{"at_utc": "2026-12-12T16:05:25.588113+00:00", "event": "PG_RESTORE_COMMAND_PASS"}
+{"at_utc": "2026-12-12T16:05:31.755615+00:00", "event": "ISOLATED_RESTORE_VERIFIED", "restore_elapsed_seconds": 19.062000000005355, "missing_transfers": 0}
+{"at_utc": "2026-12-12T16:05:49.318864+00:00", "event": "PRODUCTION_HTTPS_PASS"}

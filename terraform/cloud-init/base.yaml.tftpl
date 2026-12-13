@@ -1,0 +1,31 @@
+#cloud-config
+# Public bootstrap only. No password, token, certificate private key or application URL.
+hostname: vb-${node}
+manage_etc_hosts: true
+ssh_pwauth: false
+disable_root: true
+write_files:
+  - path: /etc/ssh/sshd_config.d/90-virtualbank.conf
+    owner: root:root
+    permissions: '0644'
+    content: |
+      PermitRootLogin no
+      PasswordAuthentication no
+      KbdInteractiveAuthentication no
+      X11Forwarding no
+      AllowTcpForwarding local
+  - path: /etc/virtualbank-role
+    owner: root:root
+    permissions: '0644'
+    content: '${role}'
+  - path: /etc/virtualbank-node
+    owner: root:root
+    permissions: '0644'
+    content: '${node}'
+runcmd:
+  - [install, -d, -o, root, -g, root, -m, '0755', /opt/virtualbank]
+  - [install, -d, -o, root, -g, root, -m, '0700', /etc/virtualbank]
+  - [sshd, -t]
+  - [systemctl, reload, ssh]
+# Data disks attach after VM creation: never format or mount a guessed device here.
+# No Docker install, application launch, DB promotion, migration or seed in user-data.

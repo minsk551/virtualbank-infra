@@ -1,0 +1,40 @@
+{
+  "stage": "T06",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-12T17:27:21.523Z",
+  "checks": [
+    "https_web_page",
+    "web_javascript",
+    "database_read_ready",
+    "synchronous_write_ready",
+    "products_0",
+    "products_1",
+    "products_2",
+    "products_3",
+    "products_4",
+    "products_5",
+    "both_app_instances_served",
+    "shared_public_cache_and_bypass",
+    "unauthenticated_accounts_denied",
+    "login",
+    "secure_auth_cookie",
+    "accounts_and_balances",
+    "account_ownership_denied",
+    "same_key_one_transfer",
+    "idempotency_replayed",
+    "idempotency_across_both_apps",
+    "transfer_by_key",
+    "transaction_history",
+    "balance_debited_once",
+    "metrics_token_required",
+    "logout"
+  ],
+  "tls_ca_verified": true,
+  "full_deployment_complete": false,
+  "raw_secrets_included": false,
+  "app_instances": [
+    "app1",
+    "app2"
+  ],
+  "acknowledged_transfers": 1
+}

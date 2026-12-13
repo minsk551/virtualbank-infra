@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-11T19:11:06.124288+00:00",
+  "scope": "LATEST_CODE_SYNTHETIC_PRESERVE_STANDALONE_MIME_AND_ROLE_FIXTURES",
+  "image": "virtualbank-static-validator:stage67",
+  "cloud_api_or_deployment": false,
+  "source_hashes": {
+    "scripts/Prepare-SolidPilot.py": "058114c1cb8d09f32b809c258d29473fbfd4d67a0b108c7ec477ab6893301242",
+    "scripts/solid/render.py": "32f9f5c06622aa4cf129b1d9d8d7b49687bcbd4ec6fe96a66e03fe65d7739c94",
+    "scripts/solid/apply-firewall.sh": "f22c41100ea550778016e46effaa461fed097e70f4e226062250614629baec3a",
+    "scripts/solid/deploy-role.sh": "a976ec7cdde1f8de24af058a9dc9f4be71713c760fc6828eecb62485ff9a7181",
+    "scripts/solid/install-runtime.sh": "f0149a6b900e34a277a0ea7d40fa8c1338d5b6246972cd5bfdec7785b113797e",
+    "scripts/solid/prepare-data.sh": "3edb18172756ecfcff4be63c64d9900d0fe4a02c6302debbc68486562124fbe7",
+    "scripts/solid/verify-role.sh": "33582ab0be7cc1661ba4aad94066193ea8fd3445af9754d4734153cdffb18720"
+  },
+  "fixture_checks": {
+    "cloud_init": 8,
+    "bootstrap_nft": 8,
+    "embedded_shell": 17,
+    "source_shell": 5,
+    "role_nft": 6,
+    "haproxy": 2
+  },
+  "python_contract_checks": "PASS",
+  "exit_code": 0,
+  "status": "PASS",
+  "linux_validator_execution": "PASS",
+  "reason": null
+}

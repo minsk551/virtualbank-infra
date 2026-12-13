@@ -1,0 +1,15 @@
+{
+  "stage": "T10",
+  "action": "restore",
+  "status": "BLOCKED",
+  "stage13_complete": false,
+  "reason": "NameError",
+  "run": "C:\\workspace\\virtualbank-stage13-20261213\\local-private\\cycle-20261212T165243479344Z",
+  "destroy_attempted": true,
+  "writers_stopped": true,
+  "stopped_nodes": [
+    "edge1",
+    "app1",
+    "app2"
+  ]
+}

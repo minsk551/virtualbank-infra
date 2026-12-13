@@ -1,0 +1,25 @@
+{
+  "currency": "KRW",
+  "type": "EXPLICIT_HYPOTHETICAL_NOT_SOLID_QUOTE",
+  "date_kst": "2026-12-13",
+  "hours_per_month": 730,
+  "vcpu_hour": 10,
+  "ram_gib_hour": 2,
+  "storage_gib_month": 100,
+  "tax_discount_labor": "excluded",
+  "network_lb_license": "not estimated",
+  "base_month_partial": 130420,
+  "hypothetical_app3_month_partial": 152860,
+  "maus": [
+    1000,
+    10000
+  ],
+  "per_mau_partial": [
+    130.42,
+    13.042
+  ],
+  "transfers_month_assumed": 600000,
+  "per_1000_transfer_partial": 217.36666666666667,
+  "actual_bill": null,
+  "pilots": "2 retained, excluded from service model"
+}

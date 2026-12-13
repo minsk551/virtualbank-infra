@@ -1,0 +1,145 @@
+#cloud-config
+hostname: vb-__VB_NODE__
+manage_etc_hosts: true
+ssh_pwauth: false
+disable_root: true
+users:
+- default
+- name: vbadmin
+  shell: /bin/bash
+  groups:
+  - sudo
+  sudo:
+  - ALL=(ALL) NOPASSWD:ALL
+  lock_passwd: true
+  ssh_authorized_keys:
+  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAABAgMEBQYHCAkKCwwNDg8QERITFBUWFxgZGhscHR4f
+    SYNTHETIC_OFFLINE_ONLY
+package_update: true
+packages:
+- nftables
+write_files:
+- path: /etc/virtualbank-role
+  owner: root:root
+  permissions: '0644'
+  content: '__VB_ROLE__
+
+    '
+- path: /etc/virtualbank-node
+  owner: root:root
+  permissions: '0644'
+  content: '__VB_NODE__
+
+    '
+- path: /etc/virtualbank/firewall.nft
+  owner: root:root
+  permissions: '0600'
+  content: "table inet virtualbank {\n chain input {\n  type filter hook input priority\
+    \ -10; policy drop;\n  iifname \"lo\" accept\n  ct state invalid drop\n  ct state\
+    \ established,related accept\n  ip protocol icmp accept\n  meta l4proto ipv6-icmp\
+    \ accept\n  udp sport 67 udp dport 68 accept\n  ip saddr 192.0.2.10/32 tcp dport\
+    \ 22 accept\n }\n}\n"
+- path: /usr/local/sbin/vb-apply-firewall
+  owner: root:root
+  permissions: '0700'
+  content: "#!/bin/sh\n# Root-only, atomic replacement of this project's table. Never\
+    \ flush other tables.\nset -eu\ntest \"$(id -u)\" = 0\nsource_file=\"$1\"\ntest\
+    \ -f \"$source_file\"\nbatch=\"$(mktemp /run/vb-firewall.XXXXXX)\"\ntrap 'rm -f\
+    \ \"$batch\"' EXIT HUP INT TERM\nif nft list table inet virtualbank >/dev/null\
+    \ 2>&1; then\n    printf '%s\\n' 'delete table inet virtualbank' > \"$batch\"\n\
+    fi\ncat \"$source_file\" >> \"$batch\"\nnft -c -f \"$batch\"\nnft -f \"$batch\"\
+    \nif test \"$source_file\" != /etc/virtualbank/firewall.nft; then\n    install\
+    \ -m 600 \"$source_file\" /etc/virtualbank/firewall.nft\nfi\n"
+- path: /usr/local/sbin/vb-bootstrap-finalize
+  owner: root:root
+  permissions: '0700'
+  content: "#!/usr/bin/env python3\n\"\"\"Finish host bootstrap. Never report completion\
+    \ until firewall and SSH checks pass.\"\"\"\nimport os\nfrom pathlib import Path\n\
+    import shutil\nimport subprocess\nimport sys\nimport tempfile\n\nclass BootstrapFailure(RuntimeError):\n\
+    \    def __init__(self, phase):\n        super().__init__(phase)\n        self.phase\
+    \ = phase\n\ndef finalize(root=Path('/'), runner=subprocess.run, find_command=shutil.which):\n\
+    \    root = Path(root)\n    folder = root / 'etc/virtualbank'\n    marker = folder\
+    \ / 'bootstrap-status'\n    folder.mkdir(parents=True, exist_ok=True)\n    marker.unlink(missing_ok=True)\n\
+    \    phase = 'packages'\n    def run(args, capture=False):\n        return runner(args,\
+    \ check=True, text=True, capture_output=capture)\n    try:\n        if not find_command('nft'):\n\
+    \            run(['apt-get', 'update'])\n            run(['apt-get', 'install',\
+    \ '-y', '--no-install-recommends', 'nftables'])\n        phase = 'directories'\n\
+    \        (root / 'opt/virtualbank').mkdir(parents=True, exist_ok=True)\n     \
+    \   runtime = root / 'run/sshd'\n        if runtime.is_symlink():\n          \
+    \  raise BootstrapFailure('unsafe_runtime_directory')\n        runtime.mkdir(parents=True,\
+    \ exist_ok=True)\n        runtime.chmod(0o755)\n        if os.name == 'posix':\n\
+    \            os.chown(runtime, 0, 0)\n        phase = 'firewall'\n        run(['systemctl',\
+    \ 'daemon-reload'])\n        run(['systemctl', 'enable', 'virtualbank-firewall.service'])\n\
+    \        run(['systemctl', 'restart', 'virtualbank-firewall.service'])\n     \
+    \   run(['systemctl', 'is-active', '--quiet', 'virtualbank-firewall.service'])\n\
+    \        phase = 'sshd_configuration'\n        run(['/usr/sbin/sshd', '-t'])\n\
+    \        phase = 'ssh_start_and_reload'\n        # Socket activation can leave\
+    \ ssh.service inactive until a connection arrives.\n        run(['systemctl',\
+    \ 'start', 'ssh.service'])\n        run(['systemctl', 'reload', 'ssh.service'])\n\
+    \        run(['systemctl', 'is-active', '--quiet', 'ssh.service'])\n        phase\
+    \ = 'ssh_effective_security'\n        effective = run(['/usr/sbin/sshd', '-T'],\
+    \ capture=True).stdout\n        settings = dict(line.split(None, 1) for line in\
+    \ effective.splitlines() if len(line.split(None, 1)) == 2)\n        for key, value\
+    \ in {'passwordauthentication': 'no', 'kbdinteractiveauthentication': 'no',\n\
+    \                           'permitrootlogin': 'no', 'pubkeyauthentication': 'yes'}.items():\n\
+    \            if settings.get(key) != value:\n                raise BootstrapFailure('ssh_effective_security')\n\
+    \        phase = 'ssh_listener'\n        listener = run(['ss', '-H', '-lnt', 'sport\
+    \ = :22'], capture=True).stdout\n        if not listener.strip():\n          \
+    \  raise BootstrapFailure('ssh_listener')\n        phase = 'completion_marker'\n\
+    \        fd, name = tempfile.mkstemp(prefix='bootstrap-status-', dir=folder)\n\
+    \        temporary = Path(name)\n        try:\n            with os.fdopen(fd,\
+    \ 'w', encoding='utf-8', newline='\\n') as handle:\n                handle.write('BOOTSTRAP_FINISHED\\\
+    n')\n            temporary.chmod(0o600)\n            os.replace(temporary, marker)\n\
+    \        finally:\n            temporary.unlink(missing_ok=True)\n        return\
+    \ {'status': 'BOOTSTRAP_FINISHED', 'remote_ssh_verified': False}\n    except BootstrapFailure:\n\
+    \        raise\n    except Exception as error:\n        raise BootstrapFailure(phase)\
+    \ from error\n\ndef main():\n    if getattr(os, 'geteuid', lambda: -1)() != 0:\n\
+    \        print('BOOTSTRAP_FAILED phase=root_required', file=sys.stderr)\n    \
+    \    return 1\n    os.environ['DEBIAN_FRONTEND'] = 'noninteractive'\n    try:\n\
+    \        finalize()\n        print('BOOTSTRAP_FINISHED: local firewall/SSH checks\
+    \ passed; remote access still requires verification.')\n        return 0\n   \
+    \ except BootstrapFailure as error:\n        print('BOOTSTRAP_FAILED phase=' +\
+    \ error.phase, file=sys.stderr)\n        return 1\n\nif __name__ == '__main__':\n\
+    \    sys.exit(main())\n"
+- path: /etc/systemd/system/virtualbank-firewall.service
+  owner: root:root
+  permissions: '0644'
+  content: '[Unit]
+
+    Description=VirtualBank host input firewall
+
+    After=local-fs.target
+
+    Before=ssh.service docker.service
+
+    [Service]
+
+    Type=oneshot
+
+    RemainAfterExit=yes
+
+    ExecStart=/usr/local/sbin/vb-apply-firewall /etc/virtualbank/firewall.nft
+
+    ExecReload=/usr/local/sbin/vb-apply-firewall /etc/virtualbank/firewall.nft
+
+    [Install]
+
+    WantedBy=multi-user.target
+
+    '
+- path: /etc/ssh/sshd_config.d/00-virtualbank.conf
+  owner: root:root
+  permissions: '0644'
+  content: 'PermitRootLogin no
+
+    PasswordAuthentication no
+
+    KbdInteractiveAuthentication no
+
+    X11Forwarding no
+
+    AllowTcpForwarding local
+
+    '
+runcmd:
+- - /usr/local/sbin/vb-bootstrap-finalize

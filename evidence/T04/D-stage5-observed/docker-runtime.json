@@ -1,0 +1,9 @@
+{
+  "status": "BLOCKED",
+  "operation": "Docker Server query / Linux image build and Compose up",
+  "observed_error": "named pipe dockerDesktopLinuxEngine: Access is denied",
+  "compose_config": "PASS",
+  "permission_changes": false,
+  "additional_installation": false,
+  "runtime_tests_executed": false
+}

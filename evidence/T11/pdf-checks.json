@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "pages": 20,
+  "body_pages": 18,
+  "appendix_pages": 2,
+  "same_source": "docs/REPORT.md",
+  "paragraph_table_cell_text_match": true,
+  "missing": [],
+  "pdf_bytes": 605326,
+  "reportlab": "4.4.9",
+  "pypdf": "6.21.4",
+  "font": "Windows Malgun Gothic embedded subset; font source file not distributed"
+}

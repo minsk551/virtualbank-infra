@@ -1,0 +1,34 @@
+{
+  "status": "ACTUAL_CREATE_PLAN_READY_FOR_REVIEW",
+  "run": "C:\\workspace\\virtualbank-stage13-20261213\\local-private\\cycle-20261212T165243479344Z",
+  "approval_hash": "285e5129f4dcb3ede32c418aa9b739ee4b7e7541b60a3db861df6946488aff42",
+  "actual_remaining": {
+    "vm": 14,
+    "vcpu": 12,
+    "ram_mib": 24576,
+    "volumes": 14,
+    "primary_gib": 200
+  },
+  "targets": {
+    "vm_count": 6,
+    "data_disk_count": 3,
+    "local_gate_count": 3,
+    "addresses": [
+      "cloudstack_instance.node[\"app1\"]",
+      "cloudstack_instance.node[\"app2\"]",
+      "cloudstack_instance.node[\"db1\"]",
+      "cloudstack_instance.node[\"db2\"]",
+      "cloudstack_instance.node[\"edge1\"]",
+      "cloudstack_instance.node[\"ops1\"]"
+    ]
+  },
+  "same_terraform_sources": {
+    "main.tf": "891877ba873afa702c73dc7bbf0487b3d80b3164f57240febdbc73e01d9e5864",
+    "outputs.tf": "c49a0cbb6fdb0031b9995db719d7f5f79c3fb542d6c288636eee30287dac39fe",
+    "providers.tf": "57903724acb9ff8491e0509dd514f2a3bfeff03b5b9d29818ddd7b4220b535f6",
+    "security.tf": "b53d117ca9f22219b58098c7882a0969e9e3d5976e0528df153377b8a152d658",
+    "variables.tf": "5727b53b90dfde8b5e249d1567c97dff730873f4012c6591d506659e665e8ce5",
+    "versions.tf": "e618477eebe080a86209b270b47c2c7f4967805bcffc0598a8ebc7b261134668"
+  },
+  "apply_executed": false
+}

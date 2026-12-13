@@ -1,0 +1,39 @@
+{
+  "document_type": "design_capacity_input",
+  "date": "2026-12-11",
+  "timezone": "Asia/Seoul",
+  "state": "PLANNED_NOT_DEPLOYED",
+  "quota": {
+    "vm": 12,
+    "vcpu": 24,
+    "volumes": 16,
+    "primary_gib": 360,
+    "ram_gib_assumed": 64,
+    "current_used": null,
+    "current_available": null,
+    "source": "user_stage1_completion_report; RAM from earlier record"
+  },
+  "assumptions": {
+    "root_gib_each": 20,
+    "minimum_quota_storage_reserve_gib": 40,
+    "actual_offering_verified": false,
+    "storage_unit_verified": false,
+    "system_vm_snapshot_accounting_verified": false,
+    "s2_and_restore_concurrent": false
+  },
+  "roles": {
+    "edge": {"vcpu": 1, "ram_gib": 2, "root_gib": 20, "extra_gib": 0, "volumes": 1},
+    "app": {"vcpu": 2, "ram_gib": 4, "root_gib": 20, "extra_gib": 0, "volumes": 1},
+    "db": {"vcpu": 2, "ram_gib": 4, "root_gib": 20, "extra_gib": 40, "volumes": 2},
+    "ops": {"vcpu": 2, "ram_gib": 4, "root_gib": 20, "extra_gib": 40, "volumes": 2},
+    "restore_db": {"vcpu": 2, "ram_gib": 4, "root_gib": 20, "extra_gib": 40, "volumes": 2}
+  },
+  "profiles": [
+    {"id": "edge1_base", "counts": {"edge": 1, "app": 2, "db": 2, "ops": 1}, "expected": {"vm": 6, "vcpu": 11, "ram_gib": 22, "primary_gib": 240, "volumes": 9}},
+    {"id": "edge1_s2", "counts": {"edge": 1, "app": 3, "db": 2, "ops": 1}, "expected": {"vm": 7, "vcpu": 13, "ram_gib": 26, "primary_gib": 260, "volumes": 10}},
+    {"id": "edge2_base_conditional", "counts": {"edge": 2, "app": 2, "db": 2, "ops": 1}, "expected": {"vm": 7, "vcpu": 12, "ram_gib": 24, "primary_gib": 260, "volumes": 10}},
+    {"id": "edge2_s2_conditional", "counts": {"edge": 2, "app": 3, "db": 2, "ops": 1}, "expected": {"vm": 8, "vcpu": 14, "ram_gib": 28, "primary_gib": 280, "volumes": 11}},
+    {"id": "edge1_restore", "counts": {"edge": 1, "app": 2, "db": 2, "ops": 1, "restore_db": 1}, "expected": {"vm": 7, "vcpu": 13, "ram_gib": 26, "primary_gib": 300, "volumes": 11}},
+    {"id": "edge2_restore_conditional", "counts": {"edge": 2, "app": 2, "db": 2, "ops": 1, "restore_db": 1}, "expected": {"vm": 8, "vcpu": 14, "ram_gib": 28, "primary_gib": 320, "volumes": 12}}
+  ]
+}

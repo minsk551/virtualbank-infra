@@ -1,0 +1,70 @@
+{
+  "stage": "T07",
+  "status": "PASS",
+  "audit_type": "offline recorded-evidence recomputation",
+  "raw_rows": 7800,
+  "steady_rows": 6000,
+  "warmup_rows": 1800,
+  "runs": [
+    {
+      "run_id": "business-trial1",
+      "raw_rows": 1000,
+      "steady_rows": 800,
+      "summary_recomputed": "PASS"
+    },
+    {
+      "run_id": "business-trial2",
+      "raw_rows": 1000,
+      "steady_rows": 800,
+      "summary_recomputed": "PASS"
+    },
+    {
+      "run_id": "business-trial3",
+      "raw_rows": 1000,
+      "steady_rows": 800,
+      "summary_recomputed": "PASS"
+    },
+    {
+      "run_id": "cache-off-trial1",
+      "raw_rows": 800,
+      "steady_rows": 600,
+      "summary_recomputed": "PASS"
+    },
+    {
+      "run_id": "cache-on-trial1",
+      "raw_rows": 800,
+      "steady_rows": 600,
+      "summary_recomputed": "PASS"
+    },
+    {
+      "run_id": "cache-on-trial2",
+      "raw_rows": 800,
+      "steady_rows": 600,
+      "summary_recomputed": "PASS"
+    },
+    {
+      "run_id": "cache-off-trial2",
+      "raw_rows": 800,
+      "steady_rows": 600,
+      "summary_recomputed": "PASS"
+    },
+    {
+      "run_id": "cache-off-trial3",
+      "raw_rows": 800,
+      "steady_rows": 600,
+      "summary_recomputed": "PASS"
+    },
+    {
+      "run_id": "cache-on-trial3",
+      "raw_rows": 800,
+      "steady_rows": 600,
+      "summary_recomputed": "PASS"
+    }
+  ],
+  "source_hashes_match_runtime_manifest": true,
+  "acknowledged_count": 600,
+  "db_transfer_delta": 600,
+  "raw_resource_samples": 38,
+  "new_load_sent": false,
+  "new_cloud_changes": false
+}

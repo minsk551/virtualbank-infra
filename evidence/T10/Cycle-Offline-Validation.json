@@ -1,0 +1,52 @@
+{
+  "status": "OFFLINE_RECOVERY_RENDER_PASS",
+  "fixture_only": true,
+  "cloud_api_calls": 0,
+  "ssh_calls": 0,
+  "terraform_apply_destroy": false,
+  "checks": [
+    {
+      "node": "db1",
+      "config_yaml": true,
+      "image_identity": true,
+      "new_ip_tls_san": true,
+      "archive_and_each_file_hash": true
+    },
+    {
+      "node": "ops1",
+      "config_yaml": true,
+      "image_identity": true,
+      "new_ip_tls_san": true,
+      "archive_and_each_file_hash": true
+    },
+    {
+      "node": "app1",
+      "config_yaml": true,
+      "image_identity": true,
+      "new_ip_tls_san": true,
+      "archive_and_each_file_hash": true
+    },
+    {
+      "node": "app2",
+      "config_yaml": true,
+      "image_identity": true,
+      "new_ip_tls_san": true,
+      "archive_and_each_file_hash": true
+    },
+    {
+      "node": "edge1",
+      "config_yaml": true,
+      "image_identity": true,
+      "new_ip_tls_san": true,
+      "archive_and_each_file_hash": true
+    }
+  ],
+  "compose": {
+    "db1": "PASS",
+    "ops1": "PASS",
+    "app1": "PASS",
+    "app2": "PASS",
+    "edge1": "PASS"
+  },
+  "production_changed": false
+}

@@ -1,0 +1,23 @@
+{
+  "restored": [
+    {
+      "path": "tests/core.test.ts",
+      "sha256": "3c8499bd46086162d79b00b6e793a96f8732b4fe3dd3fd861a948b0431c6c61d",
+      "bytes": 3671,
+      "source": "retained Stage4 worktree; absent from original ZIP"
+    },
+    {
+      "path": "tests/crash-worker.ts",
+      "sha256": "ba79eb90fb4c44a5f84a1ab2eac729018a4517b1018304a1bd2c46fb3a1c839f",
+      "bytes": 671,
+      "source": "retained Stage4 worktree; absent from original ZIP"
+    },
+    {
+      "path": "tests/integration.test.ts",
+      "sha256": "95e011e32f5f19f0a517bf4634937e335cc5c967ff59c45759e9866f74f2f091",
+      "bytes": 22684,
+      "source": "retained Stage4 worktree; absent from original ZIP"
+    }
+  ],
+  "zip_original_not_modified": true
+}

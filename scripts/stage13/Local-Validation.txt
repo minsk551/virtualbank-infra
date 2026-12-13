@@ -1,0 +1,14 @@
+test_changed_provider_identity_rejected (test_stage13.SafetyTests.test_changed_provider_identity_rejected) ... ok
+test_clock_reversal_rejected (test_stage13.SafetyTests.test_clock_reversal_rejected) ... ok
+test_duplicate_reference_rejected (test_stage13.SafetyTests.test_duplicate_reference_rejected) ... ok
+test_foreign_state_not_accepted (test_stage13.SafetyTests.test_foreign_state_not_accepted) ... ok
+test_missing_and_unexpected_ids_are_independent (test_stage13.SafetyTests.test_missing_and_unexpected_ids_are_independent) ... ok
+test_partial_state_not_full_recreation (test_stage13.SafetyTests.test_partial_state_not_full_recreation) ... ok
+test_replacement_and_missing_target_rejected (test_stage13.SafetyTests.test_replacement_and_missing_target_rejected) ... ok
+test_target_does_not_accept_production_or_path_injection (test_stage13.SafetyTests.test_target_does_not_accept_production_or_path_injection) ... ok
+test_valid_delete_plan (test_stage13.SafetyTests.test_valid_delete_plan) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK

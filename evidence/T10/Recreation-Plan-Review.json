@@ -1,0 +1,85 @@
+{
+  "stage": "T10",
+  "status": "DESTROY_PLAN_PREPARED_EXECUTION_BLOCKED_PENDING_REBUILD_RUNBOOK",
+  "cloud_changes": false,
+  "destroy_apply_executed": false,
+  "targets": [
+    {
+      "address": "cloudstack_disk.data[\"db1\"]",
+      "action": "delete",
+      "id": "d9860e39-c2d6-414e-9020-6bbc309921b8",
+      "data_loss": true
+    },
+    {
+      "address": "cloudstack_disk.data[\"db2\"]",
+      "action": "delete",
+      "id": "11524afc-c71d-45c9-ae92-b10cc26eb2e6",
+      "data_loss": true
+    },
+    {
+      "address": "cloudstack_disk.data[\"ops1\"]",
+      "action": "delete",
+      "id": "69ebedd0-7361-4b9e-b7d5-e7a863b5fb46",
+      "data_loss": true
+    },
+    {
+      "address": "cloudstack_instance.node[\"app1\"]",
+      "action": "delete",
+      "id": "bf426943-584a-4237-b687-a3a3c8da983a",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"app2\"]",
+      "action": "delete",
+      "id": "39e74835-a3fc-435f-ae98-de2e1dea96b6",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"db1\"]",
+      "action": "delete",
+      "id": "39163c90-fa96-4b8d-be0f-fb7601a28fa5",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"db2\"]",
+      "action": "delete",
+      "id": "da2c362e-7168-4cfd-b6b1-809dcfcf39d4",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"edge1\"]",
+      "action": "delete",
+      "id": "1dd77982-720a-4792-be8d-77352e9f6a1b",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"ops1\"]",
+      "action": "delete",
+      "id": "602639a0-5457-42c7-a433-9c8dcd25842d",
+      "data_loss": false
+    }
+  ],
+  "destroy_plan_sha256": "728a8c18222babca769147dba20711452a4b05665e7b9c9d817d4609052a0e8c",
+  "live_state_sha256": "b879630c4fde20d02ccfd1a6bfb30ad3c2ed33a5bb1b9b34ffc6322e4220274b",
+  "restore_review_sha256": "0900739af85424130067797d3daed0aad00681e30824addb67634413608f1741",
+  "terraform_sources_sha256": {
+    "main.tf": "891877ba873afa702c73dc7bbf0487b3d80b3164f57240febdbc73e01d9e5864",
+    "outputs.tf": "c49a0cbb6fdb0031b9995db719d7f5f79c3fb542d6c288636eee30287dac39fe",
+    "providers.tf": "57903724acb9ff8491e0509dd514f2a3bfeff03b5b9d29818ddd7b4220b535f6",
+    "security.tf": "b53d117ca9f22219b58098c7882a0969e9e3d5976e0528df153377b8a152d658",
+    "variables.tf": "5727b53b90dfde8b5e249d1567c97dff730873f4012c6591d506659e665e8ce5",
+    "versions.tf": "e618477eebe080a86209b270b47c2c7f4967805bcffc0598a8ebc7b261134668"
+  },
+  "normal_plan_changes": [],
+  "private_plan_path": "C:\\workspace\\virtualbank-stage13-20261213\\local-private\\plan-20261212T161152610638Z\\destroy-review.tfplan",
+  "full_scope": "6 service VMs + 3 data volumes + local terraform_data gates; pilot state untouched",
+  "limitations": [
+    "Plan uses a state copy for read-only review; never apply this plan directly against the production backend.",
+    "Full destroy deletes primary/standby data and ops backups. Authenticated PC ciphertext/key must survive.",
+    "expunge=false may leave destroyed VMs consuming quota; reclaim/recreate feasibility unverified.",
+    "New VM IPs/host keys/CA SANs/role firewall and db replication endpoints require reviewed regeneration.",
+    "Fresh empty volumes need explicit guarded initialization. Existing deployment markers must not falsely skip installation.",
+    "Before deletion: freeze business writes, take final fresh authenticated PC backup, validate restore and prepare complete redeployment/data-restore/reconciliation runbook.",
+    "No delete approval requested yet: full recovery runbook and creation plan remain to be prepared."
+  ]
+}

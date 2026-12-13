@@ -1,0 +1,146 @@
+{
+  "original_zip_sha256": "fa08293ccd2345c23e7719cb7c592ce710f77439d6a579454d0ebffb6257b1b6",
+  "purpose": "Local evidence/documentation remediation; no new cloud measurements",
+  "modified_existing_files": [
+    {
+      "path": "AGENTS.md",
+      "original_sha256": "63dd4bd8f63c67b4cb37dc0a2cc8e668f43a05d789cbaa98474737a1c289069a",
+      "revised_sha256": "a946a1381c4fa7042c74c5cabae5e7b40e72cb31aefed2386a68bd15b9d9fc8e"
+    },
+    {
+      "path": "README.md",
+      "original_sha256": "bc99f50ce1a800565f0e5b2fb8e02af8e2ad2e881b7b8e0d527e383e78907705",
+      "revised_sha256": "61870912722497e09212f412457f69995e0ff25051ec4a28efc43883e91d0ee3"
+    },
+    {
+      "path": "ai-log.md",
+      "original_sha256": "30cb2266fdfc5e25746bf1bd4f643ddf0f0b2a29b8850002027160097d37e07e",
+      "revised_sha256": "1703f439e5de1c9c37b2a022380908ee29c2c1a0f7cedc8bf107672a8ff32178"
+    },
+    {
+      "path": "config/solid/full-inputs.example.json",
+      "original_sha256": "f47b7fa3697a2569c7a3f8ae7775f1b0e806e77661ce041469f6dcce08a3c846",
+      "revised_sha256": "48dfc80345519fa4e48775912d5fa4737e77344532e3c19bd039a4b27fa5980a"
+    },
+    {
+      "path": "docs/REPORT.md",
+      "original_sha256": "4c546d46cf7e234925873d263599857844fe9e6a63744bd3ecefdde3ace806b8",
+      "revised_sha256": "404bff8b8f8f2e86bbdbd7da58e5b78be51f2010dda379099505f16ea0bd8f60"
+    },
+    {
+      "path": "docs/REPORT.pdf",
+      "original_sha256": "e62d72e7666fd9f0c7b20e87b217b993096480f86cd1f884991e87cf32e337fe",
+      "revised_sha256": "60869f31012590aeefd3377cca3cad7a8a0bdd6311f2d98feb473bf1075f1cc6"
+    },
+    {
+      "path": "docs/final-remediation-status.md",
+      "original_sha256": "4f85a0ce0d406c7e4e2e5a8e4720fc8dd6438f89cf6b6c4209223bdc0a3a0df0",
+      "revised_sha256": "760dd054c11dc0d4c70822fc921ad759c82df96268faeea5c7aa653f821fd69b"
+    },
+    {
+      "path": "docs/reproduce-final.md",
+      "original_sha256": "24a4460d48cd3f9be0b9552fbe5053de06dfbfd8c5b622ef147808beb93c6412",
+      "revised_sha256": "108d5ba7e667b1cdfc7aac7e22fd8c15dfdb03f0fdd33607b13cc341062d56dd"
+    },
+    {
+      "path": "docs/stage4-merge.md",
+      "original_sha256": "b5425c50d5e90f482a3da848a04ee32dfd669c79fcaef83aca8b83f82c17b650",
+      "revised_sha256": "045af7984ff6253df9a848d43b06d14bc6015fa69078dd32de867f9e820b03dd"
+    },
+    {
+      "path": "docs/stage5-handoff.md",
+      "original_sha256": "518ee66cab91540609a546f69cf1f05e4d2014582741ff197a6ed77db07566e0",
+      "revised_sha256": "422ce2002dc7b67eb84e87ecf1d0a14691cb49fa2ea3eb5e52286b1e0f1c3fb3"
+    },
+    {
+      "path": "docs/task-status.md",
+      "original_sha256": "b532c35766f70972392ee0d1553b6349e3c70e58eefdbb11131476287b28c7be",
+      "revised_sha256": "739250182dbe26b0fc72c27ee7ccc6748fd5dca3afbbf4afaaca03b4f6e09993"
+    },
+    {
+      "path": "scripts/stage14/render-report.py",
+      "original_sha256": "cc9969c0a600dffbe58093c4739df85528c7cc7e5ba0daecea05d31669641572",
+      "revised_sha256": "a2c9251bebc9b306767c99dd9c21615bca00a7e6c87e93700594c94bc656207b"
+    },
+    {
+      "path": "security/stage67-findings.md",
+      "original_sha256": "65f146042db3b9cd554a0fe7048fd4bd683ed0b9d6e1c5050bffa94d3143db63",
+      "revised_sha256": "47d7e08121faf4206a69b20162b3fc95617d084bb9f258f967a4cc52c8e3fcb9"
+    },
+    {
+      "path": "terraform/terraform.tfvars.example",
+      "original_sha256": "e1827eedf9cbb283509e47e64c3676ae87c05c806669730a38d383d0e2356c9c",
+      "revised_sha256": "45a48d156e7452f137496d5208b9622002bf173bfce714f1405e8cbbe0835257"
+    }
+  ],
+  "historical_evidence": "T07/T08/T09/T10/T11 records remain historical; latest current report/generation proof is final-review",
+  "new_files_list": "See submission-manifest.json; original manifest is retained inside the backup ZIP",
+  "report_amendment": {
+    "checked_at_kst": "2026-12-13T13:59:21.118386+09:00",
+    "changed_reports": {
+      "docs/REPORT.md": "a0e5bd09942af85ca1f104504fb0e78bd05787540db8d3f724c7a816d518d38e",
+      "docs/REPORT.pdf": "415ff94533f0839abac93dc4c8b00f74e4847a3d0e6f3bfbd7de269df9eca438"
+    },
+    "scope": "Priority rationale, S2 capacity/cost reasoning and limitations; no new measurements",
+    "historical_modified_existing_files_list_retained": true
+  },
+  "latest_editorial_revision": {
+    "changed_files": {
+      "ai-log.md": {
+        "previous": "c21c9a8c33da208c277832f9cf16725555f98aedf1b9b426f076f7dffebf8cce",
+        "current": "507d0be2ee77632c9a1a7c6726e28be4b6345c6d405b0677bc2eb4f06d0db321"
+      },
+      "docs/REPORT.md": {
+        "previous": "a0e5bd09942af85ca1f104504fb0e78bd05787540db8d3f724c7a816d518d38e",
+        "current": "8b7dcd1830ce419d1969a13393bfd2b476acf893246e33dafd1e04c4dc084b7b"
+      },
+      "docs/REPORT.pdf": {
+        "previous": "415ff94533f0839abac93dc4c8b00f74e4847a3d0e6f3bfbd7de269df9eca438",
+        "current": "4bb80c7d98943113491edb58a547260b081bb3d1b497977a5a972fceed91fed5"
+      },
+      "evidence/submission-review/final-validation.json": {
+        "previous": "174be0b1770680dd5b80e1a65b1fbc5723c764d9db597baea725c44649e299cf",
+        "current": "917468572695fb2c727a985170470b9cb38567e9050ea5206ec3b8881314fefd"
+      },
+      "evidence/submission-review/pdf-checks.json": {
+        "previous": "ce5a98337cc47685caa820891306431f7a25bf7ad75a766396b8d992047a8240",
+        "current": "8304bf77f788650de685288edc343f0a61dc6601627865f24fe2fb647e6f703c"
+      },
+      "README.md": {
+        "previous": "61870912722497e09212f412457f69995e0ff25051ec4a28efc43883e91d0ee3",
+        "current": "6508c3f95377afa9244989286ca38487912cb444fc8c4663d5ecd0821152e15f"
+      }
+    },
+    "report_verification": "evidence/submission-review/report-style-verification.json"
+  },
+  "latest_spacing_revision": {
+    "scope": "User-requested evidence paragraph removal, middle-dot replacement and spacing",
+    "verification": "evidence/submission-review/report-spacing-verification.json",
+    "changed_files": {
+      "ai-log.md": {
+        "before": "507d0be2ee77632c9a1a7c6726e28be4b6345c6d405b0677bc2eb4f06d0db321",
+        "after": "de56465a8e186d8a5fae260ddb80f3f19426035037a1a6a80c97f723015a739c"
+      },
+      "docs/REPORT.md": {
+        "before": "8b7dcd1830ce419d1969a13393bfd2b476acf893246e33dafd1e04c4dc084b7b",
+        "after": "6a9d829a4d946b7dfedb5cb995ef0adddc4ad0f2135a88edae6a41ed2a0134ae"
+      },
+      "docs/REPORT.pdf": {
+        "before": "4bb80c7d98943113491edb58a547260b081bb3d1b497977a5a972fceed91fed5",
+        "after": "6e52092245c37debab1f0d1e54809ec4679d8675632e7fd9b80d8c02fb3b287b"
+      },
+      "evidence/submission-review/final-validation.json": {
+        "before": "917468572695fb2c727a985170470b9cb38567e9050ea5206ec3b8881314fefd",
+        "after": "20928c16297aa65a6bd5c50519065b6b28f2a899ec915f4c032c22ddbebfb6ad"
+      },
+      "evidence/submission-review/pdf-checks.json": {
+        "before": "8304bf77f788650de685288edc343f0a61dc6601627865f24fe2fb647e6f703c",
+        "after": "0e4034a2565f5a26722c181e05445c0b16948b231f72965d78cb418ee38b3d3f"
+      },
+      "README.md": {
+        "before": "6508c3f95377afa9244989286ca38487912cb444fc8c4663d5ecd0821152e15f",
+        "after": "a976d2ddd3fef78906b83fd620f44243386d142a0807d54a39ca4b55c658c0bc"
+      }
+    }
+  }
+}

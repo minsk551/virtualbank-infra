@@ -1,0 +1,52 @@
+{
+  "pilot": {
+    "resource_action_counts": {
+      "cloudstack_instance:create": 1,
+      "terraform_data:create": 3
+    },
+    "policies": {
+      "P1_ssh_narrow_sources": true,
+      "P2_db_role_sources": true,
+      "P3_bootstrap_default_deny": true,
+      "P4_no_SG_or_destruction": true
+    },
+    "contains_destroy_or_replace": false,
+    "status": "REVIEW_REQUIRED",
+    "raw_values_included": false,
+    "scope": "MOCK_PROVIDER_SYNTHETIC_ONLY_NOT_SOLID_PLAN"
+  },
+  "baseline": {
+    "resource_action_counts": {
+      "cloudstack_disk:create": 3,
+      "cloudstack_instance:create": 6,
+      "terraform_data:create": 3
+    },
+    "policies": {
+      "P1_ssh_narrow_sources": true,
+      "P2_db_role_sources": true,
+      "P3_bootstrap_default_deny": true,
+      "P4_no_SG_or_destruction": true
+    },
+    "contains_destroy_or_replace": false,
+    "status": "REVIEW_REQUIRED",
+    "raw_values_included": false,
+    "scope": "MOCK_PROVIDER_SYNTHETIC_ONLY_NOT_SOLID_PLAN"
+  },
+  "s2": {
+    "resource_action_counts": {
+      "cloudstack_disk:create": 3,
+      "cloudstack_instance:create": 7,
+      "terraform_data:create": 3
+    },
+    "policies": {
+      "P1_ssh_narrow_sources": true,
+      "P2_db_role_sources": true,
+      "P3_bootstrap_default_deny": true,
+      "P4_no_SG_or_destruction": true
+    },
+    "contains_destroy_or_replace": false,
+    "status": "REVIEW_REQUIRED",
+    "raw_values_included": false,
+    "scope": "MOCK_PROVIDER_SYNTHETIC_ONLY_NOT_SOLID_PLAN"
+  }
+}

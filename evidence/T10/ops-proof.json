@@ -1,0 +1,122 @@
+{
+  "first_backup": {
+    "status": "PASS",
+    "backup_id": "20261212T172629684817Z",
+    "filename": "vb-20261212T172629684817Z.vbk",
+    "snapshot": {
+      "snapshot": "0000001B-00000002-1",
+      "snapshot_at_utc": "2026-12-12T17:26:34.126917+00:00",
+      "users": 20,
+      "accounts": 40,
+      "transfers": 40840,
+      "ledger_entries": 81680,
+      "total_balance": "40000000000",
+      "total_opening": "40000000000"
+    },
+    "completed_at_utc": "2026-12-12T17:26:37.117279+00:00",
+    "encrypted_on": "ops1; outside primary VM",
+    "encryption": "RSA-OAEP-SHA256/AES-256-GCM",
+    "private_key_on_ops": false,
+    "plaintext_sha256": "e6773db503d8d4087aa7da353d4ec04416d182d587491cffc8a798919e91076a",
+    "plaintext_bytes": 6401388,
+    "encrypted_sha256": "5909667df56a849b9e44225acb28ae7d667ef6c56cdb04d833cf975bac4c8778",
+    "encrypted_bytes": 6402262
+  },
+  "initial_state": {
+    "at_utc": "2026-12-12T17:26:37.280367+00:00",
+    "apps": {
+      "app1": {
+        "ready": true,
+        "metrics_ok": true,
+        "ready_http_status": 200,
+        "metrics": {
+          "vb_http_requests_total{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 9.0,
+          "vb_http_requests_total{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 1.0,
+          "vb_http_duration_seconds_sum{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 0.06805949699999338,
+          "vb_http_duration_seconds_sum{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 0.007954537000005075,
+          "vb_product_cache_total{result=\"hit\"}": 0.0,
+          "vb_product_cache_total{result=\"miss\"}": 0.0,
+          "vb_product_cache_total{result=\"bypass\"}": 0.0,
+          "vb_product_cache_total{result=\"error\"}": 0.0,
+          "vb_process_uptime_seconds": 42.576716542,
+          "vb_process_rss_bytes": 69292032.0
+        },
+        "metrics_http_status": 200
+      },
+      "app2": {
+        "ready": true,
+        "metrics_ok": true,
+        "ready_http_status": 200,
+        "metrics": {
+          "vb_http_requests_total{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 8.0,
+          "vb_http_requests_total{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 1.0,
+          "vb_http_duration_seconds_sum{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 0.05692990700000155,
+          "vb_http_duration_seconds_sum{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 0.009014074999999138,
+          "vb_product_cache_total{result=\"hit\"}": 0.0,
+          "vb_product_cache_total{result=\"miss\"}": 0.0,
+          "vb_product_cache_total{result=\"bypass\"}": 0.0,
+          "vb_product_cache_total{result=\"error\"}": 0.0,
+          "vb_process_uptime_seconds": 39.243028931,
+          "vb_process_rss_bytes": 68313088.0
+        },
+        "metrics_http_status": 200
+      }
+    },
+    "database": {
+      "sync": true,
+      "lag_bytes": 624,
+      "connections": 12,
+      "database_bytes": 53180095,
+      "slot_retained_bytes": 0,
+      "slot_lost": false
+    },
+    "ops": {
+      "cpu_pct": null,
+      "cpu_ticks": [
+        5351,
+        470,
+        2179,
+        266054,
+        4881,
+        0,
+        92,
+        8
+      ],
+      "memory_total_bytes": 4105183232,
+      "memory_available_bytes": 3407769600,
+      "memory_used_fraction": 0.16988611532943143,
+      "data_free_bytes": 20934221824,
+      "data_free_fraction": 0.9988918344420201
+    },
+    "backup_age_seconds": 3.740961,
+    "latest_backup": {
+      "status": "PASS",
+      "backup_id": "20261212T172629684817Z",
+      "filename": "vb-20261212T172629684817Z.vbk",
+      "snapshot": {
+        "snapshot": "0000001B-00000002-1",
+        "snapshot_at_utc": "2026-12-12T17:26:34.126917+00:00",
+        "users": 20,
+        "accounts": 40,
+        "transfers": 40840,
+        "ledger_entries": 81680,
+        "total_balance": "40000000000",
+        "total_opening": "40000000000"
+      },
+      "completed_at_utc": "2026-12-12T17:26:37.117279+00:00",
+      "encrypted_on": "ops1; outside primary VM",
+      "encryption": "RSA-OAEP-SHA256/AES-256-GCM",
+      "private_key_on_ops": false,
+      "plaintext_sha256": "e6773db503d8d4087aa7da353d4ec04416d182d587491cffc8a798919e91076a",
+      "plaintext_bytes": 6401388,
+      "encrypted_sha256": "5909667df56a849b9e44225acb28ae7d667ef6c56cdb04d833cf975bac4c8778",
+      "encrypted_bytes": 6402262
+    },
+    "alerts": []
+  },
+  "active_timers": {
+    "backup": true,
+    "collect": true
+  },
+  "dashboard_http": true
+}

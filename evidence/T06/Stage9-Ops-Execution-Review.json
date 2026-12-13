@@ -1,0 +1,550 @@
+{
+  "stage": "T06",
+  "status": "STAGE9_COMPLETE",
+  "approved_review_sha256": "377f02880ebbee360fa182937ee82b6bb4664f11dddf54f1d3b4e48f680591bb",
+  "started_at_utc": "2026-12-12T12:58:46.008874+00:00",
+  "events": [
+    {
+      "at_utc": "2026-12-12T12:59:13.489427+00:00",
+      "status": "PASS",
+      "phase": "install",
+      "node": "ops1",
+      "result": {
+        "owned_data_volume_mounted": true,
+        "postgres_image_verified": true,
+        "packages": [
+          "docker-compose-v2 2.40.3+ds1-0ubuntu1~24.04.1",
+          "docker.io 29.1.3-0ubuntu3~24.04.2",
+          "python3-cryptography 41.0.7-4ubuntu0.1"
+        ],
+        "dashboard_bind": "127.0.0.1:9090",
+        "timers_installed_not_enabled": true
+      }
+    },
+    {
+      "at_utc": "2026-12-12T12:59:16.319461+00:00",
+      "status": "PASS",
+      "phase": "roles",
+      "node": "db1",
+      "result": {
+        "backup_role": "schema SELECT only",
+        "monitor_role": "pg_monitor",
+        "default_read_only": true,
+        "hba_ops1_only": true
+      }
+    },
+    {
+      "at_utc": "2026-12-12T13:31:26.464875+00:00",
+      "status": "PASS",
+      "phase": "start",
+      "node": "ops1",
+      "result": {
+        "first_backup": {
+          "status": "PASS",
+          "backup_id": "20261212T133124150593Z",
+          "filename": "vb-20261212T133124150593Z.vbk",
+          "snapshot": {
+            "snapshot": "00000019-00000004-1",
+            "snapshot_at_utc": "2026-12-12T13:31:24.549744+00:00",
+            "users": 20,
+            "accounts": 40,
+            "transfers": 204,
+            "ledger_entries": 408,
+            "total_balance": "40000000000",
+            "total_opening": "40000000000"
+          },
+          "completed_at_utc": "2026-12-12T13:31:25.341130+00:00",
+          "encrypted_on": "ops1; outside primary VM",
+          "encryption": "RSA-OAEP-SHA256/AES-256-GCM",
+          "private_key_on_ops": false,
+          "plaintext_sha256": "456a2cc920610fe2bbffce540ea9d4d4ef3b508488a86adce64112e1ffad623a",
+          "plaintext_bytes": 67025,
+          "encrypted_sha256": "4f6ee56e1d3a088c69a80f7afb4e6aa631fab29f16a51c521cf92ca9e4b094bc",
+          "encrypted_bytes": 67895
+        },
+        "initial_state": {
+          "at_utc": "2026-12-12T13:31:25.515774+00:00",
+          "apps": {
+            "app1": {
+              "ready": true,
+              "metrics_ok": true,
+              "ready_http_status": 200,
+              "metrics": {
+                "vb_http_requests_total{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 21.0,
+                "vb_http_requests_total{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 3.0,
+                "vb_http_requests_total{route=\"ops.metrics\",method=\"GET\",status=\"200\"}": 1.0,
+                "vb_http_duration_seconds_sum{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 0.11240613799999778,
+                "vb_http_duration_seconds_sum{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 0.013989505999999437,
+                "vb_http_duration_seconds_sum{route=\"ops.metrics\",method=\"GET\",status=\"200\"}": 0.0009861890000011045,
+                "vb_product_cache_total{result=\"hit\"}": 0.0,
+                "vb_product_cache_total{result=\"miss\"}": 0.0,
+                "vb_product_cache_total{result=\"bypass\"}": 0.0,
+                "vb_product_cache_total{result=\"error\"}": 0.0,
+                "vb_process_uptime_seconds": 19.115710429,
+                "vb_process_rss_bytes": 68886528.0
+              },
+              "metrics_http_status": 200
+            },
+            "app2": {
+              "ready": true,
+              "metrics_ok": true,
+              "ready_http_status": 200,
+              "metrics": {
+                "vb_http_requests_total{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 13.0,
+                "vb_http_requests_total{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 3.0,
+                "vb_http_requests_total{route=\"ops.metrics\",method=\"GET\",status=\"200\"}": 1.0,
+                "vb_http_duration_seconds_sum{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 0.07160789199999885,
+                "vb_http_duration_seconds_sum{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 0.013316854999999577,
+                "vb_http_duration_seconds_sum{route=\"ops.metrics\",method=\"GET\",status=\"200\"}": 0.0010581200000001445,
+                "vb_product_cache_total{result=\"hit\"}": 0.0,
+                "vb_product_cache_total{result=\"miss\"}": 0.0,
+                "vb_product_cache_total{result=\"bypass\"}": 0.0,
+                "vb_product_cache_total{result=\"error\"}": 0.0,
+                "vb_process_uptime_seconds": 12.146465695,
+                "vb_process_rss_bytes": 68063232.0
+              },
+              "metrics_http_status": 200
+            }
+          },
+          "database": {
+            "sync": true,
+            "lag_bytes": 0,
+            "connections": 12,
+            "database_bytes": 8828607,
+            "slot_retained_bytes": 0,
+            "slot_lost": false
+          },
+          "ops": {
+            "cpu_pct": 14.707619610159483,
+            "cpu_ticks": [
+              10559,
+              344,
+              5899,
+              4223358,
+              9730,
+              0,
+              366,
+              119
+            ],
+            "memory_total_bytes": 4105183232,
+            "memory_available_bytes": 3447943168,
+            "memory_used_fraction": 0.16010005567517627,
+            "data_free_bytes": 20940238848,
+            "data_free_fraction": 0.9991789411800576
+          },
+          "backup_age_seconds": 1.506765,
+          "latest_backup": {
+            "status": "PASS",
+            "backup_id": "20261212T133124150593Z",
+            "filename": "vb-20261212T133124150593Z.vbk",
+            "snapshot": {
+              "snapshot": "00000019-00000004-1",
+              "snapshot_at_utc": "2026-12-12T13:31:24.549744+00:00",
+              "users": 20,
+              "accounts": 40,
+              "transfers": 204,
+              "ledger_entries": 408,
+              "total_balance": "40000000000",
+              "total_opening": "40000000000"
+            },
+            "completed_at_utc": "2026-12-12T13:31:25.341130+00:00",
+            "encrypted_on": "ops1; outside primary VM",
+            "encryption": "RSA-OAEP-SHA256/AES-256-GCM",
+            "private_key_on_ops": false,
+            "plaintext_sha256": "456a2cc920610fe2bbffce540ea9d4d4ef3b508488a86adce64112e1ffad623a",
+            "plaintext_bytes": 67025,
+            "encrypted_sha256": "4f6ee56e1d3a088c69a80f7afb4e6aa631fab29f16a51c521cf92ca9e4b094bc",
+            "encrypted_bytes": 67895
+          },
+          "alerts": []
+        },
+        "active_timers": {
+          "backup": true,
+          "collect": true
+        },
+        "dashboard_http": true
+      }
+    },
+    {
+      "at_utc": "2026-12-12T13:31:38.904802+00:00",
+      "status": "PASS",
+      "phase": "timer-test",
+      "node": "ops1",
+      "result": {
+        "status": "PASS",
+        "timer_unit": "vb-t06-backup-proof-1797082286869256360.timer",
+        "scheduled_delay_seconds": 5,
+        "previous_backup_id": "20261212T133124150593Z",
+        "scheduled_backup_id": "20261212T133137214179Z",
+        "production_interval_seconds": 900,
+        "full_15minute_interval_observed": false
+      }
+    },
+    {
+      "at_utc": "2026-12-12T13:31:40.459856+00:00",
+      "status": "PASS",
+      "phase": "alert-test",
+      "node": "ops1",
+      "result": {
+        "status": "PASS",
+        "events": [
+          {
+            "at_utc": "2026-12-12T13:31:39.378231+00:00",
+            "alert": "CONTROLLED_ALERT_TEST",
+            "state": "FIRING",
+            "controlled_test": true
+          },
+          {
+            "at_utc": "2026-12-12T13:31:39.915386+00:00",
+            "alert": "CONTROLLED_ALERT_TEST",
+            "state": "RESOLVED",
+            "controlled_test": true
+          }
+        ],
+        "actual_service_failure": false,
+        "sink": "local event log + dashboard; no external message sent"
+      }
+    },
+    {
+      "at_utc": "2026-12-12T13:31:46.968454+00:00",
+      "status": "PASS",
+      "phase": "restore-prepare",
+      "node": "ops1",
+      "result": {
+        "name": "vb-t06-restore-20261212t133124150593z",
+        "backup_id": "20261212T133124150593Z",
+        "network": "none",
+        "published_ports": false,
+        "created_at_utc": "2026-12-12T13:31:46.888142+00:00"
+      }
+    },
+    {
+      "at_utc": "2026-12-12T13:31:49.417833+00:00",
+      "status": "PASS",
+      "phase": "restore-verify",
+      "node": "ops1",
+      "result": {
+        "status": "PASS",
+        "snapshot_counts_match": true,
+        "invariants": {
+          "users": 20,
+          "accounts": 40,
+          "transfers": 204,
+          "ledger_entries": 408,
+          "total_balance": "40000000000",
+          "total_opening": "40000000000",
+          "negative_accounts": 0,
+          "unbalanced_transfers": 0,
+          "bad_ledger_direction": 0,
+          "balance_mismatch": 0,
+          "missing_request": 0,
+          "bad_request": 0
+        },
+        "target": {
+          "name": "vb-t06-restore-20261212t133124150593z",
+          "backup_id": "20261212T133124150593Z",
+          "network": "none",
+          "published_ports": false,
+          "created_at_utc": "2026-12-12T13:31:46.888142+00:00"
+        },
+        "production_overwritten": false,
+        "standby_interrupted": false,
+        "sample_container_stopped_data_preserved": true,
+        "formal_service_RPO_RTO": "NOT_MEASURED_STAGE13"
+      }
+    },
+    {
+      "at_utc": "2026-12-12T13:31:52.133182+00:00",
+      "status": "PASS",
+      "phase": "live-verify",
+      "node": "db1",
+      "result": {
+        "status": "PASS",
+        "invariants": {
+          "users": 20,
+          "accounts": 40,
+          "transfers": 205,
+          "ledger_entries": 410,
+          "total_balance": "40000000000",
+          "total_opening": "40000000000",
+          "negative_accounts": 0,
+          "unbalanced_transfers": 0,
+          "bad_ledger_direction": 0,
+          "balance_mismatch": 0,
+          "missing_request": 0,
+          "bad_request": 0
+        },
+        "synchronous_replication": {
+          "standby": false,
+          "synchronous_commit": "on",
+          "partners": "FIRST 1 (db2)",
+          "peers": [
+            {
+              "application_name": "db2",
+              "state": "streaming",
+              "sync_state": "sync",
+              "lag_bytes": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "at_utc": "2026-12-12T13:31:52.689199+00:00",
+      "status": "PASS",
+      "phase": "evidence",
+      "node": "ops1",
+      "result": {
+        "backup": {
+          "status": "PASS",
+          "backup_id": "20261212T133137214179Z",
+          "filename": "vb-20261212T133137214179Z.vbk",
+          "snapshot": {
+            "snapshot": "0000001C-00000004-1",
+            "snapshot_at_utc": "2026-12-12T13:31:37.576288+00:00",
+            "users": 20,
+            "accounts": 40,
+            "transfers": 204,
+            "ledger_entries": 408,
+            "total_balance": "40000000000",
+            "total_opening": "40000000000"
+          },
+          "completed_at_utc": "2026-12-12T13:31:38.404010+00:00",
+          "encrypted_on": "ops1; outside primary VM",
+          "encryption": "RSA-OAEP-SHA256/AES-256-GCM",
+          "private_key_on_ops": false,
+          "plaintext_sha256": "00ed0008d0a74b192e7a20ecf1a53b5216b9afb18eb48c5057ef46ec87b6d6d2",
+          "plaintext_bytes": 67025,
+          "encrypted_sha256": "a5f11ef3f9a1179af57374613e4b04375fff058f66bb9fe341084ff3c0cbdc50",
+          "encrypted_bytes": 67895
+        },
+        "sample_restore": {
+          "status": "PASS",
+          "snapshot_counts_match": true,
+          "invariants": {
+            "users": 20,
+            "accounts": 40,
+            "transfers": 204,
+            "ledger_entries": 408,
+            "total_balance": "40000000000",
+            "total_opening": "40000000000",
+            "negative_accounts": 0,
+            "unbalanced_transfers": 0,
+            "bad_ledger_direction": 0,
+            "balance_mismatch": 0,
+            "missing_request": 0,
+            "bad_request": 0
+          },
+          "target": {
+            "name": "vb-t06-restore-20261212t133124150593z",
+            "backup_id": "20261212T133124150593Z",
+            "network": "none",
+            "published_ports": false,
+            "created_at_utc": "2026-12-12T13:31:46.888142+00:00"
+          },
+          "production_overwritten": false,
+          "standby_interrupted": false,
+          "sample_container_stopped_data_preserved": true,
+          "formal_service_RPO_RTO": "NOT_MEASURED_STAGE13"
+        },
+        "alert_test": {
+          "status": "PASS",
+          "events": [
+            {
+              "at_utc": "2026-12-12T13:31:39.378231+00:00",
+              "alert": "CONTROLLED_ALERT_TEST",
+              "state": "FIRING",
+              "controlled_test": true
+            },
+            {
+              "at_utc": "2026-12-12T13:31:39.915386+00:00",
+              "alert": "CONTROLLED_ALERT_TEST",
+              "state": "RESOLVED",
+              "controlled_test": true
+            }
+          ],
+          "actual_service_failure": false,
+          "sink": "local event log + dashboard; no external message sent"
+        },
+        "timer_test": {
+          "status": "PASS",
+          "timer_unit": "vb-t06-backup-proof-1797082286869256360.timer",
+          "scheduled_delay_seconds": 5,
+          "previous_backup_id": "20261212T133124150593Z",
+          "scheduled_backup_id": "20261212T133137214179Z",
+          "production_interval_seconds": 900,
+          "full_15minute_interval_observed": false
+        },
+        "monitoring": {
+          "at_utc": "2026-12-12T13:31:39.915386+00:00",
+          "apps": {
+            "app1": {
+              "ready": true,
+              "metrics_ok": true,
+              "ready_http_status": 200,
+              "metrics": {
+                "vb_http_requests_total{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 38.0,
+                "vb_http_requests_total{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 5.0,
+                "vb_http_requests_total{route=\"ops.metrics\",method=\"GET\",status=\"200\"}": 3.0,
+                "vb_http_duration_seconds_sum{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 0.15391921999999184,
+                "vb_http_duration_seconds_sum{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 0.020307845999997427,
+                "vb_http_duration_seconds_sum{route=\"ops.metrics\",method=\"GET\",status=\"200\"}": 0.0026462329999976646,
+                "vb_product_cache_total{result=\"hit\"}": 0.0,
+                "vb_product_cache_total{result=\"miss\"}": 0.0,
+                "vb_product_cache_total{result=\"bypass\"}": 0.0,
+                "vb_product_cache_total{result=\"error\"}": 0.0,
+                "vb_process_uptime_seconds": 33.512004039,
+                "vb_process_rss_bytes": 70328320.0
+              },
+              "metrics_http_status": 200
+            },
+            "app2": {
+              "ready": true,
+              "metrics_ok": true,
+              "ready_http_status": 200,
+              "metrics": {
+                "vb_http_requests_total{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 30.0,
+                "vb_http_requests_total{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 5.0,
+                "vb_http_requests_total{route=\"ops.metrics\",method=\"GET\",status=\"200\"}": 3.0,
+                "vb_http_duration_seconds_sum{route=\"ops.ready\",method=\"GET\",status=\"200\"}": 0.11518169399999784,
+                "vb_http_duration_seconds_sum{route=\"ops.write-ready\",method=\"GET\",status=\"200\"}": 0.01895921099999987,
+                "vb_http_duration_seconds_sum{route=\"ops.metrics\",method=\"GET\",status=\"200\"}": 0.0023427270000015597,
+                "vb_product_cache_total{result=\"hit\"}": 0.0,
+                "vb_product_cache_total{result=\"miss\"}": 0.0,
+                "vb_product_cache_total{result=\"bypass\"}": 0.0,
+                "vb_product_cache_total{result=\"error\"}": 0.0,
+                "vb_process_uptime_seconds": 26.542851887,
+                "vb_process_rss_bytes": 69373952.0
+              },
+              "metrics_http_status": 200
+            }
+          },
+          "database": {
+            "sync": true,
+            "lag_bytes": 0,
+            "connections": 12,
+            "database_bytes": 8828607,
+            "slot_retained_bytes": 0,
+            "slot_lost": false
+          },
+          "ops": {
+            "cpu_pct": 31.63265306122449,
+            "cpu_ticks": [
+              10718,
+              344,
+              5990,
+              4225864,
+              9815,
+              0,
+              367,
+              119
+            ],
+            "memory_total_bytes": 4105183232,
+            "memory_available_bytes": 3461791744,
+            "memory_used_fraction": 0.15672661892038053,
+            "data_free_bytes": 20940152832,
+            "data_free_fraction": 0.9991748368631761
+          },
+          "backup_age_seconds": 2.849833,
+          "latest_backup": {
+            "status": "PASS",
+            "backup_id": "20261212T133137214179Z",
+            "filename": "vb-20261212T133137214179Z.vbk",
+            "snapshot": {
+              "snapshot": "0000001C-00000004-1",
+              "snapshot_at_utc": "2026-12-12T13:31:37.576288+00:00",
+              "users": 20,
+              "accounts": 40,
+              "transfers": 204,
+              "ledger_entries": 408,
+              "total_balance": "40000000000",
+              "total_opening": "40000000000"
+            },
+            "completed_at_utc": "2026-12-12T13:31:38.404010+00:00",
+            "encrypted_on": "ops1; outside primary VM",
+            "encryption": "RSA-OAEP-SHA256/AES-256-GCM",
+            "private_key_on_ops": false,
+            "plaintext_sha256": "00ed0008d0a74b192e7a20ecf1a53b5216b9afb18eb48c5057ef46ec87b6d6d2",
+            "plaintext_bytes": 67025,
+            "encrypted_sha256": "a5f11ef3f9a1179af57374613e4b04375fff058f66bb9fe341084ff3c0cbdc50",
+            "encrypted_bytes": 67895
+          },
+          "alerts": []
+        },
+        "services": {
+          "backup.timer": true,
+          "collect.timer": true,
+          "dashboard.service": true
+        }
+      }
+    }
+  ],
+  "replication_proof_sha256": "7ef436ce19aff4e5500fa3e67f87a30f6a1a1a2be60397e085ff4df62fbd9f0e",
+  "new_cloud_resources": 0,
+  "resumed_after": "guarded runtime replication-statistics repair",
+  "repair_review_sha256": "755248c5613865774f57c0fa80b2cda045d8ef044ab5d84d4914d7a4730ac9ca",
+  "authenticated_decryption": {
+    "status": "PASS",
+    "encrypted_sha256": "4f6ee56e1d3a088c69a80f7afb4e6aa631fab29f16a51c521cf92ca9e4b094bc",
+    "plaintext_sha256": "456a2cc920610fe2bbffce540ea9d4d4ef3b508488a86adce64112e1ffad623a",
+    "private_key_uploaded": false,
+    "plaintext_file_created": false
+  },
+  "https_business": {
+    "stage": "T06",
+    "status": "PASS",
+    "checked_at_utc": "2026-12-12T13:31:49.567Z",
+    "checks": [
+      "https_web_page",
+      "web_javascript",
+      "database_read_ready",
+      "synchronous_write_ready",
+      "products_0",
+      "products_1",
+      "products_2",
+      "products_3",
+      "products_4",
+      "products_5",
+      "both_app_instances_served",
+      "shared_public_cache_and_bypass",
+      "unauthenticated_accounts_denied",
+      "login",
+      "secure_auth_cookie",
+      "accounts_and_balances",
+      "account_ownership_denied",
+      "same_key_one_transfer",
+      "idempotency_replayed",
+      "idempotency_across_both_apps",
+      "transfer_by_key",
+      "transaction_history",
+      "balance_debited_once",
+      "metrics_token_required",
+      "logout"
+    ],
+    "tls_ca_verified": true,
+    "full_deployment_complete": false,
+    "raw_secrets_included": false,
+    "app_instances": [
+      "app1",
+      "app2"
+    ],
+    "acknowledged_transfers": 1
+  },
+  "completed_at_utc": "2026-12-12T13:31:52.698063+00:00",
+  "limitations": [
+    "Single ops1 backup VM is not disaster recovery; private key recovery copy must be preserved separately outside submission.",
+    "15-minute cadence configured; short scheduled smoke is measured, a full 15-minute interval may not yet have elapsed.",
+    "Sample restore counts/invariants are validated, not formal service RPO/RTO; measured in stage13.",
+    "Collector includes app process, DB replication/connection and ops CPU/RAM/disk; all-VM OS utilization is stage10 work."
+  ],
+  "source_sha256": {
+    "Repair-Stage9Ops.py": "6ace941fc25d5ceb6998792cd4efca109daf018b64dd1f36255d7e5d5e06f3bd",
+    "Guest-RepairStage9Ops.py": "c4870ad9251bba1340e0e0f20f1eb802a25b5ea9cbf64e14a50905104909e456",
+    "003_sync_ready.sql": "2d9eb9f3775f4252265a806d55a5c8458f5d6b155befc3604adea50297f6a710",
+    "Stage9Ops.py": "a5266a6c6390ba54e82d6f3af78a9e7540446a565c43e42e81d91247acc90785",
+    "Prepare-Stage9Ops.py": "ee100ce8ae64a39b1ab9c121ef9a7aabf2632c31f539b782bc251be5d3054920",
+    "Guest-Stage9Ops.py": "5c47021f9245edb2702276177d0776fc86f96b666c1321c517bf37dd70eadba0",
+    "Guest-Stage9Replication.py": "2cc3965479f64be62583fdaa9e3f89ac2a73da03efcbacc68af7726b62408a9c",
+    "Verify-Stage9Services.mjs": "e641e885c1f60a196df639606b880fe8e3f1aefe18a40839d30327b3bb546f44"
+  }
+}

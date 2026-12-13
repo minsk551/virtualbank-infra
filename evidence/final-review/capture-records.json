@@ -1,0 +1,70 @@
+[
+  {
+    "file": "evidence/final-review/captures/static-analysis.png",
+    "source": "evidence/final-review/checkov-current.txt",
+    "viewed_file": "evidence/final-review/static-analysis-source.txt",
+    "captured_at_utc": "2026-12-12T18:51:28.045Z",
+    "browser": "148.0.7778.96",
+    "method": "Actual headless Chromium browser viewport screenshot of a byte-identical .txt copy of an existing output/source file. Readability styles only; no result-card drawing, no historic terminal/UI claim.",
+    "source_sha256": "fda5d9fe4f9929e8643934bcd1d365558503023d56fff68e4ff53a27933f23fe",
+    "viewed_sha256": "fda5d9fe4f9929e8643934bcd1d365558503023d56fff68e4ff53a27933f23fe",
+    "screenshot_sha256": "badcbe454f21b3e8cff41d3a45030d7513d0b0eb45c6c605afeb3624691d4dfa",
+    "viewport": {
+      "width": 1100,
+      "height": 1000
+    },
+    "network": "local file only; no service requests",
+    "redaction": "Checkov output paths replaced with [SUBMISSION_ROOT]; source datasets already sanitized in original submission"
+  },
+  {
+    "file": "evidence/final-review/captures/static-analysis-negative.png",
+    "source": "evidence/final-review/checkov-host-negative.txt",
+    "viewed_file": "evidence/final-review/static-analysis-negative-source.txt",
+    "captured_at_utc": "2026-12-12T18:51:28.179Z",
+    "browser": "148.0.7778.96",
+    "method": "Actual headless Chromium browser viewport screenshot of a byte-identical .txt copy of an existing output/source file. Readability styles only; no result-card drawing, no historic terminal/UI claim.",
+    "source_sha256": "46bcce101d20f328a03012384a591717e6717511aff9107824e62305a37a26c3",
+    "viewed_sha256": "46bcce101d20f328a03012384a591717e6717511aff9107824e62305a37a26c3",
+    "screenshot_sha256": "8ab3a153606aaa9c9f5f5d14a7c21f9917acb44c51179d7954fea9cb33b46846",
+    "viewport": {
+      "width": 1100,
+      "height": 800
+    },
+    "network": "local file only; no service requests",
+    "redaction": "Checkov output paths replaced with [SUBMISSION_ROOT]; source datasets already sanitized in original submission"
+  },
+  {
+    "file": "evidence/final-review/captures/s1-source-view.png",
+    "source": "results/T08/summary.csv",
+    "viewed_file": "evidence/final-review/s1-source-view-source.txt",
+    "captured_at_utc": "2026-12-12T18:51:28.305Z",
+    "browser": "148.0.7778.96",
+    "method": "Actual headless Chromium browser viewport screenshot of a byte-identical .txt copy of an existing output/source file. Readability styles only; no result-card drawing, no historic terminal/UI claim.",
+    "source_sha256": "891fb11de863fd4dd55b0353fd31925e96bee2708e57b0130e28cb06f35e5899",
+    "viewed_sha256": "891fb11de863fd4dd55b0353fd31925e96bee2708e57b0130e28cb06f35e5899",
+    "screenshot_sha256": "d3e84846df729415615825bde34e88c0f35f1d319d32c8fda1e2dd4136b8d657",
+    "viewport": {
+      "width": 1100,
+      "height": 420
+    },
+    "network": "local file only; no service requests",
+    "redaction": "Checkov output paths replaced with [SUBMISSION_ROOT]; source datasets already sanitized in original submission"
+  },
+  {
+    "file": "evidence/final-review/captures/s2-source-view.png",
+    "source": "results/T09/minute-timeline.md",
+    "viewed_file": "evidence/final-review/s2-source-view-source.txt",
+    "captured_at_utc": "2026-12-12T18:51:28.430Z",
+    "browser": "148.0.7778.96",
+    "method": "Actual headless Chromium browser viewport screenshot of a byte-identical .txt copy of an existing output/source file. Readability styles only; no result-card drawing, no historic terminal/UI claim.",
+    "source_sha256": "45fe8dd614edba7379607969b2326ce22f698a7f251689147025afacc0420eea",
+    "viewed_sha256": "45fe8dd614edba7379607969b2326ce22f698a7f251689147025afacc0420eea",
+    "screenshot_sha256": "14e7995f388ab3e12045f3b37276b8d0fb85c19fb3324ab50eb2df1af72ccf8e",
+    "viewport": {
+      "width": 1100,
+      "height": 700
+    },
+    "network": "local file only; no service requests",
+    "redaction": "Checkov output paths replaced with [SUBMISSION_ROOT]; source datasets already sanitized in original submission"
+  }
+]

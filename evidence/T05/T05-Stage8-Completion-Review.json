@@ -1,0 +1,91 @@
+{
+  "stage": "T05",
+  "status": "STAGE8_COMPLETE",
+  "checked_at_utc": "2026-12-12T11:56:17.259139+00:00",
+  "full_deployment_complete": true,
+  "service_url": "https://192.0.2.9",
+  "active_app_nodes": [
+    "app1",
+    "app2"
+  ],
+  "database_durability": "PRIMARY_WAL_ON",
+  "replication": "T06_PENDING",
+  "https_business_checks": [
+    "https_web_page",
+    "web_javascript",
+    "database_read_ready",
+    "primary_wal_write_ready",
+    "products_0",
+    "products_1",
+    "products_2",
+    "products_3",
+    "products_4",
+    "products_5",
+    "both_app_instances_served",
+    "shared_public_cache_and_bypass",
+    "unauthenticated_accounts_denied",
+    "login",
+    "secure_auth_cookie",
+    "accounts_and_balances",
+    "account_ownership_denied",
+    "same_key_one_transfer",
+    "idempotency_replayed",
+    "idempotency_across_both_apps",
+    "transfer_by_key",
+    "transaction_history",
+    "balance_debited_once",
+    "metrics_token_required",
+    "logout"
+  ],
+  "real_browser": {
+    "status": "PASS",
+    "browser": "Google Chrome via Playwright",
+    "browser_version": "158.0.8127.108",
+    "tls": "ephemeral self-signed; ignore_https_errors in fresh test context only; Node HTTPS tests verify CA",
+    "checks": [
+      "login_accounts",
+      "secure_httponly_strict_cookie",
+      "password_input_cleared",
+      "transfer_history_refresh",
+      "committed_response_loss_pending",
+      "pending_key_survives_reload",
+      "by_key_resolves_without_new_transfer",
+      "unknown_by_key_preserves_key",
+      "manual_same_key_retry",
+      "logout_cookie_removed",
+      "mobile_no_horizontal_overflow",
+      "public_products",
+      "no_browser_js_errors"
+    ],
+    "count": 13
+  },
+  "database_invariants": "PASS",
+  "internal_ports_denied": {
+    "app1:8443": true,
+    "app2:8443": true,
+    "db1:5432": true,
+    "ops1:6380": true
+  },
+  "image_identities": {
+    "app": {
+      "id": "sha256:fa79c25e9b860d2be66790bb7278b2dbde23edba65d944b38b99ca907b86e734",
+      "source_ref": "virtualbank-t05:b3d0f6eeef2c461e",
+      "identity_kind": "docker-image-id-sha256"
+    },
+    "postgres": {
+      "id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+      "source_ref": "postgres:18-bookworm",
+      "identity_kind": "docker-image-id-sha256"
+    },
+    "haproxy": {
+      "id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+      "source_ref": "haproxy:3.2-trixie",
+      "identity_kind": "docker-image-id-sha256"
+    }
+  },
+  "tls": "Private lab CA; client CA verification passed; browser test exception limited to a fresh test context; no OS trust-store change",
+  "new_cloud_resources": 0,
+  "existing_pilots_retained": true,
+  "backup_monitoring_load_failure_tests": "LATER_STAGES",
+  "raw_secrets_included": false
+}

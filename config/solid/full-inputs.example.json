@@ -1,0 +1,83 @@
+{
+  "zone_id": "REPLACE_VERIFIED_ZONE",
+  "template_id": "REPLACE_VERIFIED_TEMPLATE",
+  "ssh_keypair_name": null,
+  "deployment_mode": "full",
+  "bootstrap_strategy": "standalone",
+  "app_count": 2,
+  "network": {
+    "mode": "existing",
+    "id": "REPLACE_NETWORK_ID",
+    "offering_id": "",
+    "cidr": "192.0.2.0/24"
+  },
+  "offerings": {
+    "edge": {
+      "id": "REPLACE_EDGE_OFFERING",
+      "vcpu": 1,
+      "ram_mib": 2048,
+      "root_gib": 20
+    },
+    "app": {
+      "id": "REPLACE_APP_OFFERING",
+      "vcpu": 2,
+      "ram_mib": 4096,
+      "root_gib": 20
+    },
+    "db": {
+      "id": "REPLACE_DB_OFFERING",
+      "vcpu": 2,
+      "ram_mib": 4096,
+      "root_gib": 20
+    },
+    "ops": {
+      "id": "REPLACE_OPS_OFFERING",
+      "vcpu": 2,
+      "ram_mib": 4096,
+      "root_gib": 20
+    }
+  },
+  "data_disk": {
+    "offering_id": "REPLACE_DISK_OFFERING",
+    "size_gib": 20
+  },
+  "admin_cidrs": [
+    "198.51.100.10/32"
+  ],
+  "client_cidrs": [
+    "198.51.100.10/32"
+  ],
+  "pilot_admin_cidrs": [
+    "198.51.100.10/32"
+  ],
+  "remaining": null,
+  "storage_reserve_gib": 40,
+  "existing_owned_capacity": {
+    "vm": 0,
+    "vcpu": 0,
+    "ram_mib": 0,
+    "volumes": 0,
+    "primary_gib": 0
+  },
+  "verification": {
+    "evidence_ref": "REPLACE_PROTECTED_EVIDENCE_PATH",
+    "checked_at": "REPLACE_OBSERVED_RFC3339_TIME",
+    "sg_supported": false,
+    "offering_specs": false,
+    "root_resize": false,
+    "disk_customizable": false,
+    "quota_accounting": false,
+    "vpn_route": false,
+    "network_reviewed": false
+  },
+  "runtime_verification": {
+    "cloud_init": false,
+    "public_key_login": false,
+    "root_size": false,
+    "vm_route": false,
+    "source_cidrs": false,
+    "firewall": false,
+    "small_root": false
+  },
+  "bootstrap_scope": "ACTUAL_SOLID_INPUTS"
+}

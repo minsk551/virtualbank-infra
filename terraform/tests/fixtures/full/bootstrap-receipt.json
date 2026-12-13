@@ -1,0 +1,30 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "scope": "SYNTHETIC_OFFLINE_ONLY",
+  "original_preserved": true,
+  "original_sha256": "f1a9c9d161b2de8417ccd9b91b93d26ec5d9e4ac1a05a2845fcd489ea0c7cd99",
+  "userdata_sha256": "a8f3299fb6b80e443d80530f8d41a28c8cf57e5de3b91431a9d80a947e02cb4d",
+  "original_format": "cloud-config",
+  "original_keys_retained": [
+    "apt"
+  ],
+  "security_overrides": [
+    "ssh_pwauth=false",
+    "disable_root=true",
+    "known public-key-only vbadmin",
+    "default-drop host firewall"
+  ],
+  "admin_cidrs": [
+    "198.51.100.10/32"
+  ],
+  "login_user": "vbadmin",
+  "services_started": false,
+  "template_id": "fixture-ubuntu",
+  "userdata_id": "205c3e98-2007-4bab-9354-ee5e5845bbca",
+  "runtime_verified": false,
+  "cloud_init_verified": false,
+  "bootstrap_strategy": "preserve",
+  "linked_userdata_overridden": false,
+  "template_policy": "ALLOWOVERRIDE",
+  "limitations": []
+}

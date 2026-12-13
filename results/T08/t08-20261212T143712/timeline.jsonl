@@ -1,0 +1,13 @@
+{"at_utc": "2026-12-12T14:37:17.166137+00:00", "event": "CONDITION_START", "condition": "single"}
+{"at_utc": "2026-12-12T14:37:18.447203+00:00", "event": "REMOVE_STANDBY_APP", "condition": "single", "node": "app2"}
+{"at_utc": "2026-12-12T14:38:31.613541+00:00", "event": "INJECT_REQUESTED", "condition": "single", "node": "app1"}
+{"at_utc": "2026-12-12T14:38:32.485541+00:00", "event": "INJECT_CONFIRMED", "condition": "single", "guest_completed_at_utc": "2026-12-12T14:38:32.331299+00:00"}
+{"at_utc": "2026-12-12T14:40:31.683353+00:00", "event": "RESTORE_REQUESTED", "condition": "single", "node": "app1"}
+{"at_utc": "2026-12-12T14:40:32.920381+00:00", "event": "RESTORE_CONFIRMED", "condition": "single"}
+{"at_utc": "2026-12-12T14:42:01.576608+00:00", "event": "CONDITION_VERIFIED", "condition": "single"}
+{"at_utc": "2026-12-12T14:42:05.577944+00:00", "event": "CONDITION_START", "condition": "dual"}
+{"at_utc": "2026-12-12T14:43:15.222692+00:00", "event": "INJECT_REQUESTED", "condition": "dual", "node": "app1"}
+{"at_utc": "2026-12-12T14:43:16.094928+00:00", "event": "INJECT_CONFIRMED", "condition": "dual", "guest_completed_at_utc": "2026-12-12T14:43:15.938950+00:00"}
+{"at_utc": "2026-12-12T14:45:15.236913+00:00", "event": "RESTORE_REQUESTED", "condition": "dual", "node": "app1"}
+{"at_utc": "2026-12-12T14:45:16.209243+00:00", "event": "RESTORE_CONFIRMED", "condition": "dual"}
+{"at_utc": "2026-12-12T14:46:37.373558+00:00", "event": "CONDITION_VERIFIED", "condition": "dual"}

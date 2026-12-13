@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "violations": {
+    "i01": "0",
+    "i02": "0",
+    "i03": "0",
+    "i04": "0",
+    "i05": "0",
+    "i06": "0",
+    "i07": "0",
+    "i08": "0"
+  },
+  "acknowledged_count": 68,
+  "counts": {
+    "users": "20",
+    "accounts": "40",
+    "transfers": "268",
+    "ledger_entries": "536",
+    "total_balance": "40000000000"
+  }
+}

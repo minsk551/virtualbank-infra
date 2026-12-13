@@ -1,0 +1,1213 @@
+{
+  "stage": "T07",
+  "status": "STAGE10_SHORT_MEASUREMENT_COMPLETE",
+  "started_at_utc": "2026-12-12T14:04:15.726205+00:00",
+  "hard_cap_seconds": 600,
+  "engine": "Node HTTPS CA-verified open arrival",
+  "cloud_changes": false,
+  "guest_configuration_changes": false,
+  "normal_SLO_30min": "NOT_MEASURED_USER_TIME_LIMIT",
+  "runs": [
+    {
+      "run_id": "business-trial1",
+      "started_at_utc": "2026-12-12T14:04:17.958Z",
+      "finished_at_utc": "2026-12-12T14:05:16.424Z",
+      "engine": "node-https-open-arrival-v1",
+      "tls_ca_verified": true,
+      "mode": "business",
+      "rate": 20,
+      "warmup_s": 10,
+      "measurement_s": 40,
+      "scheduled": 800,
+      "dropped_iterations": 0,
+      "scheduler_late_drops": 0,
+      "aborted": false,
+      "attempted": 800,
+      "success": 800,
+      "success_ratio": 1,
+      "achieved_rps": 20,
+      "operations": {
+        "accounts": {
+          "attempted": 400,
+          "success": 400,
+          "p50_ms": 16.154099999999744,
+          "p95_ms": 21.48199999999997,
+          "p99_ms": 29.55290000000241
+        },
+        "history": {
+          "attempted": 240,
+          "success": 240,
+          "p50_ms": 18.222600000000966,
+          "p95_ms": 23.044499999996333,
+          "p99_ms": 33.12170000000333
+        },
+        "transfer": {
+          "attempted": 160,
+          "success": 160,
+          "p50_ms": 39.261399999995774,
+          "p95_ms": 46.843800000002375,
+          "p99_ms": 70.17770000000019
+        }
+      },
+      "transfer_tps": 4,
+      "cache_hit_ratio": null,
+      "cache_states": {
+        "HIT": 0,
+        "MISS": 0,
+        "BYPASS": 0,
+        "UNKNOWN": 0
+      },
+      "app_requests": {
+        "app1": 400,
+        "app2": 400,
+        "UNKNOWN": 0
+      },
+      "warmup": {
+        "attempted": 200,
+        "success": 200,
+        "success_ratio": 1,
+        "achieved_rps": 20,
+        "operations": {
+          "accounts": {
+            "attempted": 100,
+            "success": 100,
+            "p50_ms": 15.549600000000282,
+            "p95_ms": 19.641700000000128,
+            "p99_ms": 23.023800000000847
+          },
+          "history": {
+            "attempted": 60,
+            "success": 60,
+            "p50_ms": 18.852100000000064,
+            "p95_ms": 25.040100000000166,
+            "p99_ms": 52.180499999998574
+          },
+          "transfer": {
+            "attempted": 40,
+            "success": 40,
+            "p50_ms": 40.3679000000011,
+            "p95_ms": 45.26650000000154,
+            "p99_ms": 56.168799999999464
+          }
+        },
+        "transfer_tps": 4,
+        "cache_hit_ratio": null,
+        "cache_states": {
+          "HIT": 0,
+          "MISS": 0,
+          "BYPASS": 0,
+          "UNKNOWN": 0
+        },
+        "app_requests": {
+          "app1": 100,
+          "app2": 100,
+          "UNKNOWN": 0
+        }
+      },
+      "load_delivery_ratio": 1,
+      "public_product_sha256": null,
+      "scheduler_lag_p95_ms": 14.631999999997788,
+      "generator_cpu_one_core_peak_pct": 9.056238603401944,
+      "target_met": true,
+      "slo": {
+        "success": true,
+        "latency": true,
+        "cache": true
+      }
+    },
+    {
+      "run_id": "business-trial2",
+      "started_at_utc": "2026-12-12T14:05:16.691Z",
+      "finished_at_utc": "2026-12-12T14:06:14.982Z",
+      "engine": "node-https-open-arrival-v1",
+      "tls_ca_verified": true,
+      "mode": "business",
+      "rate": 20,
+      "warmup_s": 10,
+      "measurement_s": 40,
+      "scheduled": 800,
+      "dropped_iterations": 0,
+      "scheduler_late_drops": 0,
+      "aborted": false,
+      "attempted": 800,
+      "success": 800,
+      "success_ratio": 1,
+      "achieved_rps": 20,
+      "operations": {
+        "accounts": {
+          "attempted": 400,
+          "success": 400,
+          "p50_ms": 15.987699999997858,
+          "p95_ms": 20.56750000000102,
+          "p99_ms": 24.00460000000021
+        },
+        "history": {
+          "attempted": 240,
+          "success": 240,
+          "p50_ms": 19.481999999996333,
+          "p95_ms": 25.818099999996775,
+          "p99_ms": 31.56919999999809
+        },
+        "transfer": {
+          "attempted": 160,
+          "success": 160,
+          "p50_ms": 39.786800000001676,
+          "p95_ms": 46.83039999999892,
+          "p99_ms": 50.58510000000024
+        }
+      },
+      "transfer_tps": 4,
+      "cache_hit_ratio": null,
+      "cache_states": {
+        "HIT": 0,
+        "MISS": 0,
+        "BYPASS": 0,
+        "UNKNOWN": 0
+      },
+      "app_requests": {
+        "app1": 400,
+        "app2": 400,
+        "UNKNOWN": 0
+      },
+      "warmup": {
+        "attempted": 200,
+        "success": 200,
+        "success_ratio": 1,
+        "achieved_rps": 20,
+        "operations": {
+          "accounts": {
+            "attempted": 100,
+            "success": 100,
+            "p50_ms": 17.059699999999793,
+            "p95_ms": 32.32860000000073,
+            "p99_ms": 46.91069999999854
+          },
+          "history": {
+            "attempted": 60,
+            "success": 60,
+            "p50_ms": 20.858900000001086,
+            "p95_ms": 39.23149999999987,
+            "p99_ms": 70.83189999999922
+          },
+          "transfer": {
+            "attempted": 40,
+            "success": 40,
+            "p50_ms": 39.32860000000073,
+            "p95_ms": 54.767399999997,
+            "p99_ms": 63.08590000000186
+          }
+        },
+        "transfer_tps": 4,
+        "cache_hit_ratio": null,
+        "cache_states": {
+          "HIT": 0,
+          "MISS": 0,
+          "BYPASS": 0,
+          "UNKNOWN": 0
+        },
+        "app_requests": {
+          "app1": 100,
+          "app2": 100,
+          "UNKNOWN": 0
+        }
+      },
+      "load_delivery_ratio": 1,
+      "public_product_sha256": null,
+      "scheduler_lag_p95_ms": 14.5995000000039,
+      "generator_cpu_one_core_peak_pct": 7.482246275681993,
+      "target_met": true,
+      "slo": {
+        "success": true,
+        "latency": true,
+        "cache": true
+      }
+    },
+    {
+      "run_id": "business-trial3",
+      "started_at_utc": "2026-12-12T14:06:15.227Z",
+      "finished_at_utc": "2026-12-12T14:07:13.546Z",
+      "engine": "node-https-open-arrival-v1",
+      "tls_ca_verified": true,
+      "mode": "business",
+      "rate": 20,
+      "warmup_s": 10,
+      "measurement_s": 40,
+      "scheduled": 800,
+      "dropped_iterations": 0,
+      "scheduler_late_drops": 0,
+      "aborted": false,
+      "attempted": 800,
+      "success": 800,
+      "success_ratio": 1,
+      "achieved_rps": 20,
+      "operations": {
+        "accounts": {
+          "attempted": 400,
+          "success": 400,
+          "p50_ms": 15.889999999999418,
+          "p95_ms": 21.82300000000032,
+          "p99_ms": 49.48349999999846
+        },
+        "history": {
+          "attempted": 240,
+          "success": 240,
+          "p50_ms": 19.41950000000361,
+          "p95_ms": 23.48139999999694,
+          "p99_ms": 183.00330000000395
+        },
+        "transfer": {
+          "attempted": 160,
+          "success": 160,
+          "p50_ms": 39.26840000000084,
+          "p95_ms": 47.83420000000115,
+          "p99_ms": 54.05069999999978
+        }
+      },
+      "transfer_tps": 4,
+      "cache_hit_ratio": null,
+      "cache_states": {
+        "HIT": 0,
+        "MISS": 0,
+        "BYPASS": 0,
+        "UNKNOWN": 0
+      },
+      "app_requests": {
+        "app1": 400,
+        "app2": 400,
+        "UNKNOWN": 0
+      },
+      "warmup": {
+        "attempted": 200,
+        "success": 200,
+        "success_ratio": 1,
+        "achieved_rps": 20,
+        "operations": {
+          "accounts": {
+            "attempted": 100,
+            "success": 100,
+            "p50_ms": 16.652400000000853,
+            "p95_ms": 21.694400000000314,
+            "p99_ms": 29.097499999999854
+          },
+          "history": {
+            "attempted": 60,
+            "success": 60,
+            "p50_ms": 19.62199999999939,
+            "p95_ms": 25.63680000000022,
+            "p99_ms": 71.93109999999979
+          },
+          "transfer": {
+            "attempted": 40,
+            "success": 40,
+            "p50_ms": 38.20570000000225,
+            "p95_ms": 51.14479999999821,
+            "p99_ms": 265.4308000000019
+          }
+        },
+        "transfer_tps": 4,
+        "cache_hit_ratio": null,
+        "cache_states": {
+          "HIT": 0,
+          "MISS": 0,
+          "BYPASS": 0,
+          "UNKNOWN": 0
+        },
+        "app_requests": {
+          "app1": 100,
+          "app2": 100,
+          "UNKNOWN": 0
+        }
+      },
+      "load_delivery_ratio": 1,
+      "public_product_sha256": null,
+      "scheduler_lag_p95_ms": 14.6420999999973,
+      "generator_cpu_one_core_peak_pct": 7.490993129500815,
+      "target_met": true,
+      "slo": {
+        "success": true,
+        "latency": true,
+        "cache": true
+      }
+    },
+    {
+      "run_id": "cache-off-trial1",
+      "started_at_utc": "2026-12-12T14:07:13.763Z",
+      "finished_at_utc": "2026-12-12T14:07:53.839Z",
+      "engine": "node-https-open-arrival-v1",
+      "tls_ca_verified": true,
+      "mode": "cache-off",
+      "rate": 20,
+      "warmup_s": 10,
+      "measurement_s": 30,
+      "scheduled": 600,
+      "dropped_iterations": 0,
+      "scheduler_late_drops": 0,
+      "aborted": false,
+      "attempted": 600,
+      "success": 600,
+      "success_ratio": 1,
+      "achieved_rps": 20,
+      "operations": {
+        "products": {
+          "attempted": 600,
+          "success": 600,
+          "p50_ms": 13.158699999999953,
+          "p95_ms": 18.556700000001,
+          "p99_ms": 54.78650000000198
+        }
+      },
+      "transfer_tps": 0,
+      "cache_hit_ratio": 0,
+      "cache_states": {
+        "HIT": 0,
+        "MISS": 0,
+        "BYPASS": 600,
+        "UNKNOWN": 0
+      },
+      "app_requests": {
+        "app1": 300,
+        "app2": 300,
+        "UNKNOWN": 0
+      },
+      "warmup": {
+        "attempted": 200,
+        "success": 200,
+        "success_ratio": 1,
+        "achieved_rps": 20,
+        "operations": {
+          "products": {
+            "attempted": 200,
+            "success": 200,
+            "p50_ms": 13.339999999999236,
+            "p95_ms": 19.236499999999978,
+            "p99_ms": 20.907199999999648
+          }
+        },
+        "transfer_tps": 0,
+        "cache_hit_ratio": 0,
+        "cache_states": {
+          "HIT": 0,
+          "MISS": 0,
+          "BYPASS": 200,
+          "UNKNOWN": 0
+        },
+        "app_requests": {
+          "app1": 100,
+          "app2": 100,
+          "UNKNOWN": 0
+        }
+      },
+      "load_delivery_ratio": 1,
+      "public_product_sha256": "f7c827b2e9c053750a0f6a4a79a22a85cf430eb2e9e44ab82ed32b1dac71a6f5",
+      "scheduler_lag_p95_ms": 14.757900000000518,
+      "generator_cpu_one_core_peak_pct": 5.297830220654828,
+      "target_met": true,
+      "slo": {
+        "success": true,
+        "latency": true,
+        "cache": true
+      }
+    },
+    {
+      "run_id": "cache-on-trial1",
+      "started_at_utc": "2026-12-12T14:07:54.075Z",
+      "finished_at_utc": "2026-12-12T14:08:34.140Z",
+      "engine": "node-https-open-arrival-v1",
+      "tls_ca_verified": true,
+      "mode": "cache-on",
+      "rate": 20,
+      "warmup_s": 10,
+      "measurement_s": 30,
+      "scheduled": 600,
+      "dropped_iterations": 0,
+      "scheduler_late_drops": 0,
+      "aborted": false,
+      "attempted": 600,
+      "success": 600,
+      "success_ratio": 1,
+      "achieved_rps": 20,
+      "operations": {
+        "products": {
+          "attempted": 600,
+          "success": 600,
+          "p50_ms": 14.957099999999627,
+          "p95_ms": 18.543799999999464,
+          "p99_ms": 20.907200000001467
+        }
+      },
+      "transfer_tps": 0,
+      "cache_hit_ratio": 1,
+      "cache_states": {
+        "HIT": 600,
+        "MISS": 0,
+        "BYPASS": 0,
+        "UNKNOWN": 0
+      },
+      "app_requests": {
+        "app1": 300,
+        "app2": 300,
+        "UNKNOWN": 0
+      },
+      "warmup": {
+        "attempted": 200,
+        "success": 200,
+        "success_ratio": 1,
+        "achieved_rps": 20,
+        "operations": {
+          "products": {
+            "attempted": 200,
+            "success": 200,
+            "p50_ms": 14.84310000000005,
+            "p95_ms": 18.54410000000007,
+            "p99_ms": 27.96979999999894
+          }
+        },
+        "transfer_tps": 0,
+        "cache_hit_ratio": 0.995,
+        "cache_states": {
+          "HIT": 199,
+          "MISS": 1,
+          "BYPASS": 0,
+          "UNKNOWN": 0
+        },
+        "app_requests": {
+          "app1": 100,
+          "app2": 100,
+          "UNKNOWN": 0
+        }
+      },
+      "load_delivery_ratio": 1,
+      "public_product_sha256": "f7c827b2e9c053750a0f6a4a79a22a85cf430eb2e9e44ab82ed32b1dac71a6f5",
+      "scheduler_lag_p95_ms": 14.809799999999086,
+      "generator_cpu_one_core_peak_pct": 7.810094613203965,
+      "target_met": true,
+      "slo": {
+        "success": true,
+        "latency": true,
+        "cache": true
+      }
+    },
+    {
+      "run_id": "cache-on-trial2",
+      "started_at_utc": "2026-12-12T14:08:34.374Z",
+      "finished_at_utc": "2026-12-12T14:09:14.498Z",
+      "engine": "node-https-open-arrival-v1",
+      "tls_ca_verified": true,
+      "mode": "cache-on",
+      "rate": 20,
+      "warmup_s": 10,
+      "measurement_s": 30,
+      "scheduled": 600,
+      "dropped_iterations": 0,
+      "scheduler_late_drops": 0,
+      "aborted": false,
+      "attempted": 600,
+      "success": 600,
+      "success_ratio": 1,
+      "achieved_rps": 20,
+      "operations": {
+        "products": {
+          "attempted": 600,
+          "success": 600,
+          "p50_ms": 14.604999999999563,
+          "p95_ms": 23.998799999997573,
+          "p99_ms": 101.16229999999632
+        }
+      },
+      "transfer_tps": 0,
+      "cache_hit_ratio": 0.9983333333333333,
+      "cache_states": {
+        "HIT": 599,
+        "MISS": 1,
+        "BYPASS": 0,
+        "UNKNOWN": 0
+      },
+      "app_requests": {
+        "app1": 300,
+        "app2": 300,
+        "UNKNOWN": 0
+      },
+      "warmup": {
+        "attempted": 200,
+        "success": 200,
+        "success_ratio": 1,
+        "achieved_rps": 20,
+        "operations": {
+          "products": {
+            "attempted": 200,
+            "success": 200,
+            "p50_ms": 14.388199999999415,
+            "p95_ms": 17.08179999999993,
+            "p99_ms": 21.08719999999994
+          }
+        },
+        "transfer_tps": 0,
+        "cache_hit_ratio": 1,
+        "cache_states": {
+          "HIT": 200,
+          "MISS": 0,
+          "BYPASS": 0,
+          "UNKNOWN": 0
+        },
+        "app_requests": {
+          "app1": 100,
+          "app2": 100,
+          "UNKNOWN": 0
+        }
+      },
+      "load_delivery_ratio": 1,
+      "public_product_sha256": "f7c827b2e9c053750a0f6a4a79a22a85cf430eb2e9e44ab82ed32b1dac71a6f5",
+      "scheduler_lag_p95_ms": 14.699699999997392,
+      "generator_cpu_one_core_peak_pct": 5.93911459679591,
+      "target_met": true,
+      "slo": {
+        "success": true,
+        "latency": true,
+        "cache": true
+      }
+    },
+    {
+      "run_id": "cache-off-trial2",
+      "started_at_utc": "2026-12-12T14:09:14.676Z",
+      "finished_at_utc": "2026-12-12T14:09:54.767Z",
+      "engine": "node-https-open-arrival-v1",
+      "tls_ca_verified": true,
+      "mode": "cache-off",
+      "rate": 20,
+      "warmup_s": 10,
+      "measurement_s": 30,
+      "scheduled": 600,
+      "dropped_iterations": 0,
+      "scheduler_late_drops": 0,
+      "aborted": false,
+      "attempted": 600,
+      "success": 600,
+      "success_ratio": 1,
+      "achieved_rps": 20,
+      "operations": {
+        "products": {
+          "attempted": 600,
+          "success": 600,
+          "p50_ms": 13.334900000001653,
+          "p95_ms": 21.06640000000334,
+          "p99_ms": 41.51270000000113
+        }
+      },
+      "transfer_tps": 0,
+      "cache_hit_ratio": 0,
+      "cache_states": {
+        "HIT": 0,
+        "MISS": 0,
+        "BYPASS": 600,
+        "UNKNOWN": 0
+      },
+      "app_requests": {
+        "app1": 300,
+        "app2": 300,
+        "UNKNOWN": 0
+      },
+      "warmup": {
+        "attempted": 200,
+        "success": 200,
+        "success_ratio": 1,
+        "achieved_rps": 20,
+        "operations": {
+          "products": {
+            "attempted": 200,
+            "success": 200,
+            "p50_ms": 18.227899999999863,
+            "p95_ms": 123.89689999999973,
+            "p99_ms": 170.95350000000008
+          }
+        },
+        "transfer_tps": 0,
+        "cache_hit_ratio": 0,
+        "cache_states": {
+          "HIT": 0,
+          "MISS": 0,
+          "BYPASS": 200,
+          "UNKNOWN": 0
+        },
+        "app_requests": {
+          "app1": 100,
+          "app2": 100,
+          "UNKNOWN": 0
+        }
+      },
+      "load_delivery_ratio": 1,
+      "public_product_sha256": "f7c827b2e9c053750a0f6a4a79a22a85cf430eb2e9e44ab82ed32b1dac71a6f5",
+      "scheduler_lag_p95_ms": 14.717500000000655,
+      "generator_cpu_one_core_peak_pct": 7.79452138680764,
+      "target_met": true,
+      "slo": {
+        "success": true,
+        "latency": true,
+        "cache": true
+      }
+    },
+    {
+      "run_id": "cache-off-trial3",
+      "started_at_utc": "2026-12-12T14:09:54.981Z",
+      "finished_at_utc": "2026-12-12T14:10:35.044Z",
+      "engine": "node-https-open-arrival-v1",
+      "tls_ca_verified": true,
+      "mode": "cache-off",
+      "rate": 20,
+      "warmup_s": 10,
+      "measurement_s": 30,
+      "scheduled": 600,
+      "dropped_iterations": 0,
+      "scheduler_late_drops": 0,
+      "aborted": false,
+      "attempted": 600,
+      "success": 600,
+      "success_ratio": 1,
+      "achieved_rps": 20,
+      "operations": {
+        "products": {
+          "attempted": 600,
+          "success": 600,
+          "p50_ms": 13.131999999999607,
+          "p95_ms": 17.411299999999756,
+          "p99_ms": 25.83009999999922
+        }
+      },
+      "transfer_tps": 0,
+      "cache_hit_ratio": 0,
+      "cache_states": {
+        "HIT": 0,
+        "MISS": 0,
+        "BYPASS": 600,
+        "UNKNOWN": 0
+      },
+      "app_requests": {
+        "app1": 300,
+        "app2": 300,
+        "UNKNOWN": 0
+      },
+      "warmup": {
+        "attempted": 200,
+        "success": 200,
+        "success_ratio": 1,
+        "achieved_rps": 20,
+        "operations": {
+          "products": {
+            "attempted": 200,
+            "success": 200,
+            "p50_ms": 13.21389999999974,
+            "p95_ms": 16.919599999999264,
+            "p99_ms": 22.836199999999963
+          }
+        },
+        "transfer_tps": 0,
+        "cache_hit_ratio": 0,
+        "cache_states": {
+          "HIT": 0,
+          "MISS": 0,
+          "BYPASS": 200,
+          "UNKNOWN": 0
+        },
+        "app_requests": {
+          "app1": 100,
+          "app2": 100,
+          "UNKNOWN": 0
+        }
+      },
+      "load_delivery_ratio": 1,
+      "public_product_sha256": "f7c827b2e9c053750a0f6a4a79a22a85cf430eb2e9e44ab82ed32b1dac71a6f5",
+      "scheduler_lag_p95_ms": 14.681300000000192,
+      "generator_cpu_one_core_peak_pct": 5.9379614978178,
+      "target_met": true,
+      "slo": {
+        "success": true,
+        "latency": true,
+        "cache": true
+      }
+    },
+    {
+      "run_id": "cache-on-trial3",
+      "started_at_utc": "2026-12-12T14:10:35.283Z",
+      "finished_at_utc": "2026-12-12T14:11:15.353Z",
+      "engine": "node-https-open-arrival-v1",
+      "tls_ca_verified": true,
+      "mode": "cache-on",
+      "rate": 20,
+      "warmup_s": 10,
+      "measurement_s": 30,
+      "scheduled": 600,
+      "dropped_iterations": 0,
+      "scheduler_late_drops": 0,
+      "aborted": false,
+      "attempted": 600,
+      "success": 600,
+      "success_ratio": 1,
+      "achieved_rps": 20,
+      "operations": {
+        "products": {
+          "attempted": 600,
+          "success": 600,
+          "p50_ms": 14.941599999998289,
+          "p95_ms": 18.224499999998443,
+          "p99_ms": 22.21310000000085
+        }
+      },
+      "transfer_tps": 0,
+      "cache_hit_ratio": 1,
+      "cache_states": {
+        "HIT": 600,
+        "MISS": 0,
+        "BYPASS": 0,
+        "UNKNOWN": 0
+      },
+      "app_requests": {
+        "app1": 300,
+        "app2": 300,
+        "UNKNOWN": 0
+      },
+      "warmup": {
+        "attempted": 200,
+        "success": 200,
+        "success_ratio": 1,
+        "achieved_rps": 20,
+        "operations": {
+          "products": {
+            "attempted": 200,
+            "success": 200,
+            "p50_ms": 14.516000000000531,
+            "p95_ms": 17.97449999999992,
+            "p99_ms": 26.674600000000027
+          }
+        },
+        "transfer_tps": 0,
+        "cache_hit_ratio": 0.995,
+        "cache_states": {
+          "HIT": 199,
+          "MISS": 1,
+          "BYPASS": 0,
+          "UNKNOWN": 0
+        },
+        "app_requests": {
+          "app1": 100,
+          "app2": 100,
+          "UNKNOWN": 0
+        }
+      },
+      "load_delivery_ratio": 1,
+      "public_product_sha256": "f7c827b2e9c053750a0f6a4a79a22a85cf430eb2e9e44ab82ed32b1dac71a6f5",
+      "scheduler_lag_p95_ms": 14.640800000001036,
+      "generator_cpu_one_core_peak_pct": 6.212518264254357,
+      "target_met": true,
+      "slo": {
+        "success": true,
+        "latency": true,
+        "cache": true
+      }
+    }
+  ],
+  "limitations": [
+    "Short trials; not a 30-minute or monthly SLO demonstration.",
+    "Rolling operational dataset; no reset/restore between trials.",
+    "20 customers/40 accounts, intra-customer alternating 1 KRW transfers; not representative of 10000 customers.",
+    "Existing two-app route only; single-app comparison deferred to S1.",
+    "No deliberate cold-cache invalidation; first observed response and warmup recorded.",
+    "No k6: Node engine uses explicit CA without changing Windows certificate trust."
+  ],
+  "preflight": [
+    {
+      "node": "db1",
+      "at_utc": "2026-12-12T14:04:16.802027+00:00",
+      "identity_verified": true,
+      "cpu_pct": 0.0,
+      "memory_total_bytes": 4105183232,
+      "memory_used_bytes": 614764544,
+      "vcpus": 2,
+      "disks": {
+        "/": {
+          "used_fraction": 0.1916310533010136,
+          "free_bytes": 15910768640
+        },
+        "/srv/virtualbank/data": {
+          "used_fraction": 0.003996041093202396,
+          "free_bytes": 20873699328
+        }
+      },
+      "containers": [
+        {
+          "image_id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+          "running": true,
+          "oom_killed": false
+        }
+      ],
+      "database": {
+        "version": "180007",
+        "synchronous_commit": "on",
+        "max_connections": 100,
+        "database_bytes": 8828607,
+        "connections": 3,
+        "waiting_locks": 0,
+        "xact_commit": 18386,
+        "blks_read": 651,
+        "blks_hit": 211894,
+        "wal_bytes": "14071531",
+        "sync": true,
+        "lag_bytes": "0"
+      },
+      "invariants": {
+        "users": 20,
+        "accounts": 40,
+        "transfers": 205,
+        "ledger_entries": 410,
+        "total_balance": "40000000000",
+        "total_opening": "40000000000",
+        "negative_accounts": 0,
+        "unbalanced_transfers": 0,
+        "bad_ledger_direction": 0,
+        "balance_mismatch": 0,
+        "missing_request": 0,
+        "bad_request": 0
+      },
+      "acknowledged_count": 0,
+      "missing_acknowledged": 0,
+      "status": "PASS"
+    },
+    {
+      "node": "db2",
+      "at_utc": "2026-12-12T14:04:16.779052+00:00",
+      "identity_verified": true,
+      "cpu_pct": 0.0,
+      "memory_total_bytes": 4105183232,
+      "memory_used_bytes": 557072384,
+      "vcpus": 2,
+      "disks": {
+        "/": {
+          "used_fraction": 0.16645308358749655,
+          "free_bytes": 16406335488
+        },
+        "/srv/virtualbank/data": {
+          "used_fraction": 0.003989005121405653,
+          "free_bytes": 20873846784
+        }
+      },
+      "containers": [
+        {
+          "image_id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+          "running": true,
+          "oom_killed": false
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "node": "app1",
+      "at_utc": "2026-12-12T14:04:16.722030+00:00",
+      "identity_verified": true,
+      "cpu_pct": 0.0,
+      "memory_total_bytes": 4105191424,
+      "memory_used_bytes": 601575424,
+      "vcpus": 2,
+      "disks": {
+        "/": {
+          "used_fraction": 0.15474354214669095,
+          "free_bytes": 16636809216
+        }
+      },
+      "containers": [
+        {
+          "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+          "running": true,
+          "oom_killed": false
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "node": "app2",
+      "at_utc": "2026-12-12T14:04:16.696886+00:00",
+      "identity_verified": true,
+      "cpu_pct": 0.0,
+      "memory_total_bytes": 4105183232,
+      "memory_used_bytes": 598667264,
+      "vcpus": 2,
+      "disks": {
+        "/": {
+          "used_fraction": 0.15448466197408206,
+          "free_bytes": 16641904640
+        }
+      },
+      "containers": [
+        {
+          "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+          "running": true,
+          "oom_killed": false
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "node": "ops1",
+      "at_utc": "2026-12-12T14:04:16.669799+00:00",
+      "identity_verified": true,
+      "cpu_pct": 0.0,
+      "memory_total_bytes": 4105183232,
+      "memory_used_bytes": 649711616,
+      "vcpus": 2,
+      "disks": {
+        "/": {
+          "used_fraction": 0.2024147443495865,
+          "free_bytes": 15698518016
+        },
+        "/srv/virtualbank/data": {
+          "used_fraction": 0.003226188512447048,
+          "free_bytes": 20889833472
+        }
+      },
+      "containers": [
+        {
+          "image_id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+          "running": true,
+          "oom_killed": false
+        },
+        {
+          "image_id": "sha256:fa79c25e9b860d2be66790bb7278b2dbde23edba65d944b38b99ca907b86e734",
+          "running": true,
+          "oom_killed": false
+        }
+      ],
+      "backup": {
+        "status": "PASS",
+        "completed_at_utc": "2026-12-12T14:01:40.408623+00:00",
+        "encrypted_bytes": 68067
+      },
+      "monitoring": {
+        "at_utc": "2026-12-12T14:03:57.191982+00:00",
+        "database": {
+          "sync": true,
+          "lag_bytes": 0,
+          "connections": 12,
+          "database_bytes": 8828607,
+          "slot_retained_bytes": 0,
+          "slot_lost": false
+        },
+        "ops": {
+          "cpu_pct": 0.8930021107322661,
+          "cpu_ticks": [
+            13459,
+            344,
+            7540,
+            4605308,
+            11616,
+            0,
+            426,
+            130
+          ],
+          "memory_total_bytes": 4105183232,
+          "memory_available_bytes": 3456466944,
+          "memory_used_fraction": 0.1580237108402961,
+          "data_free_bytes": 20889837568,
+          "data_free_fraction": 0.996774006931214
+        },
+        "backup_age_seconds": 138.10794,
+        "alerts": []
+      },
+      "status": "PASS"
+    },
+    {
+      "node": "edge1",
+      "at_utc": "2026-12-12T14:04:16.914650+00:00",
+      "identity_verified": true,
+      "cpu_pct": 5.000000000000004,
+      "memory_total_bytes": 2062663680,
+      "memory_used_bytes": 414707712,
+      "vcpus": 1,
+      "disks": {
+        "/": {
+          "used_fraction": 0.13593539815937028,
+          "free_bytes": 17007001600
+        }
+      },
+      "containers": [
+        {
+          "image_id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+          "running": true,
+          "oom_killed": false
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "final_invariants": {
+    "node": "db1",
+    "at_utc": "2026-12-12T14:11:15.920416+00:00",
+    "identity_verified": true,
+    "cpu_pct": 2.4390243902439046,
+    "memory_total_bytes": 4105183232,
+    "memory_used_bytes": 589578240,
+    "vcpus": 2,
+    "disks": {
+      "/": {
+        "used_fraction": 0.1916433313799395,
+        "free_bytes": 15910526976
+      },
+      "/srv/virtualbank/data": {
+        "used_fraction": 0.004041384022558936,
+        "free_bytes": 20872749056
+      }
+    },
+    "containers": [
+      {
+        "image_id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+        "running": true,
+        "oom_killed": false
+      }
+    ],
+    "database": {
+      "version": "180007",
+      "synchronous_commit": "on",
+      "max_connections": 100,
+      "database_bytes": 9762495,
+      "connections": 3,
+      "waiting_locks": 0,
+      "xact_commit": 30002,
+      "blks_read": 653,
+      "blks_hit": 375690,
+      "wal_bytes": "16130691",
+      "sync": true,
+      "lag_bytes": "0"
+    },
+    "invariants": {
+      "users": 20,
+      "accounts": 40,
+      "transfers": 805,
+      "ledger_entries": 1610,
+      "total_balance": "40000000000",
+      "total_opening": "40000000000",
+      "negative_accounts": 0,
+      "unbalanced_transfers": 0,
+      "bad_ledger_direction": 0,
+      "balance_mismatch": 0,
+      "missing_request": 0,
+      "bad_request": 0
+    },
+    "acknowledged_count": 600,
+    "missing_acknowledged": 0,
+    "status": "PASS"
+  },
+  "groups": {
+    "business": {
+      "trials": 3,
+      "rps_mean": 20,
+      "rps_min": 20,
+      "rps_max": 20,
+      "trial_p95_ms": {
+        "accounts": [
+          21.48199999999997,
+          20.56750000000102,
+          21.82300000000032
+        ],
+        "history": [
+          23.044499999996333,
+          25.818099999996775,
+          23.48139999999694
+        ],
+        "transfer": [
+          46.843800000002375,
+          46.83039999999892,
+          47.83420000000115
+        ]
+      }
+    },
+    "cache-off": {
+      "trials": 3,
+      "rps_mean": 20,
+      "rps_min": 20,
+      "rps_max": 20,
+      "trial_p95_ms": {
+        "products": [
+          18.556700000001,
+          21.06640000000334,
+          17.411299999999756
+        ]
+      },
+      "cache_hit_ratios": [
+        0,
+        0,
+        0
+      ]
+    },
+    "cache-on": {
+      "trials": 3,
+      "rps_mean": 20,
+      "rps_min": 20,
+      "rps_max": 20,
+      "trial_p95_ms": {
+        "products": [
+          18.543799999999464,
+          23.998799999997573,
+          18.224499999998443
+        ]
+      },
+      "cache_hit_ratios": [
+        1,
+        0.9983333333333333,
+        1
+      ]
+    }
+  },
+  "resource_summary": {
+    "db1": {
+      "samples": 38,
+      "cpu_peak_pct": 7.499999999999996,
+      "memory_peak_bytes": 623235072
+    },
+    "db2": {
+      "samples": 38,
+      "cpu_peak_pct": 2.500000000000002,
+      "memory_peak_bytes": 565817344
+    },
+    "app1": {
+      "samples": 38,
+      "cpu_peak_pct": 35.89743589743589,
+      "memory_peak_bytes": 644689920
+    },
+    "app2": {
+      "samples": 38,
+      "cpu_peak_pct": 47.61904761904761,
+      "memory_peak_bytes": 662274048
+    },
+    "ops1": {
+      "samples": 38,
+      "cpu_peak_pct": 2.500000000000002,
+      "memory_peak_bytes": 675991552
+    },
+    "edge1": {
+      "samples": 38,
+      "cpu_peak_pct": 9.523809523809524,
+      "memory_peak_bytes": 418897920
+    }
+  },
+  "sample_count": 38,
+  "results_directory": "C:\\workspace\\virtualbank-stage10-20261212\\results\\20261212T140417",
+  "database_summary": {
+    "connections_peak": 6,
+    "waiting_locks_peak": 0,
+    "replication_lag_peak_bytes": 0,
+    "db_sync_all_samples": true
+  },
+  "bottleneck_assessment": {
+    "highest_sampled_host_cpu_node": "app2",
+    "cpu_peak_pct": 47.61904761904761,
+    "connection_utilization_peak": 0.06,
+    "conclusion": "Use short sampled peaks and per-operation p95 as indicators only; saturation/causality not established at 20 requests/s. No unsupported tuning or capacity claim."
+  },
+  "cache_comparison": {
+    "off_trial_p95_mean_ms": 19.01146666666803,
+    "on_trial_p95_mean_ms": 20.255699999998495,
+    "p95_reduction_fraction": -0.06544646739496018,
+    "same_product_set_sha256": "f7c827b2e9c053750a0f6a4a79a22a85cf430eb2e9e44ab82ed32b1dac71a6f5",
+    "note": "Mean of trial p95 values, not pooled p95. Cache hit is response-level, not DB-query count."
+  },
+  "slo_targets_met_all_trials": true,
+  "next": "Review bottleneck evidence and short-trial limits; 30min SLO remains unverified. S1/S2 not executed.",
+  "finished_at_utc": "2026-12-12T14:11:16.650992+00:00",
+  "elapsed_seconds": 420.922
+}

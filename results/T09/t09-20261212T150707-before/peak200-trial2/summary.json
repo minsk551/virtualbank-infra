@@ -1,0 +1,117 @@
+{
+  "run_id": "peak200-trial2",
+  "started_at_utc": "2026-12-12T15:15:26.655Z",
+  "finished_at_utc": "2026-12-12T15:20:44.374Z",
+  "concurrency": 200,
+  "max_sockets": 200,
+  "unique_customers": 20,
+  "engine": "node-https-open-arrival-s2-v2",
+  "tls_ca_verified": true,
+  "mode": "business",
+  "rate": 200,
+  "warmup_s": 10,
+  "measurement_s": 300,
+  "scheduled": 60000,
+  "dropped_iterations": 0,
+  "scheduler_late_drops": 0,
+  "aborted": false,
+  "attempted": 60000,
+  "success": 59999,
+  "success_ratio": 0.9999833333333333,
+  "achieved_rps": 199.99666666666667,
+  "operations": {
+    "accounts": {
+      "attempted": 30000,
+      "success": 29999,
+      "p50_ms": 13.526600000011967,
+      "p95_ms": 21.408499999990454,
+      "p99_ms": 58.79240000000573
+    },
+    "history": {
+      "attempted": 18000,
+      "success": 18000,
+      "p50_ms": 17.53230000000258,
+      "p95_ms": 25.43829999997979,
+      "p99_ms": 49.35670000000391
+    },
+    "transfer": {
+      "attempted": 12000,
+      "success": 12000,
+      "p50_ms": 31.52060000001802,
+      "p95_ms": 46.413699999997334,
+      "p99_ms": 325.46489999999176
+    }
+  },
+  "transfer_tps": 40,
+  "cache_hit_ratio": null,
+  "cache_states": {
+    "HIT": 0,
+    "MISS": 0,
+    "BYPASS": 0,
+    "UNKNOWN": 0
+  },
+  "app_requests": {
+    "app1": 30009,
+    "app2": 29990,
+    "UNKNOWN": 1
+  },
+  "warmup": {
+    "attempted": 2000,
+    "success": 2000,
+    "success_ratio": 1,
+    "achieved_rps": 200,
+    "operations": {
+      "accounts": {
+        "attempted": 1000,
+        "success": 1000,
+        "p50_ms": 12.935300000001007,
+        "p95_ms": 24.662100000001374,
+        "p99_ms": 74.1877999999997
+      },
+      "history": {
+        "attempted": 600,
+        "success": 600,
+        "p50_ms": 17.336199999999735,
+        "p95_ms": 24.568199999999706,
+        "p99_ms": 33.030800000000454
+      },
+      "transfer": {
+        "attempted": 400,
+        "success": 400,
+        "p50_ms": 26.89900000000125,
+        "p95_ms": 157.4369999999999,
+        "p99_ms": 232.25520000000142
+      }
+    },
+    "transfer_tps": 40,
+    "cache_hit_ratio": null,
+    "cache_states": {
+      "HIT": 0,
+      "MISS": 0,
+      "BYPASS": 0,
+      "UNKNOWN": 0
+    },
+    "app_requests": {
+      "app1": 1002,
+      "app2": 998,
+      "UNKNOWN": 0
+    }
+  },
+  "started_rps": 200,
+  "success_over_planned": 0.9999833333333333,
+  "actual_mix": {
+    "accounts": 0.5,
+    "history": 0.3,
+    "transfer": 0.2
+  },
+  "load_delivery_ratio": 1,
+  "public_product_sha256": null,
+  "scheduler_lag_p95_ms": 10.57119999997667,
+  "generator_cpu_one_core_peak_pct": 42.16515196338774,
+  "target_met": true,
+  "slo": {
+    "success": true,
+    "latency": true,
+    "cache": true
+  }
+}

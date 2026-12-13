@@ -1,0 +1,108 @@
+#cloud-config
+apt:
+  preserve_sources_list: true
+packages:
+- ca-certificates
+- nftables
+runcmd:
+- - touch
+  - /run/original-preserved
+- - /usr/local/sbin/vb-bootstrap-finalize
+hostname: vb-__VB_NODE__
+manage_etc_hosts: true
+ssh_pwauth: false
+disable_root: true
+users:
+- default
+- name: vbadmin
+  shell: /bin/bash
+  groups:
+  - sudo
+  sudo:
+  - ALL=(ALL) NOPASSWD:ALL
+  lock_passwd: true
+  ssh_authorized_keys:
+  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAABAgMEBQYHCAkKCwwNDg8QERITFBUWFxgZGhscHR4f
+    SYNTHETIC_OFFLINE_ONLY
+package_update: true
+write_files:
+- path: /etc/virtualbank-role
+  owner: root:root
+  permissions: '0644'
+  content: '__VB_ROLE__
+
+    '
+- path: /etc/virtualbank-node
+  owner: root:root
+  permissions: '0644'
+  content: '__VB_NODE__
+
+    '
+- path: /etc/virtualbank/firewall.nft
+  owner: root:root
+  permissions: '0600'
+  content: "table inet virtualbank {\n chain input {\n  type filter hook input priority\
+    \ -10; policy drop;\n  iifname \"lo\" accept\n  ct state invalid drop\n  ct state\
+    \ established,related accept\n  ip protocol icmp accept\n  meta l4proto ipv6-icmp\
+    \ accept\n  udp sport 67 udp dport 68 accept\n  ip saddr 198.51.100.10/32 tcp\
+    \ dport 22 accept\n }\n}\n"
+- path: /usr/local/sbin/vb-apply-firewall
+  owner: root:root
+  permissions: '0700'
+  content: "#!/bin/sh\n# Root-only, atomic replacement of this project's table. Never\
+    \ flush other tables.\nset -eu\ntest \"$(id -u)\" = 0\nsource_file=\"$1\"\ntest\
+    \ -f \"$source_file\"\nbatch=\"$(mktemp /run/vb-firewall.XXXXXX)\"\ntrap 'rm -f\
+    \ \"$batch\"' EXIT HUP INT TERM\nif nft list table inet virtualbank >/dev/null\
+    \ 2>&1; then\n    printf '%s\\n' 'delete table inet virtualbank' > \"$batch\"\n\
+    fi\ncat \"$source_file\" >> \"$batch\"\nnft -c -f \"$batch\"\nnft -f \"$batch\"\
+    \nif test \"$source_file\" != /etc/virtualbank/firewall.nft; then\n    install\
+    \ -m 600 \"$source_file\" /etc/virtualbank/firewall.nft\nfi\n"
+- path: /usr/local/sbin/vb-bootstrap-finalize
+  owner: root:root
+  permissions: '0700'
+  content: "#!/bin/sh\nset -eu\nif ! command -v nft >/dev/null; then\n  apt-get update\n\
+    \  DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends nftables\n\
+    fi\ninstall -d -m 0755 /opt/virtualbank\nsystemctl daemon-reload\nsystemctl enable\
+    \ virtualbank-firewall.service\nsystemctl restart virtualbank-firewall.service\n\
+    /usr/sbin/sshd -t\nsystemctl reload ssh\nprintf \"%s\\n\" BOOTSTRAP_FINISHED >\
+    \ /etc/virtualbank/bootstrap-status\n"
+- path: /etc/systemd/system/virtualbank-firewall.service
+  owner: root:root
+  permissions: '0644'
+  content: '[Unit]
+
+    Description=VirtualBank host input firewall
+
+    After=local-fs.target
+
+    Before=ssh.service docker.service
+
+    [Service]
+
+    Type=oneshot
+
+    RemainAfterExit=yes
+
+    ExecStart=/usr/local/sbin/vb-apply-firewall /etc/virtualbank/firewall.nft
+
+    ExecReload=/usr/local/sbin/vb-apply-firewall /etc/virtualbank/firewall.nft
+
+    [Install]
+
+    WantedBy=multi-user.target
+
+    '
+- path: /etc/ssh/sshd_config.d/00-virtualbank.conf
+  owner: root:root
+  permissions: '0644'
+  content: 'PermitRootLogin no
+
+    PasswordAuthentication no
+
+    KbdInteractiveAuthentication no
+
+    X11Forwarding no
+
+    AllowTcpForwarding local
+
+    '

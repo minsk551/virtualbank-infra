@@ -1,0 +1,185 @@
+{
+  "run_id": "ramp40",
+  "started_at_utc": "2026-12-12T15:08:28.850Z",
+  "finished_at_utc": "2026-12-12T15:09:16.307Z",
+  "concurrency": 200,
+  "max_sockets": 200,
+  "unique_customers": 20,
+  "engine": "node-https-open-arrival-s2-v2",
+  "tls_ca_verified": true,
+  "mode": "business",
+  "rate": 40,
+  "warmup_s": 10,
+  "measurement_s": 30,
+  "scheduled": 1200,
+  "dropped_iterations": 3,
+  "scheduler_late_drops": 3,
+  "aborted": false,
+  "attempted": 1197,
+  "success": 1197,
+  "success_ratio": 1,
+  "achieved_rps": 39.9,
+  "operations": {
+    "accounts": {
+      "attempted": 597,
+      "success": 597,
+      "p50_ms": 15.5141999999978,
+      "p95_ms": 27.841099999997823,
+      "p99_ms": 268.56700000000274
+    },
+    "history": {
+      "attempted": 360,
+      "success": 360,
+      "p50_ms": 18.5653999999995,
+      "p95_ms": 27.938799999996263,
+      "p99_ms": 32.77710000000661
+    },
+    "transfer": {
+      "attempted": 240,
+      "success": 240,
+      "p50_ms": 37.00050000000192,
+      "p95_ms": 45.15639999999985,
+      "p99_ms": 348.96290000000226
+    }
+  },
+  "transfer_tps": 8,
+  "cache_hit_ratio": null,
+  "cache_states": {
+    "HIT": 0,
+    "MISS": 0,
+    "BYPASS": 0,
+    "UNKNOWN": 0
+  },
+  "app_requests": {
+    "app1": 600,
+    "app2": 597,
+    "UNKNOWN": 0
+  },
+  "warmup": {
+    "attempted": 400,
+    "success": 400,
+    "success_ratio": 1,
+    "achieved_rps": 40,
+    "operations": {
+      "accounts": {
+        "attempted": 200,
+        "success": 200,
+        "p50_ms": 15.334799999998722,
+        "p95_ms": 19.216300000000047,
+        "p99_ms": 31.42579999999907
+      },
+      "history": {
+        "attempted": 120,
+        "success": 120,
+        "p50_ms": 17.894800000000032,
+        "p95_ms": 21.12790000000132,
+        "p99_ms": 21.812000000001717
+      },
+      "transfer": {
+        "attempted": 80,
+        "success": 80,
+        "p50_ms": 34.518200000000434,
+        "p95_ms": 39.90339999999924,
+        "p99_ms": 44.855500000001484
+      }
+    },
+    "transfer_tps": 8,
+    "cache_hit_ratio": null,
+    "cache_states": {
+      "HIT": 0,
+      "MISS": 0,
+      "BYPASS": 0,
+      "UNKNOWN": 0
+    },
+    "app_requests": {
+      "app1": 202,
+      "app2": 198,
+      "UNKNOWN": 0
+    }
+  },
+  "started_rps": 39.9,
+  "success_over_planned": 0.9975,
+  "actual_mix": {
+    "accounts": 0.49874686716791977,
+    "history": 0.3007518796992481,
+    "transfer": 0.20050125313283207
+  },
+  "load_delivery_ratio": 0.9975,
+  "public_product_sha256": null,
+  "scheduler_lag_p95_ms": 14.096899999996822,
+  "generator_cpu_one_core_peak_pct": 12.769981859043583,
+  "target_met": false,
+  "slo": {
+    "success": true,
+    "latency": true,
+    "cache": true
+  },
+  "resource_summary_by_node": {
+    "db1": {
+      "samples": 5,
+      "sampled_cpu_peak_pct": 12.5,
+      "sampled_cpu_mean_pct": 5.500000000000003,
+      "memory_peak_bytes": 634757120
+    },
+    "db2": {
+      "samples": 5,
+      "sampled_cpu_peak_pct": 0.0,
+      "sampled_cpu_mean_pct": 0.0,
+      "memory_peak_bytes": 564584448
+    },
+    "app1": {
+      "samples": 5,
+      "sampled_cpu_peak_pct": 34.210526315789465,
+      "sampled_cpu_mean_pct": 9.843356044896483,
+      "memory_peak_bytes": 624369664
+    },
+    "app2": {
+      "samples": 5,
+      "sampled_cpu_peak_pct": 46.15384615384615,
+      "sampled_cpu_mean_pct": 13.169793621013133,
+      "memory_peak_bytes": 690757632
+    },
+    "ops1": {
+      "samples": 5,
+      "sampled_cpu_peak_pct": 0.0,
+      "sampled_cpu_mean_pct": 0.0,
+      "memory_peak_bytes": 654938112
+    },
+    "edge1": {
+      "samples": 5,
+      "sampled_cpu_peak_pct": 9.523809523809524,
+      "sampled_cpu_mean_pct": 2.904761904761906,
+      "memory_peak_bytes": 426332160
+    }
+  },
+  "database_summary": {
+    "samples": 5,
+    "connections_peak": 8,
+    "waiting_locks_peak": 0,
+    "lag_peak_bytes": 0,
+    "sync_all_samples": true,
+    "wait_event_samples": [
+      {
+        "CPU_or_running": 1,
+        "Client": 4
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 3
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 4
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 7
+      },
+      {
+        "CPU_or_running": 1,
+        "Client": 6
+      }
+    ]
+  },
+  "resource_scope": "Includes authentication/warmup/drain samples, not steady-state-only."
+}

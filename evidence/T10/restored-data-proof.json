@@ -1,0 +1,20 @@
+{
+  "invariants": {
+    "users": 20,
+    "accounts": 40,
+    "transfers": 40840,
+    "ledger_entries": 81680,
+    "total_balance": "40000000000",
+    "total_opening": "40000000000",
+    "negative_accounts": 0,
+    "unbalanced_transfers": 0,
+    "bad_ledger_direction": 0,
+    "balance_mismatch": 0,
+    "missing_request": 0,
+    "bad_request": 0
+  },
+  "same_snapshot": true,
+  "same_fingerprints": true,
+  "missing_transfers": 0,
+  "seed_invoked": false
+}

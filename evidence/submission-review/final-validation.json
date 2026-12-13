@@ -1,0 +1,130 @@
+{
+  "exact_file_selection": {
+    "baseline_files": 625,
+    "excluded_count": 43,
+    "unapproved_exclusions": 0,
+    "retained_before_additions": 582
+  },
+  "core_source_preservation": {
+    "files": 221,
+    "unexpected_changes": 0,
+    "reviewed_document_or_example_changes": [
+      "config/solid/full-inputs.example.json",
+      "scripts/stage14/render-report.py",
+      "security/stage67-findings.md",
+      "terraform/terraform.tfvars.example"
+    ]
+  },
+  "markdown_links": {
+    "new_broken_links": 0,
+    "active_entrypoint_broken_links": 0,
+    "preexisting_historical_broken_links": 0,
+    "historical_only": []
+  },
+  "secret_patterns": "PASS",
+  "protected_value_comparison": {
+    "values_checked": 118,
+    "hits": 0,
+    "scope": "bounded protected local credential files/current CloudStack key env; no universal entropy/history/OCR assurance"
+  },
+  "pdf_md": {
+    "status": "PASS",
+    "pages": 19,
+    "body_pages": 14,
+    "appendix_pages": 5,
+    "missing_cells": [],
+    "visual_review": "All 23 pages rendered and reviewed; added captures reviewed at source resolution",
+    "report_sha256": {
+      "docs/REPORT.pdf": "6e52092245c37debab1f0d1e54809ec4679d8675632e7fd9b80d8c02fb3b287b",
+      "docs/REPORT.md": "6a9d829a4d946b7dfedb5cb995ef0adddc4ad0f2135a88edae6a41ed2a0134ae"
+    }
+  },
+  "license_lock_table": {
+    "packages": 49,
+    "missing": 0
+  },
+  "historical_evidence_unchanged": {
+    "files": 190,
+    "status": "PASS"
+  },
+  "measured_terraform_sources_unchanged": true,
+  "actual_file_view_captures": {
+    "count": 4,
+    "hashes": "PASS",
+    "live_service_or_historical_terminal_claim": false
+  },
+  "local_static_checks": {
+    "terraform-fmt": {
+      "exit_code": 0,
+      "expected_exit": 0,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+    },
+    "terraform-validate": {
+      "exit_code": 0,
+      "expected_exit": 0,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+    },
+    "infra-tests": {
+      "exit_code": 0,
+      "expected_exit": 0,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+    },
+    "checkov-current": {
+      "exit_code": 0,
+      "expected_exit": 0,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+    },
+    "checkov-negative": {
+      "exit_code": 1,
+      "expected_exit": 1,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+    },
+    "checkov-host-negative": {
+      "exit_code": 1,
+      "expected_exit": 1,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T12:20:10.132208+09:00"
+    },
+    "terraform_sources": {
+      "main.tf": "891877ba873afa702c73dc7bbf0487b3d80b3164f57240febdbc73e01d9e5864",
+      "outputs.tf": "c49a0cbb6fdb0031b9995db719d7f5f79c3fb542d6c288636eee30287dac39fe",
+      "providers.tf": "57903724acb9ff8491e0509dd514f2a3bfeff03b5b9d29818ddd7b4220b535f6",
+      "security.tf": "b53d117ca9f22219b58098c7882a0969e9e3d5976e0528df153377b8a152d658",
+      "variables.tf": "5727b53b90dfde8b5e249d1567c97dff730873f4012c6591d506659e665e8ce5",
+      "versions.tf": "e618477eebe080a86209b270b47c2c7f4967805bcffc0598a8ebc7b261134668"
+    }
+  },
+  "remaining_unmeasured": [
+    "continuous-write RPO time",
+    "automated DR RTO",
+    "S2 intervention/post-change retest",
+    "normal 30 minute SLO",
+    "Edge HA",
+    "actual billing/official quote"
+  ],
+  "status": "LOCAL_DOCUMENT_AND_EVIDENCE_REMEDIATION_VALIDATED_WITH_EXPERIMENT_LIMITATIONS",
+  "original_zip_sha256": "fa08293ccd2345c23e7719cb7c592ce710f77439d6a579454d0ebffb6257b1b6",
+  "checked_at_kst": "2026-12-13T12:23:48.575748+09:00",
+  "report_revision_revalidation": {
+    "checked_at_kst": "2026-12-13T13:59:21.118386+09:00",
+    "scope": "Report replacement, PDF/MD text equality, complete manifest and ZIP integrity; prior static/cloud tests not rerun",
+    "prior_checks_retained_as_historical": true,
+    "pdf_bytes": 724916
+  },
+  "latest_report_style_revision": {
+    "scope": "Editorial/layout changes only, 25 original tables and 10 original image files preserved; PDF/Markdown text checked",
+    "verification": "evidence/submission-review/report-style-verification.json",
+    "static_and_cloud_tests_rerun": false
+  },
+  "latest_report_spacing_revision": {
+    "evidence_paragraphs_removed": 18,
+    "middle_dots_remaining": 0,
+    "verification": "evidence/submission-review/report-spacing-verification.json",
+    "static_and_cloud_tests_rerun": false
+  }
+}

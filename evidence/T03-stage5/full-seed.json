@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "postgres": "PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+  "postgres17_verified": false,
+  "seed": 20261211,
+  "size": "full",
+  "native_js_password_samples": 3,
+  "credential_generation": "Python argon2-cffi; parameters identical to application; random independent salts and passwords",
+  "financial_sha256": "8f7238d9cb3f8fe2621710ffb031e08dd713fac30853e9a70db77d6ec06d4b12",
+  "seed_elapsed_ms": 57094,
+  "validation_elapsed_ms": 60025,
+  "database_bytes": "257873599",
+  "violations": {
+    "i01": "0",
+    "i02": "0",
+    "i03": "0",
+    "i04": "0",
+    "i05": "0",
+    "i06": "0",
+    "i07": "0",
+    "i08": "0"
+  },
+  "acknowledged_count": 0,
+  "counts": {
+    "users": "10000",
+    "accounts": "20000",
+    "transfers": "200000",
+    "ledger_entries": "400000",
+    "total_balance": "20000000000000"
+  }
+}

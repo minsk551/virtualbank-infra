@@ -1,0 +1,279 @@
+{
+  "stage": "T08",
+  "status": "STAGE11_MEASUREMENT_COMPLETE",
+  "started_at_utc": "2026-12-12T14:37:12.848085+00:00",
+  "token": "t08-20261212T143712",
+  "experiment": "single-serving-app vs dual-app; abrupt container stop, NOT VM power-off",
+  "terraform_changes": false,
+  "runs": [
+    {
+      "condition": "single",
+      "recovery": {
+        "first_success_seconds": 0.27745914459228516,
+        "ten_consecutive_complete_seconds": 133.1044590473175
+      },
+      "windows": {
+        "before": {
+          "seconds": 60.12654089927673,
+          "attempted": 1203,
+          "success": 1203,
+          "failures": 0,
+          "success_rps": 20.00780324308447,
+          "transfer_tps": 3.9915816943809417,
+          "operations": {
+            "accounts": {
+              "attempted": 603,
+              "success": 603,
+              "all_p95_ms": 20.625099999997474,
+              "success_p95_ms": 20.625099999997474
+            },
+            "history": {
+              "attempted": 360,
+              "success": 360,
+              "all_p95_ms": 23.65459999999439,
+              "success_p95_ms": 23.65459999999439
+            },
+            "transfer": {
+              "attempted": 240,
+              "success": 240,
+              "all_p95_ms": 44.472799999995914,
+              "success_p95_ms": 44.472799999995914
+            }
+          }
+        },
+        "fault": {
+          "seconds": 120.06981205940247,
+          "attempted": 2341,
+          "success": 11,
+          "failures": 2330,
+          "success_rps": 0.09161336901700104,
+          "transfer_tps": 0.0,
+          "operations": {
+            "accounts": {
+              "attempted": 1141,
+              "success": 11,
+              "all_p95_ms": 14.5341000000044,
+              "success_p95_ms": 15.764199999990524
+            },
+            "history": {
+              "attempted": 720,
+              "success": 0,
+              "all_p95_ms": 17.754699999990407,
+              "success_p95_ms": null
+            },
+            "transfer": {
+              "attempted": 480,
+              "success": 0,
+              "all_p95_ms": 13.102599999998347,
+              "success_p95_ms": null
+            }
+          }
+        },
+        "after": {
+          "seconds": 59.8036470413208,
+          "attempted": 1196,
+          "success": 1129,
+          "failures": 67,
+          "success_rps": 18.878447316430844,
+          "transfer_tps": 4.013133176212048,
+          "operations": {
+            "accounts": {
+              "attempted": 596,
+              "success": 529,
+              "all_p95_ms": 19.31260000000475,
+              "success_p95_ms": 19.527100000006612
+            },
+            "history": {
+              "attempted": 360,
+              "success": 360,
+              "all_p95_ms": 30.791399999987334,
+              "success_p95_ms": 30.791399999987334
+            },
+            "transfer": {
+              "attempted": 240,
+              "success": 240,
+              "all_p95_ms": 45.624800000019604,
+              "success_p95_ms": 45.624800000019604
+            }
+          }
+        }
+      },
+      "probe_count": 238,
+      "failed_probes": 121,
+      "manual_restore_recovery": {
+        "first_success_seconds": 3.98164701461792,
+        "ten_consecutive_complete_seconds": 13.034646987915039
+      },
+      "fault_window_probe_failures": 118,
+      "post_fault_apps": [],
+      "scheduled": 4800,
+      "dropped_iterations": 60,
+      "reconciliation": {
+        "uncertain": 480,
+        "recovered_success": 0,
+        "no_final_result_visible": 480,
+        "lookup_failed": 0,
+        "replay_checked": 1,
+        "replay_failed": 0
+      }
+    },
+    {
+      "condition": "dual",
+      "recovery": {
+        "first_success_seconds": 0.22730803489685059,
+        "ten_consecutive_complete_seconds": 9.293308019638062
+      },
+      "windows": {
+        "before": {
+          "seconds": 60.20869207382202,
+          "attempted": 1201,
+          "success": 1201,
+          "failures": 0,
+          "success_rps": 19.947285991986856,
+          "transfer_tps": 3.9861354188816365,
+          "operations": {
+            "accounts": {
+              "attempted": 605,
+              "success": 605,
+              "all_p95_ms": 21.28020000000106,
+              "success_p95_ms": 21.28020000000106
+            },
+            "history": {
+              "attempted": 356,
+              "success": 356,
+              "all_p95_ms": 32.30279999999766,
+              "success_p95_ms": 32.30279999999766
+            },
+            "transfer": {
+              "attempted": 240,
+              "success": 240,
+              "all_p95_ms": 44.93000000000029,
+              "success_p95_ms": 44.93000000000029
+            }
+          }
+        },
+        "fault": {
+          "seconds": 120.01422095298767,
+          "attempted": 2363,
+          "success": 2352,
+          "failures": 11,
+          "success_rps": 19.597677519577722,
+          "transfer_tps": 3.9995260244036164,
+          "operations": {
+            "accounts": {
+              "attempted": 1163,
+              "success": 1152,
+              "all_p95_ms": 19.301600000006147,
+              "success_p95_ms": 18.818799999979092
+            },
+            "history": {
+              "attempted": 720,
+              "success": 720,
+              "all_p95_ms": 23.23619999999937,
+              "success_p95_ms": 23.23619999999937
+            },
+            "transfer": {
+              "attempted": 480,
+              "success": 480,
+              "all_p95_ms": 42.748099999997066,
+              "success_p95_ms": 42.748099999997066
+            }
+          }
+        },
+        "after": {
+          "seconds": 59.77708697319031,
+          "attempted": 1195,
+          "success": 1195,
+          "failures": 0,
+          "success_rps": 19.990937339184008,
+          "transfer_tps": 4.014916285693859,
+          "operations": {
+            "accounts": {
+              "attempted": 595,
+              "success": 595,
+              "all_p95_ms": 23.369800000014948,
+              "success_p95_ms": 23.369800000014948
+            },
+            "history": {
+              "attempted": 360,
+              "success": 360,
+              "all_p95_ms": 27.415500000002794,
+              "success_p95_ms": 27.415500000002794
+            },
+            "transfer": {
+              "attempted": 240,
+              "success": 240,
+              "all_p95_ms": 48.61599999997998,
+              "success_p95_ms": 48.61599999997998
+            }
+          }
+        }
+      },
+      "probe_count": 239,
+      "failed_probes": 0,
+      "manual_restore_recovery": {
+        "first_success_seconds": 0.028087139129638672,
+        "ten_consecutive_complete_seconds": 9.084087133407593
+      },
+      "fault_window_probe_failures": 0,
+      "post_fault_apps": [
+        "app2"
+      ],
+      "scheduled": 4800,
+      "dropped_iterations": 41,
+      "reconciliation": {
+        "uncertain": 0,
+        "recovered_success": 0,
+        "no_final_result_visible": 0,
+        "lookup_failed": 0,
+        "replay_checked": 1,
+        "replay_failed": 0
+      }
+    }
+  ],
+  "approval_received": true,
+  "automatic_recovery_timer_seconds": 600,
+  "preflight": "PASS",
+  "source_sha256": {
+    "analyze.py": "53b977782cd6cc4bbde5b33877a5a6d0a99efcdbcdc62d46425b1672ae8459e7",
+    "guest-control.py": "56b6a1a859c01da4a4736fc767a9a05346a5437502797c19de46500430129e3b",
+    "guest-read.py": "96eeb7855185d651e91a8bf40098fcb95fdaaa84b30a35f924399c5d638cd3ef",
+    "invariants.sql": "08e604bffa0cdcf288fea8f9c2b93f4105ff6218232331bd273a6ea922fcb3cf",
+    "Run-Stage11.ps1": "846fd2046d0b01fee2dd4aba29742e5ab3b9ac495d6c795949fc3aa529e3af8f",
+    "run-stage11.py": "1a7534af90c5293b20394fd85e22447117fb4995bff40d4a95212fe9b7225cb7",
+    "s1-load.mjs": "2f253d516bb86f39a6217628154c31577adda6828ed7c3dd2cec3cb8fda5356a",
+    "test_stage11.py": "1ac7ae48dc1bf4783d6938d06bd3aaa04b25f510e48e5ecf59c158068c3de259",
+    "verify-final.mjs": "11fe34308487ac887664f0b1093688a784ed059eae81a4809e7481f9c4cef323"
+  },
+  "dual_failover_target_30s_met": true,
+  "note": "One pair of 240-second trials; rolling 20-customer dataset. Container interruption, not VM or physical-host failure. 404 reconciliation means no final result visible at lookup, not guaranteed never committed.",
+  "cleanup": [
+    {
+      "node": "app1",
+      "action": "restore",
+      "at_utc": "2026-12-12T14:46:44.131062+00:00",
+      "running": true,
+      "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+      "config_sha256": {
+        "compose.yaml": "04dddcd3e1a780562dfa23fbc37a66eeb026680269bc39b5358135a9fc497b50",
+        "config/app.json": "3dfccd256264891ffbc603ea60c26fcc43bcc2b495bf10d42e9450a05eed8adf"
+      },
+      "restart_policy": "unless-stopped",
+      "status": "PASS"
+    },
+    {
+      "node": "app2",
+      "action": "restore",
+      "at_utc": "2026-12-12T14:46:45.487365+00:00",
+      "running": true,
+      "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+      "config_sha256": {
+        "compose.yaml": "5537cec690872f323718052e428efc2c5e013e567781a55f980be5d63d06fa3a",
+        "config/app.json": "3dfccd256264891ffbc603ea60c26fcc43bcc2b495bf10d42e9450a05eed8adf"
+      },
+      "restart_policy": "unless-stopped",
+      "status": "PASS"
+    }
+  ],
+  "finished_at_utc": "2026-12-12T14:46:46.376666+00:00"
+}

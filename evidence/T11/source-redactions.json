@@ -1,0 +1,307 @@
+{
+  "scope": "all UTF-8 submission sources/docs/evidence/results; original stage13 untouched",
+  "actual_ip_mapping_disclosed": false,
+  "distinct_ips_replaced": 17,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "original_sha256": "451f81148cd02a597b3dcca956f7b9eeacff7771e1d0e31ffecf1f660b22ec37",
+      "submission_sha256": "63dd4bd8f63c67b4cb37dc0a2cc8e668f43a05d789cbaa98474737a1c289069a",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "ai-log.md",
+      "original_sha256": "d4e13a242cb5ff639a2f584a70a19b2c41f9bf183327d766f8194c7b6c2eefcb",
+      "submission_sha256": "4802a1e0486cee2852c7b99f94c09ddd44dbc7f3e6a8db57b27178fce53b5f98",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "README.md",
+      "original_sha256": "e5f3776b7ec9acfdce79bda897ee79958143180122fd9f58523009b882a15495",
+      "submission_sha256": "d5e7c532da64d8b67f36f1bc7c9702e570ec5a35858b623761633c72d3c18bac",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "requirements-dev.lock.txt",
+      "original_sha256": "4389e39b46f89349236067c9e8ce4e7824c4e081ff83c1a419e81a864f552c38",
+      "submission_sha256": "938c41fab8350593b0cc2e1dbc128df374b63ce771579a38a631fd4e70f9990e",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "original_sha256": "7c98aa75a54620bd717955cd2b27d3802d6648e6de5b1c82ae26d79d08049bfd",
+      "submission_sha256": "49e3d302e8b40c2afc7a45e2ad490d423d8e62c2e42a3b1c87c467e7117c7347",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "docs/stage13-handoff.md",
+      "original_sha256": "266c9d167db9ed187187ca182f73a96980c9aa28ca2ea72d9591bc1f155a778b",
+      "submission_sha256": "63d19abea08819d88373b7e198257d2e38008aad7ad971f513f7573cd7215f3f",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "docs/stage8-handoff.md",
+      "original_sha256": "8392225d32a55a1f09cfe5273a6eca6ddf89be1465a39f8a99ee09dbbc53b42f",
+      "submission_sha256": "a290787b451c2de0916aa63f77a1c54e3259ca437550b92ab532caee46fcdcc8",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "docs/stage9-handoff.md",
+      "original_sha256": "35f190f229cfc64292d01cd67c6dac1888ca112a66432cfe3b843c64ad713946",
+      "submission_sha256": "707edd7080dd42e9d6c4883d5e3ee9ad62c4ec62dca3fbe57ee20e90b0ac5f04",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "docs/Stage9-Ops-Runbook.md",
+      "original_sha256": "7123d3ca80c7b2755f2a4ea4d84bfbabcc3f17e752eeb9fb50725df6275744a5",
+      "submission_sha256": "1d084c42c1a94b957bbb043275f862456b693dbb636bf60dd42a10b552f0fd8c",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "docs/task-status.md",
+      "original_sha256": "63b6389de02a90ec814715a9bd7c04f8d4b3a917a4f66b7c9d5e48591ae6bd74",
+      "submission_sha256": "5d002ff7413029219f5a21bbdb5f8c021de67c2c8dcceef6b9791393560c0bb8",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T04/linux-validation.json",
+      "original_sha256": "61b38b23d24bed8d94f329f967f765e951c153da58afce28935475be11afc8c0",
+      "submission_sha256": "c6a935419348fe4f580ed255caa0f2b81451ac7ab762085c77581b56b0467f4f",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T05/T05-Stage8-Completion-Review.json",
+      "original_sha256": "9e871b171ace7098da81d7e9e6d9a7aa8c2a965aeda77844ca4fd6065c259949",
+      "submission_sha256": "cbe388701df5b08a61ab1a6724e3732d9103229de30aa50a499713e36770abb5",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T09/Stage12-Summary.csv",
+      "original_sha256": "7ded11e194a10f6afc2445ce26d2dcb0fe95dd8afdf42af9e303381db98ac9cb",
+      "submission_sha256": "849bce0e9531fda3f0df19db8f639b86da433818d545cc6bf49458123b08a2f4",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/app1-runtime-proof.json",
+      "original_sha256": "3adc146cfe3a2865171f879db0368a52e9f91bf91cb8e8d6ca3f7354493e2ac8",
+      "submission_sha256": "5e21d7f060be1d3f2ef77c35fae80be58ff35b90f87b2f91226f98dcbc7fd2d2",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/app2-runtime-proof.json",
+      "original_sha256": "aa044b0233130c93b1affd31f8cbc5a732bfa95c78fec266985df939b8888cfc",
+      "submission_sha256": "8fd7462282488f801dc2bf30a631fa10044bb3d4231c4c34be6af13fd5950a45",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/Cycle-New-Hosts-Review.json",
+      "original_sha256": "971a4b5377552ff50740ba76ed6a54aeef36c1f7cbf48270f2bca2b13caf521e",
+      "submission_sha256": "4cd0f9b8a11b97618af967105098b33e72f65fba51c9116245c4e5ed335db59a",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/Cycle-Service-Review.json",
+      "original_sha256": "227dfc7afa566860e36805b0ab9f9b6b9d20f20d2c9753319bc6279e8c35615b",
+      "submission_sha256": "7474bdcec5b9962feb671ec196827c94dc20bef45f9102e09ee6449bd8b16a52",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/db1-runtime-proof.json",
+      "original_sha256": "709c91b55a89de6474869e17538ba66c2a9068940d607b6dcff292b75f9a285e",
+      "submission_sha256": "6dbb228bdb78b0c62cc018bdfa40f14b26e345f0f702d01ae9c114f9d7191f09",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/db2-runtime-proof.json",
+      "original_sha256": "c68e378fcd1659a0fb0ceb75dfebdce5002f46be6bde73bc637dde3dd0a591ff",
+      "submission_sha256": "f2420e06db2a3b54d3ba8483a3f649848e4e5e0f9d02a199930a002e35bf313b",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/edge1-runtime-proof.json",
+      "original_sha256": "b4f51bf3c6f17fd2630971e403b157228e3ff0ac7ad4d0886c5af08cd0e190b5",
+      "submission_sha256": "17b4ad67ea0ba6463444789574f1e916c65a1a3268c1d951a2160272ca7dfcdc",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/New-SSH-Diagnostic.json",
+      "original_sha256": "3e2202303994caaa9d4688e07aba56ba7f736df92e088a6d9e2a34c0995b7308",
+      "submission_sha256": "b460a616f5e452076a43045f0ace3c9c66b831c599847cd98c725ea0b657d9d7",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/ops1-runtime-proof.json",
+      "original_sha256": "5780446fb7a9f92f6e115a4dc287d349d38d9997d4563359658f6199d2c4bce5",
+      "submission_sha256": "8ea66d9f82e4864e0933ae7d4c9a47b17db2c5ffea7373e0dff3ca4bdbc67a43",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "evidence/T10/Stage13-Audit-Result.json",
+      "original_sha256": "65187f53abaa85e9f83d7fc5e6c9643ddd4cab7b84b70a9125521205a0c9bf04",
+      "submission_sha256": "2718d688672b07db97a48e4f5ca9fde3bb4d5cf91e20ab694c52d6a8e4b03222",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "results/T07/Stage10-Summary.csv",
+      "original_sha256": "932e5f16d4b71f0e01aa97e78b1bb21fdbbd121a33d207cc35d52cffa147550b",
+      "submission_sha256": "7b495bb4cec68c9e1711120f24f69b64f76b61253a9d8c9b73db2e0445aa709a",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "results/T08/summary.csv",
+      "original_sha256": "c3dff5b644e0bea2ad6567629d156e6f4d704c3affdc41050ff0c5230593112b",
+      "submission_sha256": "891fb11de863fd4dd55b0353fd31925e96bee2708e57b0130e28cb06f35e5899",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/solid/Deploy-Stage8Services.py",
+      "original_sha256": "5e96b3f83053eb52ae9175bf17174e5efc98e3137f9f54da9c8ca822caf327b5",
+      "submission_sha256": "bf6db3f90c63d1ba1fdfc3e6b74737e810f670cf41e1fb90c1f34b26ab813d82",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/solid/Guest-Stage8Services.py",
+      "original_sha256": "41b8a35a5fd0d2f38901e28569d4f73f94116af10f0aa05d10bb036f93e5ee3c",
+      "submission_sha256": "da20289c378e33e377343d94c42d17e8b30fb28c70052e075b1661588a44168e",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage10/benchmark.mjs",
+      "original_sha256": "9caebf325938685685db311ee7ea11a9662f29202c560272008720810ee7b22d",
+      "submission_sha256": "af877aba20c47c7bfff4f92a59453e562ad0e34e0c97427af9c34f459b7e053b",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage10/run-stage10.py",
+      "original_sha256": "65e5348318c731356913ff2789d524fdfbe4bc5b8b65ed52cc3222262be9af9c",
+      "submission_sha256": "1a27a82d568afc02c3dbd635b9c6187479871628e0f13504668ed50ab35d9833",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage11/run-stage11.py",
+      "original_sha256": "1a7534af90c5293b20394fd85e22447117fb4995bff40d4a95212fe9b7225cb7",
+      "submission_sha256": "279b10c6c66418176211b8c6de0f8d6fa0c238e8b45e4fd8a4fcc2eb704d89d5",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage11/s1-load.mjs",
+      "original_sha256": "2f253d516bb86f39a6217628154c31577adda6828ed7c3dd2cec3cb8fda5356a",
+      "submission_sha256": "9346de409a8f6ebe34980a8f7f89a57708c04423af76610f1e8268ca2f8df8af",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage11/verify-final.mjs",
+      "original_sha256": "11fe34308487ac887664f0b1093688a784ed059eae81a4809e7481f9c4cef323",
+      "submission_sha256": "3bb2242f92464c6329570a33f0d584d036e32fb3c8d43d373d7e6b2201694b9e",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage12/run-stage12.py",
+      "original_sha256": "d422f60ef6e35ffb9e3016083d30b461c56362b7f38fb232a9b133d829fcca3d",
+      "submission_sha256": "ff90952a8e3945450d052767713ef4f9af586184b60f38ba6d994924079fb309",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage12/s2-load.mjs",
+      "original_sha256": "804edff2ede6dd1f9d0a84165e9c5cec1d0c74ce1c2d8689191c9fb18a099900",
+      "submission_sha256": "8a6901ad9af6d48bf01365834d1f5e586e59674da3b93641d81ed2ff2af325fd",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage12/test_s2.mjs",
+      "original_sha256": "ded218b63b1b814c74696beb2350cc40afc13852cc2e82b72d87df8772444d2a",
+      "submission_sha256": "b6a4939015d3ad85c1e4eb58b2177247a7cbd56c65744c7ec32ca0290cb113d6",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage12/verify-final.mjs",
+      "original_sha256": "11fe34308487ac887664f0b1093688a784ed059eae81a4809e7481f9c4cef323",
+      "submission_sha256": "3bb2242f92464c6329570a33f0d584d036e32fb3c8d43d373d7e6b2201694b9e",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage13/diagnose-new-ssh.py",
+      "original_sha256": "5161eb3064d62e605521ef18d7864fb5d5c11796f57450bbb12397e84e0bef8e",
+      "submission_sha256": "2a165c6cfa34827190e547e0b58188c358271459ee111547e2168b0b2eec7b5f",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage13/finalize-stage13.py",
+      "original_sha256": "5648337c9a4776b17a6a1b4316c898c09d647247a760521ab4afa637a2449730",
+      "submission_sha256": "2e4303920730c5d1aa9c3598390437f7c0a02f3b4a1016f2540b7ea8f102d5e6",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage13/recover-cycle-identities-fix.py",
+      "original_sha256": "a5498c1f349c5ab4c38d7d72f3cd8f7cb68715ef655aee9faea4a844b3cd7659",
+      "submission_sha256": "a7481e44eba1012374d79bcf28ba01edb9b9fd312c26191ef060bee61ea7958d",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage13/recover-cycle.py",
+      "original_sha256": "cbf0b98687405c0df04cac1f258c53478daee89f3b9dc90b0a08f4e3a632899f",
+      "submission_sha256": "d25720e10a8f19e4f377689b6d8387c2b67440ba48adb8e21e7634c6b94832b5",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage13/run-stage13.py",
+      "original_sha256": "56f9dc6a9db849590e6edbeb1b8c01bea374e44eb92d37f02cccad6b93743ed8",
+      "submission_sha256": "238d7b8262bc33a045b4d2f742c23951852f9b50983f60cdb58f9fae21266915",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage13/test_cycle.py",
+      "original_sha256": "1ae501918a0f91694b7cf57965a26598fd71b4389b629d98a8ca72a1cb1f36f2",
+      "submission_sha256": "716b6e1392383918b1c404bdfe58e35407a5c704592cd4e69ce9d90421c94555",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage13/verify-final.mjs",
+      "original_sha256": "11fe34308487ac887664f0b1093688a784ed059eae81a4809e7481f9c4cef323",
+      "submission_sha256": "3bb2242f92464c6329570a33f0d584d036e32fb3c8d43d373d7e6b2201694b9e",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage9/Finalize-Stage9.py",
+      "original_sha256": "d2603abbbbeedba281947c8d94107d5f1ec12c13c68385ffad17e17cd2cc003e",
+      "submission_sha256": "cdedf2839a972bcfc423d7cbfe46d587d6dce669765c15301588b5be267d88d2",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage9/test_stage9_ops.py",
+      "original_sha256": "0bdfd993a4c2136d58b24637d70aa351cbded5b3e1ffc4ef7fd5d2a9a06ebd89",
+      "submission_sha256": "a8fa8b7f5bb02a593164694c0873dc9c30d570b813d8ccec6ea913b744c3a947",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage9/test_stage9_preflight.py",
+      "original_sha256": "7b74395c51edae44c81fee746a121fbdb061b90ced6025b01a30fe68f629b909",
+      "submission_sha256": "597e8a72dc1a662c95ab44302b16afefb11c1bdde7378785daba086c81938f29",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "scripts/stage13/cycle-assets/Read-Stage8Guest.py",
+      "original_sha256": "5b70954dd9d9ffc66cce3169589fade4ddf57028d3c3f75f4823f8b33ae5409e",
+      "submission_sha256": "80da836ac09f2585619bf24b0e81434e063735f19692e848d2c71f09f285f8f4",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "terraform/tests/offline.tftest.hcl",
+      "original_sha256": "3a379a6753c212ae507059bd0ece3b87d42c5e487a3241857c3543ba2fd7b892",
+      "submission_sha256": "25ed0825b0b8e6340da85bd87aa712de9437be2669a87e52159ea9bce877f3eb",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "terraform/tests/fixtures/full-evidence/pilot.json",
+      "original_sha256": "e7e1e172f086c5d24fc884f959b4910643a1cf357c1de64cf1eae8fedf039736",
+      "submission_sha256": "243d0457c4c0ae0884c4d436bd009d27414662763baae3eb1bc0d41fa9379a81",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    },
+    {
+      "path": "tests/infra/test_t05_service_render.py",
+      "original_sha256": "6aef5df61491da22c5603ac51b5999bc300b8873ca4d8e5a73925d3586400ec9",
+      "submission_sha256": "af2b3c8ae5bb652aee12aa6b65ded92145edcc43cc85b260f56759cbb6e21d20",
+      "reason": "final documentation/sanitization/reviewed fixture format"
+    }
+  ]
+}

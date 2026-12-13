@@ -1,0 +1,87 @@
+{
+  "status": "CYCLE_PREPARED_FOR_EXPLICIT_REVIEW",
+  "run": "C:\\workspace\\virtualbank-stage13-20261213\\local-private\\cycle-20261212T165243479344Z",
+  "approval_hash": "36c11a59e508bc4caf24fb4f6490419ec26f9c7de78893c0d83c4cfae95f2044",
+  "targets": [
+    {
+      "address": "cloudstack_disk.data[\"db1\"]",
+      "action": "delete",
+      "id": "d9860e39-c2d6-414e-9020-6bbc309921b8",
+      "data_loss": true
+    },
+    {
+      "address": "cloudstack_disk.data[\"db2\"]",
+      "action": "delete",
+      "id": "11524afc-c71d-45c9-ae92-b10cc26eb2e6",
+      "data_loss": true
+    },
+    {
+      "address": "cloudstack_disk.data[\"ops1\"]",
+      "action": "delete",
+      "id": "69ebedd0-7361-4b9e-b7d5-e7a863b5fb46",
+      "data_loss": true
+    },
+    {
+      "address": "cloudstack_instance.node[\"app1\"]",
+      "action": "delete",
+      "id": "bf426943-584a-4237-b687-a3a3c8da983a",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"app2\"]",
+      "action": "delete",
+      "id": "39e74835-a3fc-435f-ae98-de2e1dea96b6",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"db1\"]",
+      "action": "delete",
+      "id": "39163c90-fa96-4b8d-be0f-fb7601a28fa5",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"db2\"]",
+      "action": "delete",
+      "id": "da2c362e-7168-4cfd-b6b1-809dcfcf39d4",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"edge1\"]",
+      "action": "delete",
+      "id": "1dd77982-720a-4792-be8d-77352e9f6a1b",
+      "data_loss": false
+    },
+    {
+      "address": "cloudstack_instance.node[\"ops1\"]",
+      "action": "delete",
+      "id": "602639a0-5457-42c7-a433-9c8dcd25842d",
+      "data_loss": false
+    }
+  ],
+  "same_terraform_sources": {
+    "main.tf": "891877ba873afa702c73dc7bbf0487b3d80b3164f57240febdbc73e01d9e5864",
+    "outputs.tf": "c49a0cbb6fdb0031b9995db719d7f5f79c3fb542d6c288636eee30287dac39fe",
+    "providers.tf": "57903724acb9ff8491e0509dd514f2a3bfeff03b5b9d29818ddd7b4220b535f6",
+    "security.tf": "b53d117ca9f22219b58098c7882a0969e9e3d5976e0528df153377b8a152d658",
+    "variables.tf": "5727b53b90dfde8b5e249d1567c97dff730873f4012c6591d506659e665e8ce5",
+    "versions.tf": "e618477eebe080a86209b270b47c2c7f4967805bcffc0598a8ebc7b261134668"
+  },
+  "backend": "Existing D: full Terraform state; phase execution updates state, original source files remain unchanged.",
+  "cloud_changes": false,
+  "freeze_begin_action": "Stops Edge and both apps, then takes authenticated PC backup and performs another isolated restore. No infrastructure deletion in Begin.",
+  "destroy_action": "Terraform applies exactly the saved full destroy plan. If old VMs remain Destroyed, explicitly scoped expungeVirtualMachine finalizes ONLY those six captured old IDs.",
+  "recovery": "Pinned current patched app + PostgreSQL + HAProxy, preserved original CA/credentials/fixture, fresh data-only restore and runtime grants, regenerate IP-bound TLS/firewalls, synchronous standby, ops backup/monitoring, real HTTPS business checks.",
+  "irreversible": "Data volumes and six original VM root volumes are lost after full removal/expunge. PC ciphertext/key are the recovery source; old VM rollback cannot be promised.",
+  "creation": "After quota actually returns, create-only plan is generated and presented for a separate exact-hash review. Never apply the projected-quota rehearsal.",
+  "host_keys": "New VM IDs/IPs and scanned host-key fingerprints require separate review before trusting new SSH keys.",
+  "estimated_duration": "Not measured; quota return, package installation and VM provisioning can delay recovery.",
+  "requirements": [
+    "No concurrent Terraform/deployment/load writers.",
+    "User verifies target IDs and downtime/irreversible removal scope before Begin or Destroy.",
+    "Final backup and isolated restore must pass before Destroy.",
+    "The exact six sources are used across destroy and create; no expunge flag/source edit.",
+    "Partial apply is inspected, never blindly rerun."
+  ],
+  "terraform_data_gates": "Destroy additionally removes the three local terraform_data gates.",
+  "unsupported_cleanup_reason": "Terraform instance resource is already removed from state after expunge=false destroy; the user-authorized follow-up expunge finalizes captured residue IDs, creates no manual infrastructure."
+}

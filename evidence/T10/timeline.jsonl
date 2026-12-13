@@ -1,0 +1,85 @@
+{"at_utc": "2026-12-12T16:52:44.234313+00:00", "event": "TERRAFORM_RUNNING", "phase": "init", "elapsed_s": 0}
+{"at_utc": "2026-12-12T16:52:49.257057+00:00", "event": "TERRAFORM_RUNNING", "phase": "validate", "elapsed_s": 0}
+{"at_utc": "2026-12-12T16:52:50.880184+00:00", "event": "TERRAFORM_RUNNING", "phase": "normal_plan", "elapsed_s": 0}
+{"at_utc": "2026-12-12T16:52:51.494298+00:00", "event": "TERRAFORM_RUNNING", "phase": "normal_show", "elapsed_s": 0}
+{"at_utc": "2026-12-12T16:52:51.728647+00:00", "event": "TERRAFORM_RUNNING", "phase": "destroy_plan", "elapsed_s": 0}
+{"at_utc": "2026-12-12T16:52:52.349616+00:00", "event": "TERRAFORM_RUNNING", "phase": "destroy_show", "elapsed_s": 0}
+{"at_utc": "2026-12-12T16:52:52.575724+00:00", "event": "CYCLE_REVIEW_READY", "approval_hash": "36c11a59e508bc4caf24fb4f6490419ec26f9c7de78893c0d83c4cfae95f2044"}
+{"at_utc": "2026-12-12T16:57:06.561704+00:00", "event": "MAINTENANCE_STARTED"}
+{"at_utc": "2026-12-12T16:57:10.269913+00:00", "event": "WRITERS_STOPPED"}
+{"at_utc": "2026-12-12T16:57:35.779031+00:00", "event": "FINAL_BACKUP_RESTORE_PASS"}
+{"at_utc": "2026-12-12T17:00:04.490261+00:00", "event": "PRE_DESTROY_QUIESCE_STARTED"}
+{"at_utc": "2026-12-12T17:00:05.817204+00:00", "event": "OLD_NODE_QUIESCED", "node": "ops1", "owned_containers_stopped": 2, "data_mount_unmounted": true, "files_deleted": false}
+{"at_utc": "2026-12-12T17:00:06.790375+00:00", "event": "OLD_NODE_QUIESCED", "node": "db1", "owned_containers_stopped": 1, "data_mount_unmounted": true, "files_deleted": false}
+{"at_utc": "2026-12-12T17:00:08.303139+00:00", "event": "OLD_NODE_QUIESCED", "node": "db2", "owned_containers_stopped": 1, "data_mount_unmounted": true, "files_deleted": false}
+{"at_utc": "2026-12-12T17:00:08.784980+00:00", "event": "OLD_NODE_QUIESCED", "node": "app1", "owned_containers_stopped": 0, "data_mount_unmounted": false, "files_deleted": false}
+{"at_utc": "2026-12-12T17:00:09.315958+00:00", "event": "OLD_NODE_QUIESCED", "node": "app2", "owned_containers_stopped": 0, "data_mount_unmounted": false, "files_deleted": false}
+{"at_utc": "2026-12-12T17:00:09.836457+00:00", "event": "OLD_NODE_QUIESCED", "node": "edge1", "owned_containers_stopped": 0, "data_mount_unmounted": false, "files_deleted": false}
+{"at_utc": "2026-12-12T17:00:09.837468+00:00", "event": "TERRAFORM_DESTROY_STARTED"}
+{"at_utc": "2026-12-12T17:00:09.851180+00:00", "event": "TERRAFORM_RUNNING", "phase": "destroy_apply", "elapsed_s": 0}
+{"at_utc": "2026-12-12T17:00:26.880961+00:00", "event": "TERRAFORM_DESTROY_COMPLETE"}
+{"at_utc": "2026-12-12T17:01:05.255722+00:00", "event": "CAPTURED_OLD_VM_EXPUNGE_STARTED", "vm_id": "bf426943-584a-4237-b687-a3a3c8da983a"}
+{"at_utc": "2026-12-12T17:01:15.485804+00:00", "event": "CAPTURED_OLD_VM_REMOVED", "vm_id": "bf426943-584a-4237-b687-a3a3c8da983a"}
+{"at_utc": "2026-12-12T17:01:15.548772+00:00", "event": "CAPTURED_OLD_VM_EXPUNGE_STARTED", "vm_id": "39e74835-a3fc-435f-ae98-de2e1dea96b6"}
+{"at_utc": "2026-12-12T17:01:25.736030+00:00", "event": "CAPTURED_OLD_VM_REMOVED", "vm_id": "39e74835-a3fc-435f-ae98-de2e1dea96b6"}
+{"at_utc": "2026-12-12T17:01:25.799362+00:00", "event": "CAPTURED_OLD_VM_EXPUNGE_STARTED", "vm_id": "39163c90-fa96-4b8d-be0f-fb7601a28fa5"}
+{"at_utc": "2026-12-12T17:01:35.981751+00:00", "event": "CAPTURED_OLD_VM_REMOVED", "vm_id": "39163c90-fa96-4b8d-be0f-fb7601a28fa5"}
+{"at_utc": "2026-12-12T17:01:36.035739+00:00", "event": "CAPTURED_OLD_VM_EXPUNGE_STARTED", "vm_id": "da2c362e-7168-4cfd-b6b1-809dcfcf39d4"}
+{"at_utc": "2026-12-12T17:01:46.247825+00:00", "event": "CAPTURED_OLD_VM_REMOVED", "vm_id": "da2c362e-7168-4cfd-b6b1-809dcfcf39d4"}
+{"at_utc": "2026-12-12T17:01:46.338267+00:00", "event": "CAPTURED_OLD_VM_EXPUNGE_STARTED", "vm_id": "1dd77982-720a-4792-be8d-77352e9f6a1b"}
+{"at_utc": "2026-12-12T17:01:56.525218+00:00", "event": "CAPTURED_OLD_VM_REMOVED", "vm_id": "1dd77982-720a-4792-be8d-77352e9f6a1b"}
+{"at_utc": "2026-12-12T17:01:56.573287+00:00", "event": "CAPTURED_OLD_VM_EXPUNGE_STARTED", "vm_id": "602639a0-5457-42c7-a433-9c8dcd25842d"}
+{"at_utc": "2026-12-12T17:02:06.800255+00:00", "event": "CAPTURED_OLD_VM_REMOVED", "vm_id": "602639a0-5457-42c7-a433-9c8dcd25842d"}
+{"at_utc": "2026-12-12T17:02:06.908386+00:00", "event": "TERRAFORM_RUNNING", "phase": "create_plan", "elapsed_s": 0}
+{"at_utc": "2026-12-12T17:02:07.321588+00:00", "event": "TERRAFORM_RUNNING", "phase": "create_show", "elapsed_s": 0}
+{"at_utc": "2026-12-12T17:02:07.544508+00:00", "event": "ACTUAL_CREATE_PLAN_READY", "approval_hash": "285e5129f4dcb3ede32c418aa9b739ee4b7e7541b60a3db861df6946488aff42"}
+{"at_utc": "2026-12-12T17:02:42.140866+00:00", "event": "TERRAFORM_RUNNING", "phase": "create_apply", "elapsed_s": 0}
+{"at_utc": "2026-12-12T17:03:07.182265+00:00", "event": "TERRAFORM_RUNNING", "phase": "create_apply", "elapsed_s": 25}
+{"at_utc": "2026-12-12T17:03:32.229092+00:00", "event": "TERRAFORM_RUNNING", "phase": "create_apply", "elapsed_s": 50}
+{"at_utc": "2026-12-12T17:03:57.270452+00:00", "event": "TERRAFORM_RUNNING", "phase": "create_apply", "elapsed_s": 75}
+{"at_utc": "2026-12-12T17:04:22.317142+00:00", "event": "TERRAFORM_RUNNING", "phase": "create_apply", "elapsed_s": 100}
+{"at_utc": "2026-12-12T17:04:34.142652+00:00", "event": "TERRAFORM_CREATE_COMPLETE"}
+{"at_utc": "2026-12-12T17:05:25.386009+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:05:34.438314+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:05:43.489628+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:05:52.543220+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:06:01.589077+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:06:10.641960+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:06:19.675766+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:06:28.724955+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:06:37.765415+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:06:46.814411+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:06:55.864033+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:07:04.920800+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:07:13.967942+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:07:23.009353+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:07:32.048305+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:07:41.092460+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:07:50.156840+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:07:59.227842+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:08:08.278354+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:08:17.316469+00:00", "event": "WAITING_NEW_SSH", "node": "app1"}
+{"at_utc": "2026-12-12T17:15:38.455873+00:00", "event": "NEW_HOST_KEYS_READY_FOR_REVIEW", "approval_hash": "953feeb5fc312affc72060174d130ddd19be119f408fa647e8eba2f6642fa9a3"}
+{"at_utc": "2026-12-12T17:16:44.223207+00:00", "event": "LOCAL_RECOVERY_BUNDLES_RENDERED"}
+{"at_utc": "2026-12-12T17:19:59.143059+00:00", "event": "RESUME_RESTORE_PHASE_START", "phase": "setup"}
+{"at_utc": "2026-12-12T17:19:59.817951+00:00", "event": "LOCAL_RECOVERY_BUNDLES_RENDERED"}
+{"at_utc": "2026-12-12T17:24:21.197368+00:00", "event": "NEW_SERVICE_NODES_PREPARED"}
+{"at_utc": "2026-12-12T17:24:21.197368+00:00", "event": "RESUME_RESTORE_PHASE_START", "phase": "database_restore"}
+{"at_utc": "2026-12-12T17:24:36.993233+00:00", "event": "NEW_PRIMARY_DATA_RESTORED_AND_VALIDATED"}
+{"at_utc": "2026-12-12T17:24:36.994241+00:00", "event": "RESUME_RESTORE_PHASE_START", "phase": "replication"}
+{"at_utc": "2026-12-12T17:24:51.976601+00:00", "event": "RECOVERY_PHASE_PASS", "node": "db2", "phase": "disk-inspect"}
+{"at_utc": "2026-12-12T17:24:53.252543+00:00", "event": "RECOVERY_PHASE_PASS", "node": "db1", "phase": "primary-prepare"}
+{"at_utc": "2026-12-12T17:25:44.820216+00:00", "event": "RECOVERY_PHASE_PASS", "node": "db2", "phase": "standby"}
+{"at_utc": "2026-12-12T17:25:46.497521+00:00", "event": "RECOVERY_PHASE_PASS", "node": "db1", "phase": "enable-sync"}
+{"at_utc": "2026-12-12T17:25:57.340441+00:00", "event": "RECOVERY_PHASE_PASS", "node": "app1", "phase": "app-sync"}
+{"at_utc": "2026-12-12T17:26:00.614119+00:00", "event": "RECOVERY_PHASE_PASS", "node": "app2", "phase": "app-sync"}
+{"at_utc": "2026-12-12T17:26:01.412299+00:00", "event": "RECOVERY_PHASE_PASS", "node": "db1", "phase": "verify"}
+{"at_utc": "2026-12-12T17:26:01.413574+00:00", "event": "RESUME_RESTORE_PHASE_START", "phase": "ops_backup_monitoring"}
+{"at_utc": "2026-12-12T17:26:26.301458+00:00", "event": "RECOVERY_PHASE_PASS", "node": "ops1", "phase": "install"}
+{"at_utc": "2026-12-12T17:26:29.173312+00:00", "event": "RECOVERY_PHASE_PASS", "node": "db1", "phase": "roles"}
+{"at_utc": "2026-12-12T17:26:39.264917+00:00", "event": "RECOVERY_PHASE_PASS", "node": "ops1", "phase": "start"}
+{"at_utc": "2026-12-12T17:26:57.658013+00:00", "event": "RECOVERY_PHASE_PASS", "node": "ops1", "phase": "timer-test"}
+{"at_utc": "2026-12-12T17:26:59.466524+00:00", "event": "RECOVERY_PHASE_PASS", "node": "ops1", "phase": "alert-test"}
+{"at_utc": "2026-12-12T17:27:19.023016+00:00", "event": "RECREATED_BACKUP_ISOLATED_RESTORE_VERIFIED"}
+{"at_utc": "2026-12-12T17:27:19.025030+00:00", "event": "RESUME_RESTORE_PHASE_START", "phase": "https_final_validation"}
+{"at_utc": "2026-12-12T17:27:32.456117+00:00", "event": "RECREATED_SERVICE_VALIDATED", "maintenance_elapsed_seconds": 1825.891347}

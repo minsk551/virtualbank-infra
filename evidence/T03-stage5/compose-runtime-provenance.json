@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-12-11T13:26:00.859997+00:00",
+  "tested_at_utc": "2026-12-11T13:15:12.790Z",
+  "tested_at_kst": "2026-12-11T22:15:12.790+09:00",
+  "source": "user-run node scripts/verify-compose.mjs in D:; chat stdout plus read-only local result file verification",
+  "result_path": "evidence/T03-stage5/compose-runtime.json",
+  "result_sha256": "0a4c07adbb08c2e49849b78f49a5ce4e0366fa4ef6ce5951c6a5fbed2637732b",
+  "file_preserved_byte_for_byte": true,
+  "chat_exit_code": 0,
+  "chat_and_local_result_match": true,
+  "integration_checks": 15,
+  "browser_checks": 13,
+  "all_eight_invariants_zero": true,
+  "run_repeated_during_finalization": false,
+  "relative_Get_Content_error": "historical relative-path lookup failure; absolute file now found and read",
+  "raw_docker_build_up_ps_logs": "NOT_COLLECTED",
+  "image_digest_and_container_patch_inspection": "NOT_COLLECTED",
+  "acknowledged_count_meaning": "0 means no separate acknowledged transfer ID set supplied to this invariant checker, not zero successful transfers"
+}

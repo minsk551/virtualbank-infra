@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "origin": "https://virtualbank.lab",
+  "admin_cidrs": [
+    "198.51.100.10/32"
+  ],
+  "client_cidrs": [
+    "198.51.100.10/32"
+  ],
+  "nodes": {
+    "edge1": {
+      "role": "edge",
+      "ip": "192.0.2.10",
+      "dns": "edge1.virtualbank.lab"
+    },
+    "app1": {
+      "role": "app",
+      "ip": "192.0.2.11",
+      "dns": "app1.virtualbank.lab"
+    },
+    "app2": {
+      "role": "app",
+      "ip": "192.0.2.12",
+      "dns": "app2.virtualbank.lab"
+    },
+    "db1": {
+      "role": "db",
+      "ip": "192.0.2.13",
+      "dns": "db1.virtualbank.lab"
+    },
+    "db2": {
+      "role": "db",
+      "ip": "192.0.2.14",
+      "dns": "db2.virtualbank.lab"
+    },
+    "ops1": {
+      "role": "ops",
+      "ip": "192.0.2.15",
+      "dns": "ops1.virtualbank.lab"
+    }
+  },
+  "images": {
+    "app": "REPLACE_WITH_BUILT_IMAGE@sha256:64_HEX",
+    "postgres": "postgres:18.6-bookworm@sha256:64_HEX",
+    "haproxy": "REPLACE_WITH_VERIFIED_HAPROXY@sha256:64_HEX"
+  },
+  "db_name": "virtualbank",
+  "require_sync": true,
+  "cache_enabled": true,
+  "note": "Documentation IPs only. Actual inventory stays private; map DNS on all six VMs and VPN client."
+}

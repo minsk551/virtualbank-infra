@@ -1,0 +1,94 @@
+{
+  "checked_at": "2026-12-11T18:53:38.042265+00:00",
+  "scope": "LOCAL_STATIC_AND_SYNTHETIC_MOCK_ONLY",
+  "results": {
+    "prepare-pilot-fixtures": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "terraform-fmt": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "terraform-validate": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "terraform-test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "summary": {
+        "status": "pass",
+        "passed": 8,
+        "failed": 0,
+        "errored": 0,
+        "skipped": 0
+      }
+    },
+    "checkov": {
+      "status": "PASS",
+      "exit_code": 0,
+      "summary": {
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 5,
+        "checkov_version": "3.4.14"
+      }
+    },
+    "checkov-negative": {
+      "status": "PASS",
+      "exit_code": 1,
+      "meaning": "PASS means both intentional violations were rejected; raw exit 1 is expected"
+    },
+    "checkov-host-negative": {
+      "status": "PASS",
+      "exit_code": 1
+    },
+    "infra-unit-tests": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "bash-apply-firewall": {
+      "status": "BLOCKED",
+      "exit_code": 3221225794
+    },
+    "shell-syntax": {
+      "status": "BLOCKED",
+      "reason": "Git Bash runtime denied by session security (NtCreateDirectoryObject 0xC0000022); no permission changes attempted"
+    },
+    "compose-config-edge1": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "compose-config-app1": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "compose-config-app2": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "compose-config-db1": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "compose-config-ops1": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "secret-scan": {
+      "status": "PASS",
+      "exit_code": 0
+    }
+  },
+  "ci_remote_execution": "NOT_RUN_NO_GIT_WRITE",
+  "solid_plan": "NOT_RUN_REQUIRES_CREDENTIALED_USERDATA_FETCH_AND_PRIVATE_INPUTS",
+  "apply_destroy_cloud_git_writes": false,
+  "runtime_validators": {
+    "haproxy-c": "NOT_RUN_NO_LINUX_RUNTIME",
+    "cloud-init-schema": "NOT_RUN_NO_CLOUD_INIT",
+    "nft-check": "NOT_RUN_NO_LINUX_RUNTIME"
+  }
+}

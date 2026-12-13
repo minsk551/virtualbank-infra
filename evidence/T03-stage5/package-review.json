@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-12-11T13:26:00.859997+00:00",
+  "status": "PASS",
+  "scope": "final snapshot source/content checks; final archive receipt is external delivery-manifest.json",
+  "original_zip_sha256": "f2d356ce3f51d5c0116779ccd1094cdd792977fd949cf04589962698ef3d453d",
+  "required_sources": "PASS",
+  "safe_paths": "PASS",
+  "runtime_result_exact_copy": "PASS",
+  "report_handoff_match": "PASS",
+  "d_snapshot": {
+    "tracked_files": 141,
+    "identical": 139,
+    "changed": [
+      "compose.local.yaml",
+      "evidence/T03-stage5/compose-runtime.json"
+    ],
+    "missing": 0,
+    "journal_entries": 131
+  },
+  "runtime_tests_rerun": false,
+  "secret_review": {
+    "status": "PASS",
+    "generated_sensitive_variants_checked": 20194,
+    "patterns": "private key PEM/AWS-like/GitHub-like/exact generated local credential values",
+    "gitleaks": "NOT_RUN",
+    "git_history_scan": "NOT_RUN",
+    "scope": "selected final package files only; not a blanket secret-free guarantee"
+  },
+  "historical_merge_fixture": "original receipt PASS; not rerun for this snapshot",
+  "legacy_merge_tool": "preserved for history; do not run on final snapshot",
+  "not_claimed": [
+    "cloud",
+    "HA",
+    "S1/S2",
+    "performance",
+    "PostgreSQL17",
+    "image digest",
+    "new financial test run"
+  ],
+  "current_revision_writes": {
+    "D": false,
+    "docker": false,
+    "cloud": false,
+    "git": false
+  }
+}

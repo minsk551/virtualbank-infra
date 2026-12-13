@@ -1,0 +1,266 @@
+{
+  "input_zip_sha256": "fa08293ccd2345c23e7719cb7c592ce710f77439d6a579454d0ebffb6257b1b6",
+  "selected_paths_count": 43,
+  "baseline_files": 625,
+  "retained_before_new_files": 582,
+  "selection_plan_sha256": "3e862479cbccf8a4fb97339769317d5a3621e6153bdac9ebe52c04a056bca648",
+  "original_and_baseline_preserved": true,
+  "removed_from_candidate_only": [
+    {
+      "path": "docs/history/pre-stage5-d/.dockerignore",
+      "bytes": 362,
+      "sha256": "44ab41e57e653dee3bee5bef4359c9cbcfa4c6e6e39e143bf7f5e1e211dd53ff"
+    },
+    {
+      "path": "docs/history/pre-stage5-d/.gitignore",
+      "bytes": 362,
+      "sha256": "fbe0b0f1f9a0b8cfa19f3df7921562f52e8f2a2351f3b9ba1a2d120f6ba332d2"
+    },
+    {
+      "path": "docs/history/pre-stage5-d/README.md",
+      "bytes": 728,
+      "sha256": "9a035049ac46edb4e4bc7b4b4928bdedb6f181ec0a6bac0f60edaf2c1abf232f"
+    },
+    {
+      "path": "docs/history/pre-stage5-d/ai-log.md",
+      "bytes": 1361,
+      "sha256": "c1251d69ce0bd913f8e36c420eb3592744041b70dc54cfd96b79e98df22c186b"
+    },
+    {
+      "path": "docs/history/pre-stage5-d/docs/environment.md",
+      "bytes": 2550,
+      "sha256": "cc52c11c4ec789b697edb5ed70e4d515d59de6baaae4f150e6adab67e5bc4c8a"
+    },
+    {
+      "path": "docs/history/pre-stage5-d/docs/task-status.md",
+      "bytes": 601,
+      "sha256": "78061ccb3f5b5420b393fa8038187e8c292488fadb4bb6d50cb78974e3bc1b9b"
+    },
+    {
+      "path": "docs/history/pre-stage5-d/versions.lock.md",
+      "bytes": 1158,
+      "sha256": "f952df8991e57d4c9fc1966a65b6c915a58bed2c2a4f483b173c1d324eac61c3"
+    },
+    {
+      "path": "docs/history/pre-stage5/AGENTS.md",
+      "bytes": 16159,
+      "sha256": "18609dd27a71c3fa89c0d0d13678d6422ebdfe4e5230847a2e690b5e43137fbc"
+    },
+    {
+      "path": "docs/history/pre-stage5/README.md",
+      "bytes": 4158,
+      "sha256": "0dca06f3c437bf0540eddfc13240dfdfdc408122fbd72a011e0f244fc5da253e"
+    },
+    {
+      "path": "docs/history/pre-stage5/docs/task-status.md",
+      "bytes": 2101,
+      "sha256": "a24e590377e6dd92f969c8ff9ee2f915c469a3841e19bdac0d6941075fa143f2"
+    },
+    {
+      "path": "docs/history/pre-stage9-final/README.md",
+      "bytes": 4832,
+      "sha256": "539d38effd22d421a2065db41167abae275822be6e24c0a2eff00e722776b012"
+    },
+    {
+      "path": "docs/history/pre-stage9-final/task-status.md",
+      "bytes": 2112,
+      "sha256": "eb8dd1a443ccf392dc7cb7593bbaaa5ec212f27cffe8f765db333235e8b63f57"
+    },
+    {
+      "path": "docs/history/pre-t03-d/README.md",
+      "bytes": 728,
+      "sha256": "9a035049ac46edb4e4bc7b4b4928bdedb6f181ec0a6bac0f60edaf2c1abf232f"
+    },
+    {
+      "path": "docs/history/pre-t03-d/ai-log.md",
+      "bytes": 1361,
+      "sha256": "c1251d69ce0bd913f8e36c420eb3592744041b70dc54cfd96b79e98df22c186b"
+    },
+    {
+      "path": "docs/history/pre-t03-d/docs/environment.md",
+      "bytes": 2550,
+      "sha256": "cc52c11c4ec789b697edb5ed70e4d515d59de6baaae4f150e6adab67e5bc4c8a"
+    },
+    {
+      "path": "docs/history/pre-t03-d/docs/task-status.md",
+      "bytes": 601,
+      "sha256": "78061ccb3f5b5420b393fa8038187e8c292488fadb4bb6d50cb78974e3bc1b9b"
+    },
+    {
+      "path": "docs/history/pre-t03/ai-log.md",
+      "bytes": 8515,
+      "sha256": "556a1f7d7f1fa82280692afb27d63b988dc30aab103a53896dbd6b1b046d0adb"
+    },
+    {
+      "path": "docs/history/pre-t03/docs/task-status.md",
+      "bytes": 2727,
+      "sha256": "8d088f50628e5af88ec7ec97e241547c08c5239c66adf862d9fb1178345dd0df"
+    },
+    {
+      "path": "docs/history/stage5-before-final/AGENTS.md",
+      "bytes": 17312,
+      "sha256": "ac175097d1769902e7323ce0ab9ba2dae93c343356c2718c18dcda6b8d2b5721"
+    },
+    {
+      "path": "docs/history/stage5-before-final/README.md",
+      "bytes": 5579,
+      "sha256": "c820c168bc5bb7fb23ec36e22bc94f1ba230a6d98456a1290b4050802911cd55"
+    },
+    {
+      "path": "docs/history/stage5-before-final/THIRD_PARTY.md",
+      "bytes": 8055,
+      "sha256": "b26e24a218296b0705b67d78806f1810074e1b0964223ecc1761e563568fa5a0"
+    },
+    {
+      "path": "docs/history/stage5-before-final/ai-log.md",
+      "bytes": 13950,
+      "sha256": "eac5f73ca35c7f0c65915c4fd49ac7f537a2e46d300751758f770258c7bcba9b"
+    },
+    {
+      "path": "docs/history/stage5-before-final/docs/decisions/ADR-004.md",
+      "bytes": 5034,
+      "sha256": "90032e3643a9ed2b678ebe087f0ae9a79c38782f9883ed8e1ff82b8664cd90d4"
+    },
+    {
+      "path": "docs/history/stage5-before-final/docs/stage5-docker.md",
+      "bytes": 4512,
+      "sha256": "faebc881f09609f96fbdf9ea1984fe789ba3a70e7de8fcb7c97df6206a42abda"
+    },
+    {
+      "path": "docs/history/stage5-before-final/docs/stage5-handoff.md",
+      "bytes": 4450,
+      "sha256": "2c4a9b4838e198b21f9fc868e51adf6ddca5af359cd875391a22cd9b94a39acd"
+    },
+    {
+      "path": "docs/history/stage5-before-final/docs/stage5-merge.md",
+      "bytes": 2163,
+      "sha256": "411c61ed71d204b4594397659faa03b524e781d29d8c85836f68ef6926a2a5fa"
+    },
+    {
+      "path": "docs/history/stage5-before-final/docs/stage5-validation.md",
+      "bytes": 5210,
+      "sha256": "aadfde7e0fdc751024e162f11ba8b70c5b837c6b7d4c2e571935ff59076921c0"
+    },
+    {
+      "path": "docs/history/stage5-before-final/docs/task-status.md",
+      "bytes": 2188,
+      "sha256": "018751e813b365500a400e5be1fafe06bac93a3c341f684206bda3b8a335e24c"
+    },
+    {
+      "path": "docs/history/stage5-before-final/evidence/T03-stage5/compose-runtime.json",
+      "bytes": 298,
+      "sha256": "22ab562093d9793f6790b0bba1c59862ea69c18bd28b295f4566187d48bdc212"
+    },
+    {
+      "path": "docs/history/stage5-before-final/evidence/T03-stage5/docker-runtime.json",
+      "bytes": 315,
+      "sha256": "88a2751cc583cdec891767fa1c0d0941989ff8c045beedeb8aa75383b41900f9"
+    },
+    {
+      "path": "docs/history/stage5-before-final/evidence/T03-stage5/environment-gates.json",
+      "bytes": 656,
+      "sha256": "a2b1adbad9b66ef547b479a45037d2a62bc9bc7669e5ce9fb1c65a1e9aa8e010"
+    },
+    {
+      "path": "docs/history/stage5-before-final/evidence/T03-stage5/package-review.json",
+      "bytes": 997,
+      "sha256": "4505aa8628551dbb187dca93aebc04499e1e08eea3be7204305cd655eaff4b72"
+    },
+    {
+      "path": "docs/history/stage5-before-final/stage5-manifest.json",
+      "bytes": 26027,
+      "sha256": "64494ef609b00170f7e0db0c47c89169b1134cb5538801d32b90b508e048973e"
+    },
+    {
+      "path": "docs/history/stage67-before-final/stage67-handoff.md",
+      "bytes": 10655,
+      "sha256": "17bbc387411c85a6f5141b3a423ee7c50b6262dce967f94e50b9aee8ed7dc4eb"
+    },
+    {
+      "path": "docs/history/stage67-before-final/stage67-runbook.md",
+      "bytes": 11759,
+      "sha256": "223e5f934db2175b88bdfe897a357a3986e890b428610655094dcefe4f1675bd"
+    },
+    {
+      "path": "docs/history/stage67-before-final/task-status.md",
+      "bytes": 2206,
+      "sha256": "fff38673e52fe387c1c5114d6cc9add283fd36bd917b4243b10cb71e5043dbe1"
+    },
+    {
+      "path": "docs/stage11-handoff.md",
+      "bytes": 10089,
+      "sha256": "3b29964d4cd90437b48b3ce620e814904fc558a90caf0418ca8745beae86f9c8"
+    },
+    {
+      "path": "docs/stage12-handoff.md",
+      "bytes": 9713,
+      "sha256": "0a700c8826302b38be978d4376ae7a61b4081f40df8912a25dd3f0e655b85d8c"
+    },
+    {
+      "path": "stage10-manifest.json",
+      "bytes": 39147,
+      "sha256": "d7b6d73edd18f240e0157075e4dfea51e402b11be1a6a0a69997b7f55127c2d8"
+    },
+    {
+      "path": "stage11-manifest.json",
+      "bytes": 44825,
+      "sha256": "9387a23a3f3fa3c3fb7aa14c94cd9db835f8eb9059a9d40ac4d662721980d5e6"
+    },
+    {
+      "path": "stage12-manifest.json",
+      "bytes": 57501,
+      "sha256": "77ca471f0bd26b7fb8cc7133aec84a0f8f0a5ca93ee7d6417657947d7e12c449"
+    },
+    {
+      "path": "stage13-manifest.json",
+      "bytes": 67076,
+      "sha256": "0e7f21599b818a3e6cc4224677b1ec8e81e7b8993ba1421b5366e219e066a5d2"
+    },
+    {
+      "path": "stage9-manifest.json",
+      "bytes": 33113,
+      "sha256": "4932f928c977f058ac8d15aab3a686bf39a16d0614e7469d7e0db98ff9e5295c"
+    }
+  ],
+  "optional_five_files_retained": true,
+  "reference_updates_applied": [
+    {
+      "path": "docs/REPORT.md",
+      "replacements": 1,
+      "old": "docs/stage11-handoff.md",
+      "new": "scenarios/S1/postmortem.md"
+    },
+    {
+      "path": "docs/REPORT.md",
+      "replacements": 1,
+      "old": "docs/stage12-handoff.md",
+      "new": "scenarios/S2/postmortem.md"
+    },
+    {
+      "path": "docs/REPORT.md",
+      "replacements": 3,
+      "old": "docs/stage10-handoff.md~stage13-handoff.md",
+      "new": "docs/stage10-handoff.md, scenarios/S1/postmortem.md, scenarios/S2/postmortem.md, docs/stage13-handoff.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "replacements": 1,
+      "old": "docs/stage12-handoff.md",
+      "new": "scenarios/S2/postmortem.md"
+    },
+    {
+      "path": "docs/stage4-merge.md",
+      "replacements": 1,
+      "old": "D:의 오래된 README·environment·task-status·ai-log는 docs/history/pre-t03-d에 보존했다.",
+      "new": "D:의 오래된 README·environment·task-status·ai-log 스냅샷은 원본 ZIP에 별도 보존하며 최종 제출 ZIP에서는 제외했다."
+    },
+    {
+      "path": "docs/stage5-handoff.md",
+      "replacements": 1,
+      "old": "- 과거 BLOCKED 문서·증거는 docs/history/stage5-before-final/에 보존한다.",
+      "new": "- 과거 문서 전체 스냅샷은 원본 ZIP에 별도 보존한다. 실제 BLOCKED→PASS 검증 경위와 원자료는 evidence/T03-stage5/test-summary.json, verification-history.json, compose-runtime.json에 유지한다."
+    }
+  ],
+  "no_new_cloud_actions": true,
+  "core_execution_sources_intended_unchanged": true
+}

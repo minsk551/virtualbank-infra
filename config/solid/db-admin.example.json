@@ -1,0 +1,3 @@
+{
+  "database_url": "postgresql://vb_owner:REPLACE@db1.virtualbank.lab:5432/virtualbank?sslmode=verify-full&sslrootcert=/run/vb/ca.crt"
+}

@@ -1,0 +1,44 @@
+{
+  "app1": {
+    "node": "app1",
+    "action": "inspect",
+    "at_utc": "2026-12-12T14:37:15.446866+00:00",
+    "running": true,
+    "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+    "config_sha256": {
+      "compose.yaml": "04dddcd3e1a780562dfa23fbc37a66eeb026680269bc39b5358135a9fc497b50",
+      "config/app.json": "3dfccd256264891ffbc603ea60c26fcc43bcc2b495bf10d42e9450a05eed8adf"
+    },
+    "restart_policy": "unless-stopped",
+    "status": "PASS"
+  },
+  "app2": {
+    "node": "app2",
+    "action": "inspect",
+    "at_utc": "2026-12-12T14:37:16.192051+00:00",
+    "running": true,
+    "image_id": "sha256:f1c8bc9e3d2c5c0cba15d3bf113e2824b540ad710c908c68b5184d15309ba4d5",
+    "config_sha256": {
+      "compose.yaml": "5537cec690872f323718052e428efc2c5e013e567781a55f980be5d63d06fa3a",
+      "config/app.json": "3dfccd256264891ffbc603ea60c26fcc43bcc2b495bf10d42e9450a05eed8adf"
+    },
+    "restart_policy": "unless-stopped",
+    "status": "PASS"
+  },
+  "edge1": {
+    "node": "edge1",
+    "action": "inspect",
+    "at_utc": "2026-12-12T14:37:16.838049+00:00",
+    "config_sha256": "8eb9375ed3437e998bf5c75af245c8cfa5a4fa77d8684ef8d384902688d33786",
+    "health_check_lines": [
+      "timeout connect 1s",
+      "timeout client 10s",
+      "timeout server 6s",
+      "option httpchk GET /health/ready",
+      "server app1 <private-ip>:8443 ssl verify required ca-file /run/vb/ca.crt verifyhost app1.virtualbank.lab sni str(app1.virtualbank.lab) check check-sni app1.virtualbank.lab inter 1s fall 2 rise 2",
+      "server app2 <private-ip>:8443 ssl verify required ca-file /run/vb/ca.crt verifyhost app2.virtualbank.lab sni str(app2.virtualbank.lab) check check-sni app2.virtualbank.lab inter 1s fall 2 rise 2"
+    ],
+    "backend_events": [],
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "terraform-fmt": {
+    "exit_code": 0,
+    "status": "PASS"
+  },
+  "terraform-validate": {
+    "exit_code": 0,
+    "status": "PASS"
+  },
+  "infra-unit-tests": {
+    "exit_code": 0,
+    "status": "PASS",
+    "tests": 48
+  },
+  "checkov": {
+    "exit_code": 0,
+    "status": "PASS",
+    "summary": {
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "parsing_errors": 0,
+      "resource_count": 5,
+      "checkov_version": "3.4.14"
+    }
+  },
+  "checkov-negative": {
+    "exit_code": 1,
+    "status": "PASS",
+    "meaning": "intentional violations rejected"
+  },
+  "checkov-host-negative": {
+    "exit_code": 1,
+    "status": "PASS",
+    "meaning": "intentional violations rejected"
+  },
+  "secret-patterns": {
+    "exit_code": 0,
+    "status": "PASS"
+  },
+  "npm-license-table": {
+    "status": "PASS",
+    "packages": 49,
+    "missing": [],
+    "binary_distribution": false,
+    "container_os_full_notice_audit": "NOT_COMPLETED"
+  },
+  "known-private-values": {
+    "status": "PASS",
+    "values_checked": 118,
+    "findings_paths": [],
+    "scope": "local protected JSON/password/token/signing files and current CloudStack key env; values never exported"
+  },
+  "actual-private-ip": {
+    "status": "PASS",
+    "findings_paths": [],
+    "text_files": 584
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "T10",
+  "input_stage12_archive_sha256": "b2e8791a84c8c7851f9ef0896c2f8165e9878f84b939a75d4a5c315097fcef37",
+  "reused": {
+    "guest-read.py": "T09 read-only sampler",
+    "invariants.sql": "T09 invariant query",
+    "verify-final.mjs": "T09 HTTPS/dual-app observer",
+    "backup-envelope.py": "T06 open_envelope, function body unchanged"
+  },
+  "new": [
+    "guest13.py",
+    "run-stage13.py",
+    "prepare-recreation.py",
+    "Run-Stage13.ps1",
+    "test_stage13.py"
+  ],
+  "new_dependencies": false,
+  "dependency_licenses": "Refer to THIRD_PARTY.md in input Stage12 source. Python cryptography/PostgreSQL/Docker/Node/OpenSSH/Terraform remain existing dependencies."
+}

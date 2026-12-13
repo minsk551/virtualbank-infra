@@ -1,0 +1,182 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE",
+  "diagnostic_revision": 2,
+  "at_utc": "2026-12-12T17:12:31.609751+00:00",
+  "execution_context": "USER_POWERSHELL",
+  "cloud_or_guest_mutation": false,
+  "host_keys_trusted": false,
+  "client_tools": {
+    "ssh": "C:\\windows\\System32\\OpenSSH\\ssh.EXE",
+    "ssh-keyscan": "C:\\windows\\System32\\OpenSSH\\ssh-keyscan.EXE",
+    "ssh_version": "OpenSSH_for_Windows_9.5p2, LibreSSL 3.8.2\r\n"
+  },
+  "nodes": [
+    {
+      "node": "app1",
+      "ip": "192.0.2.6",
+      "vm_id": "149ed513-3bf1-4c06-bdb2-2c60339aa90f",
+      "tcp22": "OPEN",
+      "local_source_ip": "192.0.2.16",
+      "ssh_banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13",
+      "scan_exit_code": 1,
+      "scan_stderr": "# 192.0.2.6:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.6:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.6:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n",
+      "offered_key_algorithms": [],
+      "scan_indicators": {
+        "connection refused": false,
+        "connection timed out": false,
+        "no route to host": false,
+        "no matching": false,
+        "invalid": false,
+        "permission denied": false,
+        "connection closed": false,
+        "connection reset": false
+      }
+    },
+    {
+      "node": "app2",
+      "ip": "192.0.2.15",
+      "vm_id": "804cf0ce-031f-48d9-9550-ec6bd7488c9b",
+      "tcp22": "OPEN",
+      "local_source_ip": "192.0.2.16",
+      "ssh_banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13",
+      "scan_exit_code": 1,
+      "scan_stderr": "# 192.0.2.15:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.15:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.15:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n",
+      "offered_key_algorithms": [],
+      "scan_indicators": {
+        "connection refused": false,
+        "connection timed out": false,
+        "no route to host": false,
+        "no matching": false,
+        "invalid": false,
+        "permission denied": false,
+        "connection closed": false,
+        "connection reset": false
+      }
+    },
+    {
+      "node": "db1",
+      "ip": "192.0.2.5",
+      "vm_id": "2ded85dc-ce9f-4e4c-91e2-b02ba0e8fb62",
+      "tcp22": "OPEN",
+      "local_source_ip": "192.0.2.16",
+      "ssh_banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13",
+      "scan_exit_code": 1,
+      "scan_stderr": "# 192.0.2.5:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.5:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.5:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n",
+      "offered_key_algorithms": [],
+      "scan_indicators": {
+        "connection refused": false,
+        "connection timed out": false,
+        "no route to host": false,
+        "no matching": false,
+        "invalid": false,
+        "permission denied": false,
+        "connection closed": false,
+        "connection reset": false
+      }
+    },
+    {
+      "node": "db2",
+      "ip": "192.0.2.9",
+      "vm_id": "9d303ebd-1380-4c0e-94aa-8aae461979d0",
+      "tcp22": "OPEN",
+      "local_source_ip": "192.0.2.16",
+      "ssh_banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13",
+      "scan_exit_code": 1,
+      "scan_stderr": "# 192.0.2.9:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.9:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.9:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n",
+      "offered_key_algorithms": [],
+      "scan_indicators": {
+        "connection refused": false,
+        "connection timed out": false,
+        "no route to host": false,
+        "no matching": false,
+        "invalid": false,
+        "permission denied": false,
+        "connection closed": false,
+        "connection reset": false
+      }
+    },
+    {
+      "node": "edge1",
+      "ip": "192.0.2.8",
+      "vm_id": "79566c1b-385b-49ce-a6fb-d2c83a1e10d1",
+      "tcp22": "OPEN",
+      "local_source_ip": "192.0.2.16",
+      "ssh_banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13",
+      "scan_exit_code": 1,
+      "scan_stderr": "# 192.0.2.8:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.8:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.8:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n",
+      "offered_key_algorithms": [],
+      "scan_indicators": {
+        "connection refused": false,
+        "connection timed out": false,
+        "no route to host": false,
+        "no matching": false,
+        "invalid": false,
+        "permission denied": false,
+        "connection closed": false,
+        "connection reset": false
+      }
+    },
+    {
+      "node": "ops1",
+      "ip": "192.0.2.7",
+      "vm_id": "b3dc9b07-51e1-4e4f-80a4-47e3b1761e89",
+      "tcp22": "OPEN",
+      "local_source_ip": "192.0.2.16",
+      "ssh_banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13",
+      "scan_exit_code": 1,
+      "scan_stderr": "# 192.0.2.7:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.7:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n# 192.0.2.7:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.13\r\nchoose_kex: unsupported KEX method sntrup761x25519-sha512@openssh.com\r\n",
+      "offered_key_algorithms": [],
+      "scan_indicators": {
+        "connection refused": false,
+        "connection timed out": false,
+        "no route to host": false,
+        "no matching": false,
+        "invalid": false,
+        "permission denied": false,
+        "connection closed": false,
+        "connection reset": false
+      }
+    }
+  ],
+  "relevant_routes": {
+    "DestinationPrefix": "0.0.0.0/0",
+    "NextHop": "192.0.2.17",
+    "InterfaceAlias": "Wi-Fi",
+    "RouteMetric": 0
+  },
+  "api_status": "PASS",
+  "cloud_nodes": {
+    "app1": {
+      "state": "Running",
+      "created": "2026-12-13T02:02:42+0900",
+      "nic_ip_matches_state": true
+    },
+    "app2": {
+      "state": "Running",
+      "created": "2026-12-13T02:02:42+0900",
+      "nic_ip_matches_state": true
+    },
+    "db1": {
+      "state": "Running",
+      "created": "2026-12-13T02:02:42+0900",
+      "nic_ip_matches_state": true
+    },
+    "db2": {
+      "state": "Running",
+      "created": "2026-12-13T02:02:42+0900",
+      "nic_ip_matches_state": true
+    },
+    "edge1": {
+      "state": "Running",
+      "created": "2026-12-13T02:02:42+0900",
+      "nic_ip_matches_state": true
+    },
+    "ops1": {
+      "state": "Running",
+      "created": "2026-12-13T02:02:42+0900",
+      "nic_ip_matches_state": true
+    }
+  },
+  "expected_guest_visible_ssh_source": "192.0.2.2/32 per bootstrap; local socket source may differ due to VPN/SNAT.",
+  "frozen_cycle_files_modified": false
+}

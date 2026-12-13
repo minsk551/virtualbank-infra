@@ -1,0 +1,22 @@
+{
+  "basis": "HYPOTHETICAL_UNIT_PRICE_SENSITIVITY_NOT_BILLING",
+  "base_month_krw": 130420,
+  "same_usage_price_multiplier": {
+    "0.5": 65210.0,
+    "0.75": 97815.0,
+    "1": 130420,
+    "1.25": 163025.0,
+    "2": 260840
+  },
+  "app3_hypothetical_month_krw": 152860,
+  "app3_delta_krw": 22440,
+  "excluded_unknown_costs": [
+    "network egress",
+    "backup retention/copies",
+    "pilot 2 VMs",
+    "LB/license",
+    "tax/discount/labor"
+  ],
+  "actual_bill": null,
+  "quote_source": null
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "run_id": "t03-1796973074297-cfa66571",
+    "tests": 28,
+    "passed": 5,
+    "failed": 23,
+    "failed_cases": [
+      "V-INV reproducible small seed, guarded migration and seed overwrite refusal",
+      "V-SEC02 runtime database role has no DDL, delete, user-write or opening-balance privileges",
+      "V-F01 authentication, Secure cookies, incorrect password, CSRF rotation and logout",
+      "V-F01 HTTP rejects expired auth, signed tokens with wrong audience and missing CSRF",
+      "V-F01 per-login hashed rate limit returns 429 on the sixth attempt",
+      "V-F02 account, history and result ownership is enforced with 404",
+      "V-F03 atomic transfer updates both balances with exactly two ledger entries",
+      "V-F04 insufficient funds rejection is durable even after the account is refilled",
+      "V-F04 recipient balance ceiling rejects without financial mutation",
+      "V-F05 100 concurrent identical requests across two app instances commit one transfer",
+      "V-F06 conflicting payload is 409 while different actors may reuse a key",
+      "V-F07 concurrent reverse-direction and hot-account transfers preserve invariants",
+      "V-F08 held duplicate claim times out as RESULT_UNKNOWN then same-key recovery succeeds",
+      "V-F08 subprocess exit before COMMIT rolls back all financial and key changes",
+      "V-F08 subprocess exit after COMMIT but before response recovers the original transfer",
+      "V-F09 invalid schema, amount, key and oversized bodies never create a request",
+      "V-DB deferred trigger refuses unfinished and malformed results at COMMIT",
+      "V-DB deferred trigger sees final UPDATE after a temporary NULL claim",
+      "V-PAGE tied microsecond timestamps paginate without gaps or duplicates and bind the cursor",
+      "V-SEC01 synchronous mode refuses writes on a standalone database",
+      "V-DB unavailable database produces sanitized 503 without secret or stack",
+      "V-F10 HTTP and DB logs exclude raw authentication data, account numbers, keys and bodies",
+      "V-INV independent repeatable-read checks match every acknowledged success"
+    ]
+  },
+  {
+    "run_id": "t03-1796973131745-b03a282a",
+    "tests": 28,
+    "passed": 28,
+    "failed": 0,
+    "failed_cases": []
+  },
+  {
+    "run_id": "t03-1796973433440-26594a69",
+    "tests": 29,
+    "passed": 28,
+    "failed": 1,
+    "failed_cases": [
+      "V-INV independent verifier detects an acknowledged id missing from the database"
+    ]
+  },
+  {
+    "run_id": "t03-1796973569247-52386ea0",
+    "tests": 29,
+    "passed": 29,
+    "failed": 0,
+    "failed_cases": []
+  }
+]

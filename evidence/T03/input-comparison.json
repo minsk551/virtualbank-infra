@@ -1,0 +1,63 @@
+{
+  "d_read_only": true,
+  "stage3_zip_sha256": "566d6bb4f10a811f636f465ea65f53db9861427976957b457887e48fb6f0b0f4",
+  "stage3_zip_source": "retained local original; matching prior save receipt file_00000000cc4c82118327f4bb3e59bd69, 61035 bytes",
+  "files": [
+    {
+      "path": "versions.lock.md",
+      "d_sha256": "f952df8991e57d4c9fc1966a65b6c915a58bed2c2a4f483b173c1d324eac61c3",
+      "stage3_sha256": null,
+      "different": true
+    },
+    {
+      "path": ".gitignore",
+      "d_sha256": "fbe0b0f1f9a0b8cfa19f3df7921562f52e8f2a2351f3b9ba1a2d120f6ba332d2",
+      "stage3_sha256": null,
+      "different": true
+    },
+    {
+      "path": ".dockerignore",
+      "d_sha256": "44ab41e57e653dee3bee5bef4359c9cbcfa4c6e6e39e143bf7f5e1e211dd53ff",
+      "stage3_sha256": null,
+      "different": true
+    },
+    {
+      "path": ".env.example",
+      "d_sha256": "3630cb5420ac7767ef2ae114fc87d7321518ff1a123a6c25f026badf2f0f5710",
+      "stage3_sha256": null,
+      "different": true
+    },
+    {
+      "path": "README.md",
+      "d_sha256": "9a035049ac46edb4e4bc7b4b4928bdedb6f181ec0a6bac0f60edaf2c1abf232f",
+      "stage3_sha256": null,
+      "different": true
+    },
+    {
+      "path": "ai-log.md",
+      "d_sha256": "c1251d69ce0bd913f8e36c420eb3592744041b70dc54cfd96b79e98df22c186b",
+      "stage3_sha256": "556a1f7d7f1fa82280692afb27d63b988dc30aab103a53896dbd6b1b046d0adb",
+      "different": true
+    },
+    {
+      "path": "docs/environment.md",
+      "d_sha256": "cc52c11c4ec789b697edb5ed70e4d515d59de6baaae4f150e6adab67e5bc4c8a",
+      "stage3_sha256": "47a3087c209a90f80933c0aa99d63923e25bfc54d9c053aafdeb9729a1cad975",
+      "different": true
+    },
+    {
+      "path": "docs/task-status.md",
+      "d_sha256": "78061ccb3f5b5420b393fa8038187e8c292488fadb4bb6d50cb78974e3bc1b9b",
+      "stage3_sha256": "8d088f50628e5af88ec7ec97e241547c08c5239c66adf862d9fb1178345dd0df",
+      "different": true
+    },
+    {
+      "path": "requirements-dev.lock.txt",
+      "d_sha256": "4389e39b46f89349236067c9e8ce4e7824c4e081ff83c1a419e81a864f552c38",
+      "stage3_sha256": null,
+      "different": true
+    }
+  ],
+  "integrated_md_first1000_lines_match": true,
+  "retained_zip_copies_match": true
+}

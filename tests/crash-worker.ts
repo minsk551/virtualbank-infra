@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+import {createPool} from '../app/src/db.js';
+import {Transfers} from '../app/src/transfers/service.js';
+const config=JSON.parse(readFileSync(process.env.VB_TEST_CONFIG!,'utf8'));
+const job=JSON.parse(readFileSync(process.env.VB_CRASH_JOB!,'utf8'));
+if(!config.run.includes('local-private')||!['before','after'].includes(job.point))throw new Error('Invalid isolated test');
+const pool=createPool(config.appUrl);
+const transfers=new Transfers(pool,false,job.point==='before'?{beforeCommit:async()=>{process.exit(71);}}:{afterCommit:async()=>{process.exit(72);}});
+await transfers.execute(job.actor,job.key,job.input);
+process.exit(1);

@@ -1,0 +1,163 @@
+{
+  "check_type": "terraform",
+  "results": {
+    "passed_checks": [
+      {
+        "check_id": "CKV_VB_4",
+        "bc_check_id": null,
+        "check_name": "Host firewall contract defaults to deny and never opens database at bootstrap",
+        "check_result": {
+          "result": "PASSED",
+          "evaluated_keys": []
+        },
+        "code_block": null,
+        "file_path": "\\main.tf",
+        "file_abs_path": "C:\\workspace\\virtualbank-stage67-final-20261212\\terraform\\main.tf",
+        "repo_file_path": "/terraform/main.tf",
+        "file_line_range": [
+          19,
+          31
+        ],
+        "resource": "terraform_data.capacity_gate",
+        "evaluations": null,
+        "check_class": "host_controls",
+        "fixed_definition": null,
+        "entity_tags": null,
+        "caller_file_path": null,
+        "caller_file_line_range": null,
+        "resource_address": null,
+        "severity": null,
+        "bc_category": null,
+        "benchmarks": {},
+        "description": null,
+        "short_description": null,
+        "vulnerability_details": null,
+        "connected_node": null,
+        "guideline": null,
+        "details": [],
+        "check_len": null,
+        "definition_context_file_path": "C:\\workspace\\virtualbank-stage67-final-20261212\\terraform\\main.tf"
+      },
+      {
+        "check_id": "CKV_VB_4",
+        "bc_check_id": null,
+        "check_name": "Host firewall contract defaults to deny and never opens database at bootstrap",
+        "check_result": {
+          "result": "PASSED",
+          "evaluated_keys": []
+        },
+        "code_block": null,
+        "file_path": "\\main.tf",
+        "file_abs_path": "C:\\workspace\\virtualbank-stage67-final-20261212\\terraform\\main.tf",
+        "repo_file_path": "/terraform/main.tf",
+        "file_line_range": [
+          32,
+          75
+        ],
+        "resource": "terraform_data.bootstrap_gate",
+        "evaluations": null,
+        "check_class": "host_controls",
+        "fixed_definition": null,
+        "entity_tags": null,
+        "caller_file_path": null,
+        "caller_file_line_range": null,
+        "resource_address": null,
+        "severity": null,
+        "bc_category": null,
+        "benchmarks": {},
+        "description": null,
+        "short_description": null,
+        "vulnerability_details": null,
+        "connected_node": null,
+        "guideline": null,
+        "details": [],
+        "check_len": null,
+        "definition_context_file_path": "C:\\workspace\\virtualbank-stage67-final-20261212\\terraform\\main.tf"
+      },
+      {
+        "check_id": "CKV_VB_4",
+        "bc_check_id": null,
+        "check_name": "Host firewall contract defaults to deny and never opens database at bootstrap",
+        "check_result": {
+          "result": "PASSED",
+          "evaluated_keys": []
+        },
+        "code_block": null,
+        "file_path": "\\main.tf",
+        "file_abs_path": "C:\\workspace\\virtualbank-stage67-final-20261212\\terraform\\main.tf",
+        "repo_file_path": "/terraform/main.tf",
+        "file_line_range": [
+          76,
+          88
+        ],
+        "resource": "terraform_data.security_contract",
+        "evaluations": null,
+        "check_class": "host_controls",
+        "fixed_definition": null,
+        "entity_tags": null,
+        "caller_file_path": null,
+        "caller_file_line_range": null,
+        "resource_address": null,
+        "severity": null,
+        "bc_category": null,
+        "benchmarks": {},
+        "description": null,
+        "short_description": null,
+        "vulnerability_details": null,
+        "connected_node": null,
+        "guideline": null,
+        "details": [],
+        "check_len": null,
+        "definition_context_file_path": "C:\\workspace\\virtualbank-stage67-final-20261212\\terraform\\main.tf"
+      },
+      {
+        "check_id": "CKV_VB_3",
+        "bc_check_id": null,
+        "check_name": "DKU instances use preserved host-firewall bootstrap, not unsupported SG/keypair",
+        "check_result": {
+          "result": "PASSED",
+          "evaluated_keys": []
+        },
+        "code_block": null,
+        "file_path": "\\main.tf",
+        "file_abs_path": "C:\\workspace\\virtualbank-stage67-final-20261212\\terraform\\main.tf",
+        "repo_file_path": "/terraform/main.tf",
+        "file_line_range": [
+          90,
+          103
+        ],
+        "resource": "cloudstack_instance.node",
+        "evaluations": null,
+        "check_class": "host_controls",
+        "fixed_definition": null,
+        "entity_tags": null,
+        "caller_file_path": null,
+        "caller_file_line_range": null,
+        "resource_address": null,
+        "severity": null,
+        "bc_category": null,
+        "benchmarks": {},
+        "description": null,
+        "short_description": null,
+        "vulnerability_details": null,
+        "connected_node": null,
+        "guideline": null,
+        "details": [],
+        "check_len": null,
+        "definition_context_file_path": "C:\\workspace\\virtualbank-stage67-final-20261212\\terraform\\main.tf"
+      }
+    ],
+    "failed_checks": [],
+    "skipped_checks": [],
+    "parsing_errors": []
+  },
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "parsing_errors": 0,
+    "resource_count": 5,
+    "checkov_version": "3.4.14"
+  },
+  "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

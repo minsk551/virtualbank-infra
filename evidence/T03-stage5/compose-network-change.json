@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-12-11T13:26:00.859997+00:00",
+  "source": "read-only D: compose.local.yaml compared with original ZIP",
+  "before_sha256": "20b2d6863d9681a63a111275892f274a102545d65135992c5bdfc746ed77e7e6",
+  "after_sha256": "815abaccc5e9f6b6e6e9e85d7999a244a8de2c958c9970b0d322d4bccc09065c",
+  "observed_change": {
+    "app_a_networks": [
+      "backend",
+      "frontend"
+    ],
+    "app_b_networks": [
+      "backend",
+      "frontend"
+    ],
+    "backend_internal": true,
+    "frontend": {},
+    "app_host_bind": "127.0.0.1 only",
+    "db_and_cache_host_ports": false
+  },
+  "interpretation": "apps attach to a frontend network as well as the internal backend; this final D: configuration accompanies the passing local runtime result",
+  "independent_before_after_failure_reproduction": "NOT_RUN",
+  "cloud_network_security_verification": "NOT_RUN"
+}

@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-12-11T13:26:00.859997+00:00",
+  "postgres17_required_by_assignment": false,
+  "source": "previous guide pp1-7 direct reading retained; ADR-004",
+  "windows_test_postgres": "18.6",
+  "postgres17_compatibility": "NOT_VERIFIED",
+  "compose_runtime": "PASS_USER_EXECUTION",
+  "compose_runtime_evidence": "compose-runtime.json",
+  "compose_postgres_image_tag": "postgres:18.6-bookworm",
+  "image_digest": "NOT_COLLECTED",
+  "d_application": "VERIFIED_PRESENT_WITH_TWO_DOCUMENTED_UPDATES",
+  "d_application_evidence": "d-application-review.json",
+  "original_sandbox_d_write": "NOT_PERMITTED_NOT_PERFORMED",
+  "historical_docker_pipe_error": "Access is denied; preserved in docs/history/stage5-before-final",
+  "current_revision_d_write": false,
+  "current_revision_cloud_write": false,
+  "current_revision_git_write": false
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "error_count": 0,
+    "status": "PASS",
+    "file": "Plan-Solid.ps1"
+  },
+  {
+    "error_count": 0,
+    "status": "PASS",
+    "file": "Read-SolidInputs.ps1"
+  }
+]

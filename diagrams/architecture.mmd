@@ -1,0 +1,12 @@
+flowchart TD
+    Client["VPN PC · 브라우저 · k6"] -->|"HTTPS 443"| Edge["Edge1 · HAProxy · 단일 장애점"]
+    Edge -->|"TLS 8443"| AppA["App A · 웹/API"]
+    Edge -->|"TLS 8443"| AppB["App B · 웹/API"]
+    AppA -->|"TLS 5432"| DB["DB Primary · 금융 읽기/쓰기"]
+    AppB -->|"TLS 5432"| DB
+    DB -->|"동기 WAL 복제"| Standby["DB Standby · 수동 승격"]
+    AppA -.->|"공개 정보만"| Ops["Ops · 캐시 · 관측 · 백업"]
+    AppB -.->|"공개 정보만"| Ops
+    DB -.->|"암호화 snapshot backup"| Ops
+    Ops -.->|"scrape / probe"| AppA
+    Ops -.->|"scrape / probe"| AppB

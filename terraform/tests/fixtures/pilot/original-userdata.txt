@@ -1,0 +1,6 @@
+#cloud-config
+apt:
+  preserve_sources_list: true
+packages: [ca-certificates]
+runcmd:
+  - [touch, /run/original-preserved]

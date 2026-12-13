@@ -1,0 +1,85 @@
+{
+  "stage": "T07",
+  "started_at_utc": "2026-12-12T14:04:17.862793+00:00",
+  "profile": "two-app synchronous DB",
+  "users": 20,
+  "accounts": 40,
+  "base_database": {
+    "version": "180007",
+    "synchronous_commit": "on",
+    "max_connections": 100,
+    "database_bytes": 8828607,
+    "connections": 3,
+    "waiting_locks": 0,
+    "xact_commit": 18386,
+    "blks_read": 651,
+    "blks_hit": 211894,
+    "wal_bytes": "14071531",
+    "sync": true,
+    "lag_bytes": "0"
+  },
+  "node_version": "v22.21.0",
+  "rate": 20,
+  "business_mix": "50/30/20",
+  "source_sha256": {
+    "benchmark.mjs": "9caebf325938685685db311ee7ea11a9662f29202c560272008720810ee7b22d",
+    "run-stage10.py": "65e5348318c731356913ff2789d524fdfbe4bc5b8b65ed52cc3222262be9af9c",
+    "guest-read.py": "415db31e82c119b6d23c52c42669661ff30a40f7e9db10c2e6500e789f801186",
+    "invariants.sql": "08e604bffa0cdcf288fea8f9c2b93f4105ff6218232331bd273a6ea922fcb3cf"
+  },
+  "deviations": [
+    "Short trials; not a 30-minute or monthly SLO demonstration.",
+    "Rolling operational dataset; no reset/restore between trials.",
+    "20 customers/40 accounts, intra-customer alternating 1 KRW transfers; not representative of 10000 customers.",
+    "Existing two-app route only; single-app comparison deferred to S1.",
+    "No deliberate cold-cache invalidation; first observed response and warmup recorded.",
+    "No k6: Node engine uses explicit CA without changing Windows certificate trust."
+  ],
+  "duration_matrix": [
+    [
+      "business",
+      1,
+      40
+    ],
+    [
+      "business",
+      2,
+      40
+    ],
+    [
+      "business",
+      3,
+      40
+    ],
+    [
+      "cache-off",
+      1,
+      30
+    ],
+    [
+      "cache-on",
+      1,
+      30
+    ],
+    [
+      "cache-on",
+      2,
+      30
+    ],
+    [
+      "cache-off",
+      2,
+      30
+    ],
+    [
+      "cache-off",
+      3,
+      30
+    ],
+    [
+      "cache-on",
+      3,
+      30
+    ]
+  ]
+}

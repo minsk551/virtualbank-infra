@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-12-11T14:13:59.127399+00:00",
+  "queries": {
+    "listZones": {
+      "status": "PASS",
+      "count": 1
+    },
+    "listTemplates": {
+      "status": "PASS",
+      "count": 7
+    },
+    "listServiceOfferings": {
+      "status": "PASS",
+      "count": 5
+    },
+    "listDiskOfferings": {
+      "status": "PASS",
+      "count": 6
+    },
+    "listNetworkOfferings": {
+      "status": "PASS",
+      "count": 15
+    },
+    "listNetworks": {
+      "status": "PASS",
+      "count": 1
+    },
+    "listSecurityGroups": {
+      "status": "PASS",
+      "count": 1
+    },
+    "listResourceLimits": {
+      "status": "PASS",
+      "count": 12
+    },
+    "listResourceCounts": {
+      "status": "FAILED",
+      "count": null
+    },
+    "listVirtualMachines": {
+      "status": "PASS",
+      "count": 0
+    },
+    "listVolumes": {
+      "status": "PASS",
+      "count": 0
+    }
+  },
+  "operational_ids_addresses_credentials_included": false
+}

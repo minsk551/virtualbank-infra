@@ -1,0 +1,143 @@
+{
+  "stage": "T10",
+  "status": "CREATION_REHEARSAL_AND_ASSET_VERIFICATION_COMPLETE_EXECUTION_PENDING",
+  "cloud_changes": false,
+  "delete_approval_requested": false,
+  "destroy_apply_executed": false,
+  "quota": {
+    "vm": {
+      "limit": 16,
+      "total": 8,
+      "available": 8
+    },
+    "vcpu": {
+      "limit": 16,
+      "total": 15,
+      "available": 1
+    },
+    "ram_mib": {
+      "limit": 32768,
+      "total": 30720,
+      "available": 2048
+    },
+    "volumes": {
+      "limit": 16,
+      "total": 11,
+      "available": 5
+    },
+    "primary_gib": {
+      "limit": 240,
+      "total": 220,
+      "available": 20
+    }
+  },
+  "owned_live_resources": {
+    "app1": {
+      "vm_id": "bf426943-584a-4237-b687-a3a3c8da983a",
+      "state": "Running",
+      "root_volume_id": "d22cba08-9bfc-4065-a67d-05fb4b9e1b89",
+      "data_volume_id": null
+    },
+    "app2": {
+      "vm_id": "39e74835-a3fc-435f-ae98-de2e1dea96b6",
+      "state": "Running",
+      "root_volume_id": "3e4c55ae-87b2-45bb-ba5d-b16a4a2343f2",
+      "data_volume_id": null
+    },
+    "db1": {
+      "vm_id": "39163c90-fa96-4b8d-be0f-fb7601a28fa5",
+      "state": "Running",
+      "root_volume_id": "1ad2757d-6c94-4913-b78e-d1711303ee2c",
+      "data_volume_id": "d9860e39-c2d6-414e-9020-6bbc309921b8"
+    },
+    "db2": {
+      "vm_id": "da2c362e-7168-4cfd-b6b1-809dcfcf39d4",
+      "state": "Running",
+      "root_volume_id": "ff432e64-7c43-4e02-bcd0-26bd34063259",
+      "data_volume_id": "11524afc-c71d-45c9-ae92-b10cc26eb2e6"
+    },
+    "edge1": {
+      "vm_id": "1dd77982-720a-4792-be8d-77352e9f6a1b",
+      "state": "Running",
+      "root_volume_id": "1e225d07-e686-46a6-86bf-d014d9087f52",
+      "data_volume_id": null
+    },
+    "ops1": {
+      "vm_id": "602639a0-5457-42c7-a433-9c8dcd25842d",
+      "state": "Running",
+      "root_volume_id": "649514cc-ac90-43b0-982a-7359d8e5fc1b",
+      "data_volume_id": "69ebedd0-7361-4b9e-b7d5-e7a863b5fb46"
+    }
+  },
+  "owned_live_capacity": {
+    "vm": 6,
+    "vcpu": 11,
+    "ram_mib": 22528,
+    "volumes": 9,
+    "primary_gib": 180
+  },
+  "recovery_assets": {
+    "authenticated_pc_backup": true,
+    "decryption_key_local": true,
+    "pki_credentials_fixture_present": true,
+    "pinned_images": {
+      "app": {
+        "id": "sha256:fa79c25e9b860d2be66790bb7278b2dbde23edba65d944b38b99ca907b86e734",
+        "archive_sha256": "58e383672c177b8d7feb0419c8fc97b05ffcdef0be0c2b71c351318b6f6df474",
+        "bytes": 80231140
+      },
+      "postgres": {
+        "id": "sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35",
+        "archive_sha256": "7bb144aeb250a3fcede62c71554ee0e18f18a3ca97f1bee32fea4c9aa88c0f90",
+        "bytes": 161748407
+      },
+      "haproxy": {
+        "id": "sha256:1333a4043a1ede2a5573958dc4cd640248c14f67d046b4db25b7d089ab0dc30f",
+        "archive_sha256": "a6598bff41811e95a36f791fa07179f5db47380ba3f9539df82505e70adafd8f",
+        "bytes": 44450894
+      }
+    },
+    "source_service_manifest_preserved": true,
+    "local_assets_private_manifest_sha256": "917c99d69b830bd72e4b8a05c9297bf644b88bfeae89b25245959fd725276d63"
+  },
+  "current_available": {
+    "vm": 8,
+    "vcpu": 1,
+    "ram_mib": 2048,
+    "volumes": 5,
+    "primary_gib": 20
+  },
+  "post_destroy_quota_projection": {
+    "vm": 14,
+    "vcpu": 12,
+    "ram_mib": 24576,
+    "volumes": 14,
+    "primary_gib": 200
+  },
+  "quota_projection_is_actual": false,
+  "second_full_stack_fits_current_numeric_quota": false,
+  "creation_plan": {
+    "vm_count": 6,
+    "data_disk_count": 3,
+    "local_gate_count": 3,
+    "addresses": [
+      "cloudstack_instance.node[\"app1\"]",
+      "cloudstack_instance.node[\"app2\"]",
+      "cloudstack_instance.node[\"db1\"]",
+      "cloudstack_instance.node[\"db2\"]",
+      "cloudstack_instance.node[\"edge1\"]",
+      "cloudstack_instance.node[\"ops1\"]"
+    ]
+  },
+  "creation_plan_sha256": "05585ada5eb46de43cd0888cd77f6157148c972719da805016a55b9ca5b1c1de",
+  "terraform_sources_unchanged": true,
+  "rebuild_runbook_status": "DESIGN_PENDING_FINALIZE_WITH_CURRENT_QUOTA_AND_IP_BEHAVIOR",
+  "required_before_delete": [
+    "Freeze writes and refresh final PC backup; latest backup here is a verified historical recovery checkpoint.",
+    "Confirm expunge=false reclamation/quota behavior or choose an isolated reproduction after explicit scope decision.",
+    "Finalize executable creation/runtime/new host-key/IP/PKI/firewall/DB restore/replication checks.",
+    "Prepare actual backend destroy plan, explicit target/backup/recovery review, then user approval."
+  ],
+  "important": "Creation plan is a rehearsal using hypothetical fully reclaimed quota. Never apply this empty-state rehearsal plan. No original infrastructure changed.",
+  "checked_at_utc": "2026-12-12T16:19:08.380770+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "generator": "v1",
+  "seed": 20261211,
+  "size": "small",
+  "users": 20,
+  "accounts": 40,
+  "transfers": 200,
+  "ledger_entries": 400,
+  "initial_total": "40000000000",
+  "financial_sha256": "a40945730ece91a8e82b7e12e7b44a19ab796a4645dc4fe5eb6e53ba12cc9632",
+  "elapsed_ms": 6906,
+  "database_bytes": "9017023",
+  "credentials": "random; private; excluded from package",
+  "full_seed_status": "NOT_RUN"
+}

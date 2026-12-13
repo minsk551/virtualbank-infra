@@ -1,0 +1,87 @@
+{
+  "secret_patterns": "PASS",
+  "protected_value_comparison": {
+    "values_checked": 118,
+    "hits": 0,
+    "scope": "bounded protected local credential files/current CloudStack key env; no universal entropy/history/OCR assurance"
+  },
+  "pdf_md": {
+    "status": "PASS",
+    "pages": 23,
+    "body_pages": 18,
+    "appendix_pages": 5,
+    "missing_cells": [],
+    "visual_review": "All 23 pages rendered and reviewed; added captures reviewed at source resolution"
+  },
+  "license_lock_table": {
+    "packages": 49,
+    "missing": 0
+  },
+  "historical_evidence_unchanged": {
+    "files": 190,
+    "status": "PASS"
+  },
+  "measured_terraform_sources_unchanged": true,
+  "actual_file_view_captures": {
+    "count": 4,
+    "hashes": "PASS",
+    "live_service_or_historical_terminal_claim": false
+  },
+  "local_static_checks": {
+    "terraform-fmt": {
+      "exit_code": 0,
+      "expected_exit": 0,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T03:44:30.468660+09:00"
+    },
+    "terraform-validate": {
+      "exit_code": 0,
+      "expected_exit": 0,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T03:44:30.468660+09:00"
+    },
+    "infra-tests": {
+      "exit_code": 0,
+      "expected_exit": 0,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T03:44:30.468660+09:00"
+    },
+    "checkov-current": {
+      "exit_code": 0,
+      "expected_exit": 0,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T03:44:30.468660+09:00"
+    },
+    "checkov-negative": {
+      "exit_code": 1,
+      "expected_exit": 1,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T03:44:30.468660+09:00"
+    },
+    "checkov-host-negative": {
+      "exit_code": 1,
+      "expected_exit": 1,
+      "pass": true,
+      "checked_at_kst": "2026-12-13T03:44:30.468660+09:00"
+    },
+    "terraform_sources": {
+      "main.tf": "891877ba873afa702c73dc7bbf0487b3d80b3164f57240febdbc73e01d9e5864",
+      "outputs.tf": "c49a0cbb6fdb0031b9995db719d7f5f79c3fb542d6c288636eee30287dac39fe",
+      "providers.tf": "57903724acb9ff8491e0509dd514f2a3bfeff03b5b9d29818ddd7b4220b535f6",
+      "security.tf": "b53d117ca9f22219b58098c7882a0969e9e3d5976e0528df153377b8a152d658",
+      "variables.tf": "5727b53b90dfde8b5e249d1567c97dff730873f4012c6591d506659e665e8ce5",
+      "versions.tf": "e618477eebe080a86209b270b47c2c7f4967805bcffc0598a8ebc7b261134668"
+    }
+  },
+  "remaining_unmeasured": [
+    "continuous-write RPO time",
+    "automated DR RTO",
+    "S2 intervention/post-change retest",
+    "normal 30 minute SLO",
+    "Edge HA",
+    "actual billing/official quote"
+  ],
+  "status": "LOCAL_DOCUMENT_AND_EVIDENCE_REMEDIATION_VALIDATED_WITH_EXPERIMENT_LIMITATIONS",
+  "original_zip_sha256": "12adadd16a5ef6f918caa2749afeb68ee50b776e9ccc48143435e90b51e925c3",
+  "checked_at_kst": "2026-12-13T03:57:22.034805+09:00"
+}

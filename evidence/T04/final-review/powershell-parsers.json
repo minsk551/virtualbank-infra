@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Initialize-Stage1.ps1",
+    "status": "PASS",
+    "error_count": 0
+  },
+  {
+    "file": "Merge-Stage4.ps1",
+    "status": "PASS",
+    "error_count": 0
+  },
+  {
+    "file": "Merge-Stage5.ps1",
+    "status": "PASS",
+    "error_count": 0
+  },
+  {
+    "file": "Plan-Solid.ps1",
+    "status": "PASS",
+    "error_count": 0
+  },
+  {
+    "file": "Read-SolidInputs.ps1",
+    "status": "PASS",
+    "error_count": 0
+  },
+  {
+    "file": "Set-SolidCredentials.ps1",
+    "status": "PASS",
+    "error_count": 0
+  }
+]

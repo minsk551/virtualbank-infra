@@ -1,0 +1,34 @@
+{
+  "name": "virtualbank-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.21.0 <23"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "tsx --test --test-concurrency=1 tests/core.test.ts tests/integration.test.ts tests/t05-config.test.ts",
+    "test:local": "node scripts/test-local.mjs",
+    "db:migrate": "tsx app/scripts/migrate.ts",
+    "db:grant": "tsx app/scripts/grant-runtime.ts",
+    "db:seed": "tsx app/scripts/seed.ts",
+    "db:verify": "tsx app/scripts/verify.ts",
+    "start": "tsx app/src/server.ts",
+    "test:stage5": "node scripts/validate-stage5.mjs",
+    "start:compiled": "node dist/app/src/server.js",
+    "start:cache": "tsx app/src/cache-server.ts"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.4.0",
+    "jose": "6.2.17",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "@types/pg": "8.23.1",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "at_utc": "2026-12-12T14:05:29.977Z",
+    "cpu_one_core_pct": 7.480781423675692,
+    "host_cpu_count": 22,
+    "rss_bytes": 46727168
+  },
+  {
+    "at_utc": "2026-12-12T14:05:34.983Z",
+    "cpu_one_core_pct": 6.232814562060275,
+    "host_cpu_count": 22,
+    "rss_bytes": 48021504
+  },
+  {
+    "at_utc": "2026-12-12T14:05:39.987Z",
+    "cpu_one_core_pct": 3.1373667453432987,
+    "host_cpu_count": 22,
+    "rss_bytes": 48545792
+  },
+  {
+    "at_utc": "2026-12-12T14:05:44.987Z",
+    "cpu_one_core_pct": 5.619868157893014,
+    "host_cpu_count": 22,
+    "rss_bytes": 48627712
+  },
+  {
+    "at_utc": "2026-12-12T14:05:49.989Z",
+    "cpu_one_core_pct": 5.298789332613284,
+    "host_cpu_count": 22,
+    "rss_bytes": 48631808
+  },
+  {
+    "at_utc": "2026-12-12T14:05:54.994Z",
+    "cpu_one_core_pct": 4.055744874707255,
+    "host_cpu_count": 22,
+    "rss_bytes": 48640000
+  },
+  {
+    "at_utc": "2026-12-12T14:05:59.994Z",
+    "cpu_one_core_pct": 4.699257141431078,
+    "host_cpu_count": 22,
+    "rss_bytes": 48631808
+  },
+  {
+    "at_utc": "2026-12-12T14:06:05.006Z",
+    "cpu_one_core_pct": 5.906090330419218,
+    "host_cpu_count": 22,
+    "rss_bytes": 48852992
+  },
+  {
+    "at_utc": "2026-12-12T14:06:10.018Z",
+    "cpu_one_core_pct": 7.482246275681993,
+    "host_cpu_count": 22,
+    "rss_bytes": 49221632
+  }
+]

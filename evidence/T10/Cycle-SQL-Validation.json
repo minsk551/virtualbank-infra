@@ -1,0 +1,12 @@
+{
+  "status": "BLOCKED",
+  "local_fixture_only": true,
+  "cloud_changes": false,
+  "production_changed": false,
+  "network_binding": "127.0.0.1",
+  "cluster_stopped": false,
+  "reason": "INITDB_TIMEOUT_180_SECONDS_BEFORE_SERVER_LAUNCH",
+  "cluster_started": false,
+  "validation_complete": false,
+  "scope": "Optional local Windows PostgreSQL integration did not run. No cloud or production changes."
+}

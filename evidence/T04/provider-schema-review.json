@@ -1,0 +1,91 @@
+{
+  "provider": "cloudstack/cloudstack",
+  "version": "0.5.0",
+  "source": "installed D provider binary, Terraform providers schema -json",
+  "schema_sha256": "61cbab50e597903a6f6516d2b08880982ea2b03f1b33cfcae35594b06df13bdb",
+  "supported_resource_attributes": {
+    "cloudstack_instance": [
+      "affinity_group_ids",
+      "affinity_group_names",
+      "cluster_id",
+      "details",
+      "display_name",
+      "expunge",
+      "group",
+      "host_id",
+      "id",
+      "ip_address",
+      "keypair",
+      "name",
+      "network_id",
+      "nicnetworklist",
+      "pod_id",
+      "project",
+      "properties",
+      "root_disk_size",
+      "security_group_ids",
+      "security_group_names",
+      "service_offering",
+      "start_vm",
+      "tags",
+      "template",
+      "uefi",
+      "user_data",
+      "zone"
+    ],
+    "cloudstack_network": [
+      "acl_id",
+      "cidr",
+      "display_text",
+      "endip",
+      "gateway",
+      "id",
+      "name",
+      "network_domain",
+      "network_offering",
+      "project",
+      "source_nat_ip",
+      "source_nat_ip_address",
+      "source_nat_ip_id",
+      "startip",
+      "tags",
+      "vlan",
+      "vpc_id",
+      "zone"
+    ],
+    "cloudstack_security_group": [
+      "description",
+      "id",
+      "name",
+      "project"
+    ],
+    "cloudstack_security_group_rule": [
+      "id",
+      "parallelism",
+      "project",
+      "security_group_id"
+    ],
+    "cloudstack_disk": [
+      "attach",
+      "device_id",
+      "disk_offering",
+      "id",
+      "name",
+      "project",
+      "reattach_on_change",
+      "shrink_ok",
+      "size",
+      "tags",
+      "virtual_machine_id",
+      "zone"
+    ],
+    "cloudstack_volume": [
+      "disk_offering_id",
+      "id",
+      "name",
+      "zone_id"
+    ]
+  },
+  "live_api_query": false,
+  "environment_support_or_permission_confirmed": false
+}

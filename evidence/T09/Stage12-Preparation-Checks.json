@@ -1,0 +1,44 @@
+{
+  "stage": "T09",
+  "status": "READY_RUNTIME_BLOCKED_NOT_COMPLETE",
+  "python_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "node_tests": {
+    "passed": 3,
+    "failed": 0,
+    "transport": "OFFLINE_MOCK_NO_SOLID_LOAD",
+    "integration_duration_ms": 28000.4079
+  },
+  "syntax_checks": {
+    "python": "PASS",
+    "node": "PASS",
+    "powershell_parser": "PASS"
+  },
+  "actual_access_status": "BLOCKED",
+  "actual_access_reason": "SSH_OR_RESOURCE_PREFLIGHT_BLOCKED_NO_LOAD",
+  "ssh_safe_diagnostic": {
+    "exit_code": 255,
+    "permission_denied": true,
+    "connection_timeout": false,
+    "key_load_error": false
+  },
+  "actual_load_sent": false,
+  "server_or_terraform_changes": false,
+  "D_project_changes": false,
+  "archive_bytes": 30727,
+  "archive_sha256": "5d270543646ad79b122a23e32833bf9152c7b1f091f1ac3476f05af73dd766c7",
+  "archive_file_count": 13,
+  "archive_reopen_crc_and_byte_comparison": "PASS",
+  "excluded_private_paths": "PASS_ALLOWLIST_ONLY",
+  "scan": "PASS_PRIVATE_KEY_MARKERS_AND_KNOWN_FIXTURE_PASSWORDS",
+  "scan_limit": "Targeted scan only, not comprehensive secrets or licensing audit.",
+  "checked_at_utc": "2026-12-12T15:04:57.298014+00:00",
+  "remaining": [
+    "Actual before measurements",
+    "Evidence-based reviewed improvement",
+    "Same-load after measurements",
+    "Before-after resource/cost comparison and postmortem"
+  ]
+}

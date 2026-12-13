@@ -1,0 +1,18 @@
+{
+  "scope": "read-only allowlisted fields from current full Terraform state; no state/identity/userdata included",
+  "capacity": {
+    "primary_gib": 180,
+    "ram_mib": 22528,
+    "vcpu": 11,
+    "vm": 6,
+    "volumes": 9
+  },
+  "data_disk_sizes_gib": [
+    20,
+    20,
+    20
+  ],
+  "root_disk_total_gib": 120,
+  "source_state_sha256": "92733046722db4c70362d4217c4ed952d3290e6dfdd9e1210af6b60f53bde317",
+  "observed_at": "2026-12-13 KST"
+}

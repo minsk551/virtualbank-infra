@@ -4,7 +4,13 @@
 
 https://github.com/minsk551/virtualbank-infra
 
-제출용 ZIP과 동일한 파일 내용을 공개한 저장소다. README의 저장소 주소와 최신 제출 파일 해시 목록을 함께 확인할 수 있다. 보고서나 과거 작업 기록의 공개 Git 미실행 표현은 해당 기록 작성 당시의 상태이며, 현재 공개 주소는 이 절을 기준으로 한다.
+제출용 ZIP과 동일한 코드, 보고서, 실험 자료를 공개한다. 대부분은 이 저장소의 파일로 열람할 수 있다. 아래 대용량 원자료 3개는 연결 도구의 단일 요청 크기 제한 때문에 개별 파일 대신 전체 제출 ZIP 안에 원본 그대로 제공한다.
+
+- [전체 제출 ZIP 다운로드](https://github.com/minsk551/virtualbank-infra/raw/refs/heads/main/submission/32220623_김민수_최종과제.zip)
+- ZIP 안의 대용량 원자료: results/T09/t09-20261212T150707-before/peak200-trial1/requests.jsonl, peak200-trial2/requests.jsonl, peak200-trial3/requests.jsonl
+- submission-manifest.json은 전체 제출 ZIP의 599개 파일 중 자기 자신을 제외한 598개 원본 파일을 검증하는 목록이다. 저장소의 submission/ZIP 파일은 배포 편의를 위한 추가 사본이며 ZIP 안에 다시 포함하지 않는다.
+
+대용량 원자료의 내용이나 측정값은 줄이거나 변경하지 않았다. 보고서나 과거 작업 기록의 공개 Git 미실행 표현은 해당 기록 작성 당시의 상태이며, 현재 공개 주소는 이 절을 기준으로 한다.
 
 
 32220623 김민수 | Solid Cloud DKU | VM6·Docker Compose | 가용성1·보안2 | 합성 데이터만 사용

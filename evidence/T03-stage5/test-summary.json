@@ -1,0 +1,26 @@
+{
+  "run_id": "stage5-1796975874549-a42e297e",
+  "tested_at": "2026-12-11T07:58:24.959Z",
+  "postgres": "postgres (PostgreSQL) 18.6",
+  "target_major": 18,
+  "postgres17_verified": false,
+  "node": "v22.21.0",
+  "core": {
+    "status": "PASS",
+    "tests": 29,
+    "passed": 29,
+    "failed": 0,
+    "failed_cases": []
+  },
+  "features": {
+    "status": "PASS",
+    "tests": 8,
+    "passed": 8,
+    "failed": 0,
+    "failed_cases": []
+  },
+  "full_seed": "NOT_RUN",
+  "compose_runtime": "BLOCKED_DOCKER_ACCESS_DENIED",
+  "cloud": "NOT_RUN",
+  "git_write": "NOT_RUN"
+}
