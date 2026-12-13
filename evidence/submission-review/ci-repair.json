@@ -1,0 +1,25 @@
+{
+  "status": "CI_REPAIR_VERIFIED",
+  "workflow_url": "https://github.com/minsk551/virtualbank-infra/actions/runs/49097529296",
+  "tested_commit": "1660cd5983d42a150e152b052039d6a59b793597",
+  "terraform_mock_tests": {
+    "passed": 12,
+    "failed": 0
+  },
+  "linux_infra_unit_tests": {
+    "passed": 50,
+    "skipped": 0
+  },
+  "checkov": {
+    "passed": 4,
+    "failed": 0
+  },
+  "intentional_policy_violations_rejected": 4,
+  "issues": [
+    "Sanitized public pilot fixture retained a digest of its previous bytes. Receipt now hashes the included sanitized file.",
+    "Bootstrap unit tests attempted actual root chown on a non-root Linux runner. Only unit-test ownership effects are mocked, with an explicit denial regression."
+  ],
+  "production_code_modified": false,
+  "cloud_deployment_or_experiments_rerun": false,
+  "historical_report_ci_status": "Report records the pre-publication state. This receipt and the current README describe the later successful CI run."
+}

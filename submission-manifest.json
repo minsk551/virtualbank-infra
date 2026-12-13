@@ -1,7 +1,7 @@
 {
   "format": 1,
   "root": "32220623_김민수_최종과제",
-  "count": 598,
+  "count": 599,
   "self_excluded": true,
   "files": [
     {
@@ -623,6 +623,11 @@
       "path": "evidence/submission-review/checkov-negative.txt",
       "bytes": 991,
       "sha256": "02aa3411498691829377dab4f02eec71c84306b04566a648d984912859156c68"
+    },
+    {
+      "path": "evidence/submission-review/ci-repair.json",
+      "bytes": 1003,
+      "sha256": "0c58e55ac201bba85b31eabe80d7f2cb95f973c6e11eaa3e5422a63d08cabdc1"
     },
     {
       "path": "evidence/submission-review/cleanup-record.json",
@@ -1331,8 +1336,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6790,
-      "sha256": "34d9d7ce504cd7c6719f6b04655c5dc0487b6ebd9e9154d5eb17ec59934904d2"
+      "bytes": 6825,
+      "sha256": "29196dcbd7f535959724b892d866ac13c33d92b9a3484f368f82e21aef46a506"
     },
     {
       "path": "README_STAGE3.md",
@@ -2842,7 +2847,7 @@
     {
       "path": "terraform/tests/fixtures/full-evidence/bootstrap-receipt.json",
       "bytes": 1116,
-      "sha256": "725415f875b5160b7a331b333e15bf849e85ecd090c2d194c5c2bc39a4c76c08"
+      "sha256": "a9b90a5c7129a61badde9f5f56e58e15855dc55930a412491b527c4853100cd8"
     },
     {
       "path": "terraform/tests/fixtures/full-evidence/merged-userdata.txt",
@@ -2921,13 +2926,13 @@
     },
     {
       "path": "tests/infra/test_bootstrap_runtime.py",
-      "bytes": 4746,
-      "sha256": "f67642a465dd871b36c3b940731342d769a750d42443008641cd8bfbb1388a9c"
+      "bytes": 5961,
+      "sha256": "7d9066d2a879644f639995c9d19ab5ad250418c8df25505c511cbc4cbf2f0bad"
     },
     {
       "path": "tests/infra/test_full_evidence.py",
-      "bytes": 3356,
-      "sha256": "1903efd46c1a8cc86ddf4bcc34dbde3e2f22023a8355380894ce9256e5a01917"
+      "bytes": 4066,
+      "sha256": "8ba4fad2ba0e4fc467eca6e2100b1f6ddc39d6822768058732c188c3d2d2c879"
     },
     {
       "path": "tests/infra/test_infra.py",

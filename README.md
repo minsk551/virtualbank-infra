@@ -8,7 +8,7 @@ https://github.com/minsk551/virtualbank-infra
 
 - [전체 제출 ZIP 다운로드](https://github.com/minsk551/virtualbank-infra/raw/refs/heads/main/submission/32220623_김민수_최종과제.zip)
 - ZIP 안의 대용량 원자료: results/T09/t09-20261212T150707-before/peak200-trial1/requests.jsonl, peak200-trial2/requests.jsonl, peak200-trial3/requests.jsonl
-- submission-manifest.json은 전체 제출 ZIP의 599개 파일 중 자기 자신을 제외한 598개 원본 파일을 검증하는 목록이다. 저장소의 submission/ZIP 파일은 배포 편의를 위한 추가 사본이며 ZIP 안에 다시 포함하지 않는다.
+- submission-manifest.json은 전체 제출 ZIP의 600개 파일 중 자기 자신을 제외한 599개 원본 파일을 검증하는 목록이다. 저장소의 submission/ZIP 파일은 배포 편의를 위한 추가 사본이며 ZIP 안에 다시 포함하지 않는다.
 
 대용량 원자료의 내용이나 측정값은 줄이거나 변경하지 않았다. 보고서나 과거 작업 기록의 공개 Git 미실행 표현은 해당 기록 작성 당시의 상태이며, 현재 공개 주소는 이 절을 기준으로 한다.
 
@@ -55,3 +55,8 @@ Node22.21.x/npm11.7, Python3.12, Docker/Compose와 Terraform/Provider 등 실제
 
 실제 tfvars/state/.env/키·인증쿠키/plan/userdata/dump/.terraform/node_modules/.git는 제외한다. 라이선스·출처는 THIRD_PARTY.md를 따른다. 실제 키를 넣어 재현 편의를 높이지 않는다.
 
+## 공개 후 CI 수정 및 실행 결과
+
+[GitHub Actions 전체 통과](https://github.com/minsk551/virtualbank-infra/actions/runs/49097529296)를 확인했다. Terraform mock 12개, Linux 인프라 단위 테스트 50개, Checkov 정상 4개 및 의도적 위반 4개 차단, 시크릿 검사와 Linux validator가 통과했다.
+
+마스킹된 공개 pilot fixture의 참조 SHA를 현재 파일에 맞추고, 일반 Linux 계정에서도 단위 테스트가 root 소유권 변경을 모의하도록 수정했다. 실제 배포의 소유권 검사는 유지했다. 이 수정은 클라우드 재배포나 성능·복구 재측정이 아니다. 보고서의 원격 CI 미관찰 표현은 공개 전 작성 당시의 기록이며 이후 실행 결과는 evidence/submission-review/ci-repair.json을 따른다.
