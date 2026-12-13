@@ -55,8 +55,3 @@ Node22.21.x/npm11.7, Python3.12, Docker/Compose와 Terraform/Provider 등 실제
 
 실제 tfvars/state/.env/키·인증쿠키/plan/userdata/dump/.terraform/node_modules/.git는 제외한다. 라이선스·출처는 THIRD_PARTY.md를 따른다. 실제 키를 넣어 재현 편의를 높이지 않는다.
 
-## 보고서 재생성·제출
-
-REPORT.md가 단일 원문이다. ReportLab4.4.9/pypdf6.21.4와 Windows 맑은 고딕이 준비된 Python에서 python scripts/stage14/render-report.py를 실행한다. 생성기는 현재 문단수/페이지수·문단/표 일치를 검사하고 evidence/submission-review/pdf-checks.json을 만든다. 그림 재생성 소스는 scripts/stage14/render-figures.py다.
-
-최종 파일명은 32220623_김민수_최종과제.zip이다. [마감 확인 상태](docs/deadline.md)를 참고해 실제 LMS 설정을 확인한 뒤 ZIP1개를 업로드한다. LMS 제출과 자원 정리는 별도이며, 공개 저장소는 위 주소를 따른다. 점수/만점도 보장하지 않는다.
