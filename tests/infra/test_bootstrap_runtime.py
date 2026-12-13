@@ -4,6 +4,7 @@ import subprocess
 import tempfile
 import types
 import unittest
+from unittest.mock import patch
 
 R = Path(__file__).resolve().parents[2]
 spec = importlib.util.spec_from_file_location('runtime_finalizer', R/'scripts/solid/bootstrap-finalize.py')
@@ -36,6 +37,14 @@ class BootstrapRuntimeTests(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup)
         self.root=Path(self.temp.name);self.marker=self.root/'etc/virtualbank/bootstrap-status'
+        # Unit tests simulate systemctl/sshd and ownership inside a private temp root.
+        # The production finalizer still requires real root ownership on Linux.
+        self.owner_calls=[]
+        def record_owner(path, uid, gid):
+            self.assertEqual(Path(path), self.root/'run/sshd')
+            self.owner_calls.append((uid, gid))
+        owner=patch.object(runtime.os, 'chown', side_effect=record_owner, create=True)
+        owner.start();self.addCleanup(owner.stop)
     def run_finalizer(self, fake, nft=True):
         return runtime.finalize(self.root, fake, lambda _: '/usr/sbin/nft' if nft else None)
     def test_observed_missing_directory_failure_reproduced(self):
@@ -46,6 +55,18 @@ class BootstrapRuntimeTests(unittest.TestCase):
         fake=FakeLinux(self.root);result=self.run_finalizer(fake)
         self.assertEqual(self.marker.read_bytes(),b'BOOTSTRAP_FINISHED\n')
         self.assertFalse(result['remote_ssh_verified']);self.assertTrue(fake.ssh_started)
+        if runtime.os.name == 'posix':
+            self.assertEqual(self.owner_calls, [(0, 0)])
+    @unittest.skipUnless(runtime.os.name == 'posix', 'POSIX ownership failure contract')
+    def test_ownership_failure_blocks_before_firewall_or_ssh(self):
+        fake=FakeLinux(self.root)
+        with patch.object(runtime.os, 'chown', side_effect=PermissionError('synthetic denial')):
+            with self.assertRaises(runtime.BootstrapFailure) as caught:
+                self.run_finalizer(fake)
+        self.assertEqual(caught.exception.phase, 'directories')
+        self.assertFalse(fake.ssh_started)
+        self.assertFalse(fake.firewall_active)
+        self.assertFalse(self.marker.exists())
     def test_old_reload_only_sequence_fails_for_inactive_service(self):
         with self.assertRaises(subprocess.CalledProcessError):
             FakeLinux(self.root)(['systemctl','reload','ssh.service'])
